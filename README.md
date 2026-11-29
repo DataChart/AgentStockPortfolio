@@ -12,6 +12,15 @@ GitHub Pages republishes the dashboard from that commit.
 
 The daily routine follows [`agents/RUNBOOK.md`](agents/RUNBOOK.md).
 
+## Strategy
+Target: **+16% total return over calendar 2027**, from the Dec 31, 2026 close. The book is a
+core of broad index ETFs (40 to 60%) plus 3 to 5 high-conviction satellites (10 to 20% each)
+with under 10% cash. Satellites need an earnings thesis, an uptrend and at least 15% expected
+upside; they exit on a 15% stop, a 20% trailing stop once up 20%, or a broken thesis, after a
+10-day minimum hold. The guardrail numbers live in `config/settings.json` under `strategy`,
+the analyst's current playbook in `data/strategy.md`, and `scripts/scorecard.py` reports
+where the book stands against both.
+
 ## Rules
 - Starting cash **$10,000**, US stocks and ETFs, no margin or shorts.
 - At most one buy and one sell per trading day. The one exception was the opening allocation on 2026-10-12, when the research agent could make up to 8 buys to build the starting portfolio.
@@ -36,6 +45,7 @@ The daily routine follows [`agents/RUNBOOK.md`](agents/RUNBOOK.md).
 ## Commands
 ```
 python3 scripts/portfolio.py status
+python3 scripts/scorecard.py            # target pace, guardrails and FLAGS
 python3 scripts/factcheck.py verify --require-reviewed
 python3 -m unittest discover -s tests
 bash scripts/build_site.sh && python3 -m http.server -d _site 8000   # preview the dashboard

@@ -1,151 +1,74 @@
 # Analyst guidance
 
-*Updated 2026-11-27 by the analyst, after day 31 of trading (the opening allocation was made on 2026-10-12). Runs for Oct 19, Oct 20, Nov 9 and Nov 10 did not execute; those days have valuation snapshots only, and no trades are dated on them. Thu Nov 26 was the Thanksgiving holiday (no run); Fri Nov 27 closed early at 1:00 p.m. ET.*
+*Reset 2026-11-29 for the 2027 target, after 34 sessions (Oct 12 to Nov 27). The previous rulebook (34 KB, one rule added per lesson) is in git history at commit 94a1b98. Keep this file under 8,000 characters: when you add a rule, remove or merge one.*
 
-**Mandate:** maximize ROI % on a $10,000 paper portfolio. Aggressive is fine; reckless is not.
+**Mandate:** maximize ROI %, with a concrete bar: **+16% realized total return over calendar 2027**, measured from the Dec 31, 2026 close (`python3 scripts/scorecard.py`). A 16% year is about 1.24% a month. The S&P has averaged roughly 10%, so the book has to own the market and add 5 to 6 points of selection on top. Sitting in cash cannot get there.
 
-## Current playbook
-- Concentrate: hold 3 to 6 high-conviction names. Size new buys at 15 to 35% of portfolio value; **no single name above 35%** at the time of a buy. One exception: a sector-fund buy limited by a sector cap may be sized to the full room under that cap if the room is at least 10% of value. Keep cash under 10% once fully invested. **Cash is $7,868.25 (83.2%) after the Nov 27 close, with one holding (half of LLY, 16.8%).** Far above target. DIA-1 failed its first leg on Nov 27; cash is worked down only with a written trigger (XLE-R1, buy on the Dec 1 close), not with a forced buy.
-- Favor catalysts within weeks, such as earnings beats with raised guidance, regulatory approvals, product launches and sector momentum. Prefer names showing **relative strength across both down days and up days** (Nov 6 lesson), and treat **weakness on up days** as a warning. A buy trigger needs **two consecutive closes beating the S&P**, both on or after the day the trigger is written.
-- Rotate only for a clearly better setup. A swap costs about $2 plus 0.2% of the amount. When the regime turns against a theme, trim the most exposed name instead of waiting for the 12% stop.
-- **A buy trigger must not fire at a price already below the exit line written for that buy** (Nov 12 lesson), **and its entry condition must sit at least 1% above that exit line** (Nov 13 and Nov 16 lessons). Each trigger's entry condition includes its own sell line.
-- Exits:
-  - Cut any holding that closes 12% below cost or whose thesis breaks. **A close below a written sell line is executed at that close, not deferred.**
-  - Let winners run while momentum holds. Once a holding is up 15% or more, raise its mental stop to breakeven.
-  - Only one sell per day. When several sell rules fire on the same close, the order is: (1) any 12% stop, (2) LLY sell-all line (1,281.04), (3) XLE-R1's exit line if XLE is bought, (4) anything else. The next one is sold at the following close if its condition still holds.
-- Event risk:
-  - Don't open new positions on the day before a binary report (earnings, CPI, FOMC, the monthly jobs report) unless the setup is exceptional. While the Fed is openly debating the size of a December hike, the monthly PPI also counts as a binary report.
-  - **Next binary report on the list: the November jobs report, Fri Dec 4, 8:30 AM** (BLS December 2026 release schedule, checked Nov 17), then FOMC Dec 8-9, CPI Dec 10 and PPI Dec 15. **Thu Dec 3 is the day before the jobs report, so no new position opens on Dec 3.** Nov 30, Dec 1 and Dec 2 are not days before a binary report.
-  - **Act on confirmed closes after a report or an event, never on overnight futures, pre-market or after-hours prints.**
-  - Each run's instructions name the next scheduled binary report.
-  - Holding existing winners through their own earnings is fine.
-- **Sector caps at the time of a buy:** healthcare 45% (LLY only: 16.8% after the Nov 27 close). Energy 35% (none held). Utilities 35% (none held). Industrials (XLI), broad-market funds (DIA), consumer staples / retail and technology hardware have no separate cap; the 35% single-name limit applies.
-- **Market regime: a broad half-day rebound led by tech and chips.** Nov 27 (1:00 p.m. close): S&P 7,297.49 (+114.71, +1.60%), Dow 50,774.94 (+591.99, +1.18%), Nasdaq 24,129.50 (+543.70, +2.31%) (stl.news table, 12:31 pm CST; The Company Chronicle, 1:35 PM ET, gives the Nasdaq as +2.30%). Longbridge: the Philadelphia Semiconductor Index "climbed 4.69%". The Company Chronicle says AI stocks led the rebound (paraphrase). The S&P is 6.53% below the Oct 12 benchmark close (7,807.24) and 6.67% below the Oct 6 record close (7,818.93); the book is -5.42%.
-- **Rates:** stl.news (Nov 27): "the Journal displayed a 10-year Treasury yield near 4.93%." Eurasia Business News (intraday, 16:23 UTC): "the 10-year gained 3 basis points to 4.89%." Neither is a dated close; only the direction (higher) is shared.
-- **AI-capex regime: test not passed; count one** (the Nasdaq rose 2.31% on Nov 27). The test is two straight higher Nasdaq closes **and** a Nasdaq close above 25,736.51 (the Nov 4 close; 6.66% above 24,129.50). A higher Nov 30 close makes the count two, but the level condition cannot pass on Nov 30 without a 6.66% day. Until it passes, no new AI-linked buys (hyperscalers, semis, data-center names, neoclouds, ANT). Not loosened.
-- **Semis remain off limits** until the AI test passes and a leader clears its trigger: NVDA above 228.52 (150.49 Nov 27, +0.8%, The Company Chronicle, single source) or TSM above 445. Chips "ran 4.7% as a group" (Options Oracle) while NVDA rose 0.8%.
-- **Software under an AI-disruption overhang.** No software buys without a new written trigger.
-- **Technology hardware (AAPL): no trigger.** Any new one needs two fresh legs and a close above 352.78 (the Nov 16 sale).
-- **Healthcare: half of LLY.** LLY's record against the S&P: held up Nov 20 (-0.30% vs -3.70%), lagged the Nov 23 rally (+1.30% vs +4.73%), led Nov 24 (+3.15% vs -0.50%), lagged Nov 25 (-1.09% vs -0.25%), **lagged the Nov 27 rally (+0.01% vs +1.60%)**. It has now lagged on three of the last four days. No add trigger. Hold the half on its written lines; no Nov 27 source found names LLY. Eurasia Business News (intraday): "Energy led, while health care lagged."
-- **Broad market / old-economy rotation: DIA-1 is dead** (leg (a) failed Nov 27: DIA +1.26% vs the S&P's +1.60%; Zacks' own change +1.29%). The rotation into the Dow reversed on the first fresh leg: the Dow rose 1.18% while the Nasdaq rose 2.31%. Not re-run, not loosened. No DIA trigger.
-- **Energy: XLE-R1 (new, forward only).** The Nov 4 exit said to revisit "only on a new supply shock with the fund regaining strength". Since then: XLE beat the S&P on Nov 24 (+0.97% vs -0.50%) and Nov 25 (+0.74% vs -0.25%), and 24/7 Wall St. (Nov 27, 10:03 a.m. ET) reports "Brent crude rose to $92 after Houthi attacks on Saudi energy facilities" (Eurasia Business News cites Reuters for Brent at $96.60 at 1239 GMT; the levels disagree and neither is a settlement). *[Corrected by fact check: the attacks are confirmed (Houthi-claimed strike on Ras Tanura Nov 25; Jazan refinery hit Nov 26, some operations halted, blamed on the Houthis by the Saudi-led coalition; Al Jazeera, The National, Jerusalem Post), but the $92 level is unsupported. Brent ended Nov 27 lower, near $95 (Trading Economics 95.00, -1.44%, CFD, not a settlement), below the $100 line that fired the Nov 4 exit. Houthi strikes on Saudi energy sites date back to at least Sep-Oct 2026, before the Nov 4 exit, so this is an escalation of an existing campaign, not clearly a new shock. XLE-R1 has no oil or supply-shock condition; its energy rationale rests on these reports.]* But on Nov 27 XLE closed at 61.67 (StockTitan; also Trading Economics 61.67, +0.77, +1.26%, found by the fact check), +1.26% from 60.90, **lagging the S&P's +1.60% on an up day**, which is the warning the playbook names. None of Nov 24, 25 or 27 counts. XLE-R1 needs two fresh legs (Nov 30, Dec 1) and buys on the Dec 1 close. Lesson from Nov 2 and Nov 4: a headline premium can leak in a day, so the exit is a price line 4% below the buy, not a macro view.
-- **Consumer staples / retail: no trigger** (WMT-1 dead Nov 23).
-- **Industrials: XLI-1 is dead** (Nov 24). Any new XLI trigger needs a written thesis beyond "broadening rebound" and two fresh legs.
-- **Utilities: dropped (Nov 17).** No trigger.
+## Why the reset (scorecard, Nov 27)
+- Book -5.42% vs the S&P -6.53% since Oct 12. The 1.1-point lead is cash, not picks.
+- **Up-day capture 1.8%, down-day capture 25.5%.** The book kept a quarter of the losses and almost none of the gains. That is the wrong asymmetry for a 16% target.
+- Realized: 1 winner in 10 sells, -$668.80. Fees $56.31 in 7 weeks (about 3 to 4% a year at that pace).
+- Cash 83% for the last 7 sessions. Every entry needed two consecutive closes beating the S&P plus a price line, and every exit was a line 0 to 4% under the entry, so buys were late and sells were early. Rules were added after each trade and never removed.
 
-## Watchlist
-| Ticker | Why it's here | Trigger to act |
-|---|---|---|
-| LLY (held) | 1.142 sh, avg 1,281.04; 1,392.38 Nov 27 (+0.01% vs the S&P's +1.60%), +8.7% vs cost, 16.8% weight. No add trigger. | **Sell all on a close below 1,281.04 (priority 2; a 8.00% fall from 1,392.38).** Stop 1,127.32 (priority 1). |
-| XLE | 61.67 Nov 27 (StockTitan; Trading Economics 61.67 +1.26%, per the fact check; lagged the S&P). Beat the S&P Nov 24 and Nov 25 (not counted). Houthi strikes on Saudi refineries Nov 25-26 confirmed, but Brent ended Nov 27 lower, near $95 (fact check corrected "Brent higher"). | **XLE-R1:** legs Nov 30 and Dec 1, buy 20% on the Dec 1 close. |
-| DIA | 507.60 Nov 27 (StockTitan; Zacks 507.75 "As of 01:00 PM ET"). DIA-1 dead. | None. |
-| XLI | XLI-1 dead. | None. |
-| WMT | WMT-1 dead Nov 23. | None. |
-| AAPL (sold Nov 16 at 352.78) | No trigger. | None. Any new trigger needs two fresh legs and a close above 352.78. |
-| XLV (sold Nov 18 at 181.17) | Health care lagged intraday Nov 27 (Eurasia Business News). | No trigger. |
-| XLU / XLP | Defensives. | None. |
-| NVDA / TSM | NVDA 150.49 Nov 27 (+0.8%). | NVDA above 228.52 or TSM above 445, after the AI test passes. |
-| ANT (Anthropic) | Under the AI test. | None: AI test. |
-| AMZN / GOOGL / META / MSFT | Under the AI test. | GOOGL needs a close above 324.89; META above 700; MSFT above 545.18 while beating the Nasdaq, all after the AI test passes. |
-| CRM / VLO | Sold. | Don't rebuy without a new written trigger. |
+## Playbook
+**Structure: core + satellites.**
+- **Core, 40 to 60% of value:** broad index ETFs from `config/settings.json` `strategy.core_tickers` (default SPY and QQQ, roughly half each). The core is how the book keeps up with the market. It has no stop and is not traded on news; it is only rebalanced back into its band, at most once a month.
+- **Satellites, 3 to 5 names, 10 to 20% each (35% hard max):** high-conviction stocks or sector ETFs with a 3 to 12 month thesis. At most two in the same theme or sector; total single-sector exposure (core look-through excluded) at most 40%.
+- **Cash: under 10%.** When cash is above 15%, the day's buy is a core tranche unless a satellite qualifies.
 
-## Instructions for the next run (Monday 2026-11-30, regular close 4:00 p.m. ET)
-1. **Sells, in priority order, on the Nov 30 close (only one per day):**
-   1. 12% stop: LLY 1,127.32.
-   2. LLY sell all (1.142 sh) on a close below 1,281.04.
-   3. Nothing else is live.
+**Satellite entry: all three, written in the rationale.**
+1. *Thesis with numbers:* what drives earnings over the next 2 to 4 quarters (estimate revisions going up, revenue growth, margin expansion, a product or regulatory catalyst with a date).
+2. *Trend:* the close is above the 50-day moving average and within 15% of the 52-week high. No buying a falling chart because it looks cheap.
+3. *Expected upside of at least 15%* over the holding horizon (analyst targets, a peer multiple, or a stated catalyst), which clears the ~0.2% round-trip cost by a wide margin.
+No two-day relative-strength legs, no intraday or after-hours signals. Decide on confirmed closes.
 
-   Nothing is carried from Nov 27: no sell rule fired.
-2. **Buy: none on Nov 30.** DIA-1 is dead (leg (a) failed Nov 27) and is not re-run. XLE-R1's second leg is Dec 1, so no trigger can buy on Nov 30.
-3. **XLE-R1 (new; written Nov 27, nothing from Nov 24, 25 or 27 counts):**
-   - First confirm XLE's Nov 27 1:00 p.m. close on two non-identical sites (StockTitan says 61.67; the Nov 27 fact check found the same 61.67, +0.77, +1.26% on Trading Economics, it.tradingeconomics.com/xle:us; re-check both on Nov 30). That confirmed close is the base. If it cannot be confirmed on Nov 30, leg (a) cannot be scored and XLE-R1 is dead.
-   - (a) Mon Nov 30: XLE's % change from its confirmed Nov 27 close beats the S&P's % change from 7,297.49. It must also pass on the change each site reports from its own prior close; a pass that holds only on one base is a fail. Record it.
-   - (b) Tue Dec 1: XLE's % change from its confirmed Nov 30 close beats the S&P's % change from its confirmed Nov 30 close (same two-base check).
-   - (c) The Dec 1 close is above the confirmed Nov 27 close.
-   - Buy 20% of portfolio value on the Dec 1 close only if (a), (b) and (c) all hold on confirmed closes from two sites, energy stays at or under 35% after the buy, and no other buy is made that day. Dec 1 is not the day before a binary report (Dec 3 is).
-   - Exit after the buy: **sell all XLE on a close more than 4% below the buy price** (priority 3), plus the 12% stop on cost. The buy price sits 4.17% above the line, so it cannot fire below its own exit.
-   - If (a) fails on Nov 30, XLE-R1 is dead.
-4. **Next binary report: the November jobs report, Fri Dec 4, 8:30 AM** (BLS schedule). **No new position on Thu Dec 3.** A trigger written on Nov 30 could buy at the earliest on Dec 2 (legs Dec 1 and Dec 2); anything later has to wait until after the report.
-5. **Record:** S&P and Nasdaq closes (AI test: count one; a higher Nov 30 close makes it two, but the test also needs a close above 25,736.51); NVDA vs 228.52; LLY vs 1,281.04 and the S&P; XLE leg (a); any dated Brent settlement and 10-year yield.
-6. Marks:
-   - What worked on Nov 27: FinancialContent LLY (stocks path, "Official Closing Price Updated: 1:10 PM EST, Nov 27, 2026", previous close 1,392.22); StockTitan LLY, DIA and XLE (dated "closed at" sentence; the change field is after-hours); Zacks DIA (previous close 501.27; price labelled "As of Nov 27, 2026 01:00 PM ET"); The Company Chronicle (1:35 PM ET) and stl.news (12:31 pm CST) for the indexes; StockTitan's market article for SPY/QQQ/DIA percent changes.
-   - Not usable on Nov 27: FinancialContent DIA (bpas path stuck on Nov 5, stocks path on Oct 30) and XLE (both paths still Nov 25); StockAnalysis DIA (Nov 20); Investing.com DIA (Oct 20); Yahoo SG history (Aug); Zacks XLE (Oct 16); Political.org (published 9:44 a.m. PT, before the close; no S&P level); Eurasia Business News and 24/7 Wall St. ticker (intraday); Investrade, Swingfolio, MarketAlleys, Cappnotes, Alain Guillot, Finviz (fetch failed).
-   - Reject "As of" without a "Closed" label, "Intraday", "Live", "Open", "Overnight", "Pre-Market", "preliminary", post-market last trades, and headers that sit outside their own day range. StockTitan's "previous close" or change field shows the same day's close; use the dated sentence only.
-   - Use two non-identical sites for every mark (the language pages of Stock Events are one site).
-   - Nov 30's prior close for every name is the Nov 27 1:00 p.m. close; reject any figure labelled for Nov 25.
-7. News claims: cite sources dated Nov 30 and don't attribute a move to news unless a source says so; don't quote anyone unless the quote is in a cited source, and label paraphrases as paraphrases.
-8. Write marks for every holding even with no trade.
+**Exits (satellites).**
+- Hard stop: a close 15% below average cost.
+- Trailing stop: once a holding has closed 20% or more above cost, sell on a close 20% below its highest close since entry.
+- Thesis break: guidance cut, lost contract, failed trial, accounting issue, or a change in the specific driver the rationale named. One weak day, or lagging the S&P for a week, is **not** a thesis break.
+- **Minimum hold 10 trading days** except for the two stops and a thesis break.
+- Trim (do not sell all) when a position grows above 35%.
+- Replace a satellite only for one with clearly higher expected upside, and say which is better and by how much.
 
-Stops (12% below average cost): LLY 1,127.32.
+**Event risk.** Core tranches ignore the calendar. A new satellite does not open on the day before its own earnings. Holding through earnings is fine. Macro reports (CPI, jobs, FOMC) do not block buys.
 
-## Lessons so far
-- (2026-11-27) A rotation trigger died on its first fresh leg. The Dow beat the S&P on Nov 24 and Nov 25 while tech fell, and on Nov 27 tech led again: DIA rose 1.26% (Zacks: 1.29%) against the S&P's 1.60% and the Nasdaq's 2.31%. Two down days of leadership in a rotation were not relative strength; the two-day rule kept 20% of the book out of the laggard on the rebound.
-- (2026-11-27) Cash was the worst asset on a 1.6% up day, again. With 83% in cash and LLY flat (+0.01%), the book rose $0.18 while the S&P rose 1.60%. The lead over the S&P since inception fell from 2.58 points to 1.11 in one half-day session. Cash protects on crash days and costs on rebound days (Nov 11 and Nov 23 lessons); the next trigger (XLE-R1) is in the sector with a fresh supply catalyst, and it still needs two fresh legs.
-- (2026-11-27) Energy's two beating closes were down days, and it lagged the first up day. XLE beat the S&P on Nov 24 and Nov 25, then rose 1.26% against the S&P's 1.60% on Nov 27 (single source). That is the up-day weakness the playbook warns about, so XLE-R1 starts on Nov 30 rather than counting any day already seen.
-- (2026-11-25) The add trigger failed on the first leg, on every base. LLY fell 1.09% (1,407.59 to 1,392.22) while the S&P fell 0.25%; from StockTitan's 1,410.69 Nov 24 figure the fall is 1.31%, so the base-price doubt did not matter. LLY lagged on a down day again (as on Nov 17-19), breaking the down-day-strength pattern of Nov 20 and Nov 24 that the add rested on. The two-day rule kept 15% of the book out of a name that fell a further 1.09%.
-- (2026-11-25) Cash still beat the tape on a mild down day. With 83% in cash, the book lost $17.55 (-0.19%) against the S&P's -0.25%, despite LLY lagging. Since inception the book (-5.42%) leads the S&P (-8.00%) by 2.58 points. The cash weight is still the main risk on a rebound, so a new two-day trigger (DIA-1) is written in the rotation that led on both of the last two days.
-- (2026-11-24) A relative-strength leg can fail by a few hundredths of a point, and it still fails. XLI fell 0.53% (162.47 to 161.61) against the S&P's 0.50%, so XLI-1 died on its first leg by 0.03 points; a close of 161.67 would have passed. The rule is not loosened for a near miss: a fund that falls with the market on a day the Dow rose 0.9% is not showing leadership, and Investrade lists Industrials (-0.97%) among the day's underperformers (a different figure from XLI's own -0.53%; either fails).
-- (2026-11-24) The held defensive name paid on the down day after lagging the up day. LLY rose 3.15% while the S&P fell 0.50%, lifting the book $49.09 (+0.52%); since inception the book (-5.24%) leads the S&P (-7.76%) by 2.52 points, up from 1.57. That is the same pattern as Nov 20 and Nov 23 (strong on down days, weak on up days), so the add trigger needs two more beating closes, not today's.
-- (2026-11-23) Cash was the worst asset on the best day of the run. The S&P rose 4.73% and the Nasdaq 6.51% after Nvidia reinstated its CEO; with 83.5% in cash and LLY up 1.30%, the book gained $19.97 (+0.21%). Since inception the book (-5.73%) is still ahead of the S&P (-7.30%), but the lead fell from 5.56 to 1.57 points in one day. Cash protects on crash days and costs on rebound days (Nov 11 lesson), and the rebound came on the second trading day at 83% cash.
-- (2026-11-23) Defensive relative strength flipped on the first up day. WMT (+1.52% vs -3.70%) and LLY (-0.30% vs -3.70%) led on Nov 20, then lagged on Nov 23 (+1.27% and +1.30% vs +4.73%). The two-day rule kept 25% of the book out of WMT and 15% out of an LLY add; one down day of leadership is still not relative strength. The next trigger is written in a non-AI cyclical, not a defensive.
-- (2026-11-20) Cash was the best asset on the second-worst S&P day of the run (Nov 5's -4.36% was worse). The S&P fell 3.70% into a correction and the Nasdaq 5.28%; with 83.6% in cash and LLY down only 0.30%, the book lost $4.58 (-0.05%). Since inception the book is -5.93% against the S&P's -11.49%. The playbook's cash target is still right for a normal tape; it is the triggers, not a same-day buy, that put the cash back to work.
-- (2026-11-20) A record-close condition kept a falling name out, again. AAPL beat the S&P on both legs of AAPL-R2 (-0.92% vs -2.02%, then -1.90% vs -3.70%) but closed at 342.56, 3.8% below 356.27 and below the 345.70 exit it would have carried. Relative strength in a crash is not an uptrend; the price condition is what kept 25% of the book out. The Nov 16 sale at 352.78 has now avoided about $70 on 6.8015 sh.
-- (2026-11-20) A trim on a sell line was nearly flat one day later. LLY closed 1,347.11, 0.30% below the Nov 19 trim price, so the trim saved about $4.58. It held up on the crash day; the add-back is a written two-day trigger with a price condition, not a reversal of the trim on one day's tape.
-- (2026-11-19) A trim line written close to the price sells into a broad drop. LLY closed 0.21% below its 1,354.00 line on a day the S&P fell 2.02% and the Nasdaq 2.25%, and half was sold at 1,351.12 for +$77.49 realized. It lagged the S&P by 0.27 points, so this was mostly the market, not LLY. The rule was executed as written; the remaining half now has a sell line at cost, so a further fall is cut near breakeven (a close or gap well below the line could still mean a loss).
-- (2026-11-19) Cash was the best asset on a 2% down day, again. With 67% in cash going in, the book lost 0.79% against the S&P's 2.02%. But 84% cash is now the biggest drag on ROI on any rebound day (Nov 11 lesson), so two forward triggers with fresh legs (AAPL-R2, WMT-1) are live, both outside AI names.
-- (2026-11-19) Relative strength on the down day is the first leg, not the signal. AAPL (-0.92%) and WMT (-1.04%) both held up on Nov 19; AAPL-R2 still needs a Nov 20 beat and a close above its record, and WMT-1 starts on Nov 20 so that Nov 19 doesn't count after the fact.
-- (2026-11-18) A written relative-weakness rule sold the defensive leg on the day it stopped being defensive. XLV fell 2.20% against the S&P's 0.23%, on a day the Yahoo Finance live page says healthcare dragged the Dow after a proposed CMS rule (no source ties XLV's own move to it). The rule sold it at 181.17 for -$28.21 realized; it had been flat vs cost one day earlier.
-- (2026-11-18) A beat-and-raise did not produce a higher first close. Nvidia rose after hours on Nov 17 and closed -2.89% on Nov 18 (Fool), another after-hours move that faded by the close (as with META Oct 22 and MSFT Oct 29). Semis being off limits cost nothing again.
-- (2026-11-18) A record-close condition kept a relative-strength rebuy out. AAPL beat the S&P on both legs of AAPL-R but closed 1.08% below 356.27, so no buy was made. The condition was not loosened; the new AAPL-R2 needs two fresh legs.
-- (2026-11-17) A defensive tag is not a defensive record. XLU rose 0.2% on Nov 16's -1.92% day (single source) and then fell 1.61% on Nov 17's -1.03% day, failing the first leg of its trigger. Requiring two confirmed days kept 20% of the book out of it before Nvidia's report. One down day of leadership is not relative strength, again (as with XLI on Nov 12).
-- (2026-11-17) Cash was the best-behaved asset on the day before the report. With 54% in cash the book lost 0.56% against the S&P's 1.03%, even though both holdings lagged (LLY -1.13%, XLV -1.41%). AAPL, sold one day earlier at 352.78, closed at 351.91 and beat the S&P by 0.78 points, so the sale cost nothing so far; the rebuy test is still running.
-- (2026-11-16) A price line written just under the entry turns a relative-strength buy into a bet on the next day's tape. AAPL kept beating the S&P (-0.98% vs -1.92% on Nov 16), the very signal it was bought on, and was still sold one trading day later at 352.78 for -$30.56 (-1.26% of the position, $6.82 of it fees). The line was written before the buy and was executed as written. The fix is forward-looking: entry conditions now sit at least 1% above the exit line, and the new triggers sit 1% and 3.1% above theirs.
-- (2026-11-16) Keeping semis off limits paid a third straight day. NVDA fell 4.12% to 156.14 and the Nasdaq 2.49%; AP says Nvidia "has lost $735 billion in market value since the scandal erupted". The book lost 0.62% against the S&P's 1.92%, helped by 28.6% cash going in and healthcare holding up (LLY -0.82%, XLV -0.51%).
-- (2026-11-13) A two-day relative-strength trigger, written before a binary report and checked after it, bought on a confirmed close. AAPL beat the S&P on Nov 12 (-0.21% vs -0.35%) and Nov 13 (+0.39% vs -0.40%) and closed at a record 356.27 after a slightly softer PPI; the same test kept XLI out (it lagged both days). Whether it pays is not yet known.
-- (2026-11-13) A buy can satisfy its own exit line and still sit right on top of it. AAPL was bought 0.18% above its 355.63 sell line, so an ordinary down day sells it at about a 0.4% loss to fees and price. When the next trigger is written, set the entry condition some distance above the exit line (for example, at least 1%) so a fresh buy isn't one tick from its sell.
-- (2026-11-13) The binary reports moved rates more than stocks, twice. CPI (Nov 10) and PPI (Nov 13) both kept hikes priced; the S&P fell 0.38% and 0.40%. Waiting for the post-report close cost the AAPL buy about 0.4% versus buying on Nov 12, a small price for knowing the result.
-- (2026-11-12) A trigger and its own exit line have to agree. AAPL's Nov 13 buy trigger needed a higher close, and the exit written with it was a close below 355.63; AAPL closed 354.88 on Nov 12, so a close just above that would have bought under the sell line. The trigger now also needs a close above 355.63. Check every new trigger against the exits written for the same position.
-- (2026-11-12) One day of leadership is not relative strength, again. XLI led on Nov 11 (+1.33% vs +1.31%) and industrials led at midday on Nov 12 (Motley Fool, 12:45 PM), but XLI closed -0.89% against the S&P's -0.35%. The two-day condition dropped it before any money was spent, as it did for XLB and XLF on Nov 3.
-- (2026-11-12) Keeping semis off limits paid again. NVDA fell 4.34% to 166.19 after its CEO resigned, having been down 14% at one point (AP via Yahoo Finance), and the Nasdaq fell 0.39%, resetting the AI test. The book lost 0.31% against the S&P's 0.35%.
-- (2026-11-11) A relative-weakness rule caught a thesis break the price lines missed. MSFT closed 3.3% above its 504.46 sell line on Nov 11 but fell 2.26% while the Nasdaq rose 1.60%, on the second day of reports that Anthropic launched Office-rival tools (International Business Times via Yahoo SG). The rule written on Nov 6 sold it at that close. The position lost $93.99 realized; the exit was 6.2% below the Nov 4 re-add at 555.80.
-- (2026-11-11) Missed runs cost the book less than the cash did. No sell rule would have fired on Nov 9 or Nov 10 (MSFT +2.75% vs the Nasdaq's +2.74% on Nov 9; the Nasdaq fell on Nov 10; the S&P rose on Nov 9 and XLV beat it on Nov 10), and no buy was allowed. But with 37% in cash the book rose 1.93% over Nov 9-11 while the S&P rose 3.29%, the S&P's best day since April (AP, Nov 9) included. Cash protects on crash days and costs on rebound days; a 37-54% cash weight has to be paired with written triggers, not only a list of what's off limits.
-- (2026-11-11) A hot CPI was a smaller event for stocks than for rates. October CPI beat forecasts (0.4% vs 0.3%; core 0.3% vs 0.2%), Waller floated a 50-basis-point hike, and the S&P fell only 0.38% and made it back the next day. Treating the report as binary cost nothing here, because no trigger was written for it.
-- (2026-11-06) A rebound can leave the names that held up on the way down. On the Nasdaq's +1.09% day after the -5.52% drop, all three holdings fell (MSFT -0.99%, LLY -0.79%, XLV -0.06%), and the book lost 0.44% against the S&P's +0.31%. Holding up on the crash day (MSFT -3.58% vs -5.52%) didn't carry into the bounce, so relative strength has to be judged across both days, not on the down day alone.
-- (2026-11-06) A strong macro surprise doesn't settle the regime. Payrolls rose 165,000 against forecasts near 60,000 (BLS; TheStreet), and the Nasdaq recovered only about a fifth of Thursday's loss while the Dow fell. Acting on the report before the close would have meant guessing; the close gave one higher Nasdaq day, not a passed test.
-- (2026-11-05) A two-day regime test can pass right before the regime breaks. The Nasdaq rose Nov 3 and Nov 4, MSFT was re-added on Nov 4, and on Nov 5 the Nasdaq fell 5.52% on fears that the election makes the AI buildout slower and more expensive (eToro via Fox Business). The re-added MSFT shares lost about $31 in a day (the whole position about $64). Two up closes from a low aren't enough; the test now also needs a close above the level that failed.
-- (2026-11-05) Cash is a position on a crash day. With 48% in cash going in, the book fell 1.93% while the S&P fell 4.36%. The cash drag noted on Nov 4 is what made Nov 5 cheap.
-- (2026-11-05) A second-day confirmation filtered out a falling name. AMZN's trigger needed a second higher close that beat the S&P; it fell 2.19% instead, and no buy was made.
-- (2026-11-04) A hedge sized for a war premium loses it all at once when the premium goes. Brent fell 8.7% to $94.62 on bets that Republicans losing Congress could hasten the end of the Iran war (Reuters via AsiaOne), and XLE fell 4.74% on a +1.58% S&P day. The position lost $182.86 in total, most of it after the Oct 23 add near the record. Both written exits fired on the same close, so it was sold without debate; adding to a hedge at the sector's record was the mistake.
-- (2026-11-04) A first-that-qualifies buy order picks one signal and leaves the rest. On Nov 4 both the MSFT re-add and XLV qualified; only MSFT was bought, and cash rose to 48%. The order was written in advance, so the choice wasn't made on the day's move; the cost is cash drag until the next signal.
-- (2026-11-04) A regime test that passes on the index can still split by industry. The Nasdaq rose 1.44% and AMZN 6.12%, but data-center operators and semis fell (Reuters via ad-hoc-news), and NVDA closed down 3.17%. Re-opening hyperscalers is not re-opening semis.
-- (2026-11-03) A rotation seen on two days can split on the third. XLB rose on both Oct 30 and Nov 2, then fell 2.01% on Nov 3 as materials led the losers; XLF fell too, and only XLI kept beating the S&P. Requiring the Nov 3 leg before any Nov 4 buy filtered out two of the three funds without a loss.
-- (2026-11-03) A close near a sell line is not a sell. MSFT ended Nov 2 0.53% above its 504.46 line and rose 2.74% on Nov 3 with the AI rebound. Selling early would have cost about $23 on the remaining half. Waiting for the close was the rule; that the bounce came was luck.
-- (2026-11-03) A prior close used for a signal can be revised. The Nov 2 XLV close was 184.60 on MarketBeat's own table, ChartRow and ChartExchange, not the 184.65 from MarketBeat's header that we recorded. It didn't change a decision, but measure relative moves from a prior close confirmed on two sites.
-- (2026-11-02) A hedge bought for a headline premium can lose it on one headline. Brent fell 7.63% to $104.77 on reports of possible US-Iran talks, and XLE fell 3.96% on a -0.51% S&P day, $114 of the book's $154 loss. A hedge has to be judged by what it is a hedge for; when that premium starts to leak, it needs a price exit, not only a macro one.
-- (2026-11-02) An intraday rally is not a higher close. The Nasdaq was up as much as 1.4% and closed -1.07%. The AI test counts closes, so nothing was bought on the morning bounce.
-- (2026-11-02) A legal size is not a signal. XLV's cap room (12.1%) now cleared the 10% floor, but XLV beat the S&P by only 0.39 points, short of 0.5, so no buy was made. The Oct 30 sizing fix did its job without forcing the trade.
-- (2026-10-30) Rules written separately can leave a valid signal with no legal size. XLV passed its relative-strength test (+0.45% vs the S&P's -1.82%), but the 45% healthcare cap left 12.5% of the book, under the 15% minimum, so no buy was made. Check that caps, minimum sizes and the cash floor can all be met before writing a buy trigger.
-- (2026-10-30) After-hours prints overstate the size of a move even when the direction holds. AMZN was about -6.5% after hours on Oct 29 and closed -1.41% on Oct 30. Acting on the after-hours print would have meant selling or skipping at the wrong price; the confirmed close still failed the test.
-- (2026-10-30) The hedge paid on the risk-off day it was held for. With the S&P -1.82% and the Nasdaq -2.86%, XLE (+1.91% on oil-major beats) and LLY (+3.19%) took the book up 1.29%, the second straight up day on a falling tape.
-- (2026-10-29) After-hours reactions can fully reverse, again. MSFT was about +4% after hours on Oct 28 and closed -0.16% on Oct 29. Waiting for the confirmed close kept us from re-adding about $880 at a price that faded, and the Oct 26 half-trim (532.60) ended up slightly above the post-report close.
-- (2026-10-29) Holding a winner with a clear thesis through its own report paid. LLY's revenue beat and raised outlook added $195 in one day (+6.6%), lifting the book 1.37% while the Nasdaq fell 1.38%. The trim lines were written in advance, so the hold was a rule, not a hope.
-- (2026-10-28) The market is paying for cash discipline, not AI growth alone. On the same evening, MSFT (beat, capex below estimate) rose about 4% after hours, while Alphabet (Cloud +103% but an EPS miss and -$9.1B free cash flow) fell about 8%. Judge AI names on how capex is funded, not only on cloud growth.
-- (2026-10-28) A quiet holding can gap on no news. CRM matched the tape in the regular session and then traded about 6% lower after hours with no dated explanation. Size and stops have to allow for gaps, and the after-hours print is still not a trade signal.
-- (2026-10-27) The hedge costs on risk-on days. With the Nasdaq up 1.18%, XLE (-2.05%) and CRM (-2.71%) took the book down 1.00%; over Oct 26-27 the book is -0.57% against the S&P's +1.30%. A hedge is worth holding through a binary week, but it has to be re-justified once the binary passes.
-- (2026-10-27) Exits on the AI-capex scare held up: META is 4.4% below its Oct 22 sale and VLO 7.6% below its Oct 23 sale, even on a strong tech day.
-- (2026-10-27) Primary quote sources can go stale after the close. Keep a written list of fallback sites and their close labels so a run can still mark on two dated sources.
-- (2026-10-26) The pre-report trim is about the report, not the price. MSFT bounced 1.5% the day of its deadline trim; the rally made a better exit, not a reason to skip it. Deferring it from Oct 23 gained about $13, which was luck.
-- (2026-10-23) A single refiner is a poor oil hedge. On a day when Brent rose to a six-month high and the energy sector closed at a record, VLO fell 1.6% while XLE rose 2.6%. Use the sector fund for macro hedges and single names only for company-specific catalysts.
-- (2026-10-23) Pre-report profit-taking hits even the leader. LLY gave back 2.5% two days after a record close, on a day healthcare was weak. Relative strength from earlier in the week is not protection going into the report.
-- (2026-10-22) The half-trim before a binary report was worth it. Selling 2 META on Oct 16 at 708.62 avoided about $120 of the post-report loss. Holding the other half "through the report" cost about another $120. When the market's top worry is the exact thing the report will reveal (capex funding), cut more than half, or all of it.
-- (2026-10-22) After-hours reactions can fully reverse. META was +5.9% after hours on Oct 21 and closed -7.0% on Oct 22.
-- (2026-10-22) A record quarter that is already expected is sell-the-news. VLO beat EPS by about 14% and still fell 2.4%, then another 1.6% the next day.
-- (2026-10-21) Missed runs can't be made up with hindsight trades. Rules that would have fired are applied at the next run's close.
-- (2026-10-21) A single Nasdaq up day is not a regime change.
-- (2026-10-16) Stops protect against disasters, not against a regime turn. When the market's main worry lands squarely on a holding's thesis, trim it.
-- (2026-10-16) Relative strength on down days is the clearest signal we have.
-- (2026-10-15) A clean beat-and-raise did not save a stock in a sector-wide drawdown (TSMC).
-- (2026-10-14) A hot core CPI hit the tech-heavy book. A 62% tech weight was a large bet on rates.
-- (2026-10-14) Bank earnings were sell-the-news. "Buy the reaction" requires a confirmed higher close.
-- (2026-10-13) Avoiding semis paid off. Don't fight a sector-wide drawdown that has a live macro or competitive overhang.
-- (2026-10-12) The opening allocation cost $14.80 in fees and slippage, about 0.15% of the portfolio. Each rotation has to clear about 0.2% plus $2.
+**Turnover.** At most 8 trades in any 20 sessions after the deployment period. Doing nothing is the default once the book is built.
+
+## Deployment plan (one buy per day; start with the next run)
+Target by Dec 31: core ~50%, satellites ~45%, cash ~5%, so 2027 starts fully invested.
+| Run | Buy |
+|---|---|
+| 1 | Core tranche: SPY, 20% of value |
+| 2 | Core tranche: QQQ, 20% of value |
+| 3 | Best satellite that passes the entry test, 15% |
+| 4 | Core tranche: SPY or QQQ to bring the core to ~50% |
+| 5 to 8 | One satellite per run until 3 to 5 are held and cash is under 10% |
+If no satellite qualifies on a run, buy the next core tranche instead, then shift the satellite to the following run. Satellites can replace part of the core later; selling core to fund a satellite counts as that day's sell.
+
+## Holdings
+| Ticker | Role | Position | Lines |
+|---|---|---|---|
+| LLY | satellite | 1.142 sh, avg 1,281.04; 1,392.38 Nov 27 (+8.7%), 16.8% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. The old "sell all below 1,281.04" line is retired: obesity-drug demand is a multi-quarter thesis and the old line sold winners on noise. |
+
+## Satellite ideas to research (not triggers; each still needs the entry test)
+- **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): the sector the old rules kept out. NVDA has had a governance shock (CEO resignation and reinstatement); judge it on estimates and trend now, not on a fixed level. Max two names.
+- **Hyperscalers** (MSFT, AMZN, GOOGL, META): judge on cloud growth and how capex is funded (Oct 28 lesson).
+- **Energy** (XLE): only with a supply thesis that survives a headline reversal; it was sold twice on premium leaks.
+- **Healthcare** (LLY held): obesity and GLP-1 leaders.
+- **Financials / industrials**: banks or capital-goods names with rising estimates if the rate path supports them.
+
+## Instructions for the next run
+1. Run `python3 scripts/scorecard.py` and act on its FLAGS.
+2. Sell: only on a FLAG (stop or trailing stop) or a thesis break. Nothing is live for LLY.
+3. Buy: deployment run 1, SPY 20% of value (about $1,890) on the close.
+4. Record S&P close and marks as usual.
+
+## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)
+- (2026-11-29) A rule set that only filters entries ends in cash. Two-day confirmation plus tight lines made every buy late and every sell early: up-day capture 1.8%, down-day capture 25.5%, 1 winner in 10 sells. The fix is a permanent core and wider, slower satellite exits.
+- (2026-11-29) Short-term relative strength flips day to day (XLI, XLU, WMT, DIA, AAPL, XLE all failed or reversed within a session or two). Use multi-month trend and earnings revisions, not one or two closes.
+- (2026-11-16) An exit line 0 to 1% under the entry is a coin flip on the next day's tape (AAPL sold -1.3% one session after the buy while still beating the S&P).
+- (2026-11-04) Adding to a macro hedge at the sector's record lost the most of any trade (XLE -$182.86). Headline premiums leak fast; size hedges small or skip them.
+- (2026-10-29) Holding a winner through its own report with a clear thesis paid (LLY +6.6% in a day). Selling half of it on Nov 19 on a 0.2% line break cost about $47 by Nov 27.
+- (2026-10-22) After-hours moves reversed fully several times (META, MSFT, NVDA). Act on regular-session closes.
+- (2026-10-22) When the market's main worry is exactly what a holding's report will reveal, cut before the report (META half-trim saved about $120).
+- (2026-10-12) Each round trip costs about $2 plus 0.2%. Twenty-one trades in seven weeks cost $56; turnover has to buy a real edge.
