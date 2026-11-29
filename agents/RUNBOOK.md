@@ -15,7 +15,9 @@ not take part in research, so it checks the work instead of remembering it.
   If it fails, stop and leave a note in `data/journal/TODAY.md` explaining what is broken; do not trade on a broken ledger.
 
 ## 1. Analyst agent (`agents/analyst.md`)
-Reviews every past trade and the portfolio's path, then rewrites `data/strategy.md`
+Runs `python3 scripts/scorecard.py` (return vs the S&P, pace against the 2027 target,
+stops, cash, turnover and FLAGS), reviews past trades on the horizon they were made for,
+then updates `data/strategy.md`
 and writes the "Analyst review" section of `data/journal/TODAY.md`.
 
 ## 2. Research agent (`agents/research.md`)

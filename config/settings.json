@@ -35,5 +35,34 @@
     "price_tolerance_pct": 1.0,
     "notes": "A quoted price is accepted when an independent source agrees within price_tolerance_pct."
   },
-  "repo_url": "https://github.com/DataChart/AgentStockPortfolio"
+  "repo_url": "https://github.com/DataChart/AgentStockPortfolio",
+  "strategy": {
+    "annual_return_target_pct": 16.0,
+    "target_year": 2027,
+    "max_cash_pct": 10.0,
+    "deploy_cash_above_pct": 15.0,
+    "core_weight_pct": [
+      40.0,
+      60.0
+    ],
+    "max_position_pct": 35.0,
+    "max_positions": 7,
+    "satellite_stop_pct": 15.0,
+    "trail_after_gain_pct": 20.0,
+    "trailing_stop_pct": 20.0,
+    "min_hold_trading_days": 10,
+    "max_trades_per_20_days": 8,
+    "notes": "Guardrails for the analyst and research agents, reported by scripts/scorecard.py. They are advisory and are not enforced by the ledger replay, so changing them never breaks the audit. The 2027 baseline is the last snapshot dated before Jan 1 of target_year.",
+    "core_tickers": [
+      "SPY",
+      "VOO",
+      "IVV",
+      "VTI",
+      "QQQ",
+      "QQQM",
+      "RSP",
+      "IWM",
+      "DIA"
+    ]
+  }
 }
