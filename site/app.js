@@ -6,6 +6,7 @@
   const usd = (n, d = 2) =>
     (n < 0 ? "-$" : "$") + Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
   const pct = (n) => (n > 0 ? "+" : "") + n.toFixed(2) + "%";
+  const pts = (n) => (n > 0 ? "+" : "") + n.toFixed(2) + " pts";
   const cls = (n) => (n > 0 ? "up" : n < 0 ? "down" : "");
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmtDate = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
@@ -34,6 +35,7 @@
     state = { cfg, txs: ledger.transactions || [], snaps: history.snapshots || [], p: portfolio, range: "all" };
     state.bench = benchSeries(state.snaps, benchmark.closes || [], cfg.starting_cash ?? 10000);
     state.benchName = benchmark.index || "S&P 500";
+    state.vsBench = realizedVsBench(state.txs, benchmark.closes || []);
     renderHeader();
     renderKpis();
     renderChart();
@@ -72,6 +74,37 @@
     return out;
   }
 
+  /* Realized P/L over the S&P 500: each sale's realized P/L minus what the same cost basis would have
+     made in the index over the same holding period. Lots use the ledger's average-cost method, so each
+     buy adds index "units" (cost / close that day) and a sale removes the same fraction of units as shares. */
+  function realizedVsBench(txs, closes) {
+    const close = Object.fromEntries(closes.map((c) => [c.date, c.close]));
+    const pos = {};
+    const perTx = {};
+    let excess = 0, benchPl = 0, missing = 0;
+    for (const t of txs) {
+      const p = pos[t.ticker] || (pos[t.ticker] = { shares: 0, cost: 0, units: 0, ok: true });
+      const c = close[t.date];
+      if (t.action === "BUY") {
+        const paid = -t.cash_delta;
+        p.shares += t.shares; p.cost += paid;
+        if (c) p.units += paid / c; else p.ok = false;
+      } else {
+        const f = p.shares ? t.shares / p.shares : 0;
+        const basis = p.cost * f, units = p.units * f;
+        if (p.ok && c) {
+          const bpl = units * c - basis;
+          const ex = (t.realized_pl ?? 0) - bpl;
+          perTx[t.id] = { benchPl: bpl, excess: ex };
+          excess += ex; benchPl += bpl;
+        } else missing += 1;
+        p.shares -= t.shares; p.cost -= basis; p.units -= units;
+        if (p.shares <= 1e-9) delete pos[t.ticker];
+      }
+    }
+    return { excess, benchPl, perTx, missing };
+  }
+
   function activeFee(cfg) {
     const s = cfg.fees && cfg.fees.schedule;
     return s && s.length ? s[s.length - 1] : null;
@@ -101,14 +134,21 @@
     const b = state.bench[p.as_of];
     const tiles = [
       { label: "Total value", value: usd(total), delta: `<span class="${cls(total - start)}">${usd(total - start)} vs ${usd(start, 0)} start</span>`, hero: true },
-      { label: "Return (ROI)", value: `<span class="${cls(ret)}">${pct(ret)}</span>`,
-        delta: b ? `after fees · ${esc(state.benchName)} <span class="${cls(b.ret)}">${pct(b.ret)}</span>` : "after all fees" },
+      b
+        ? { label: `Return over ${esc(state.benchName)}`, value: `<span class="${cls(ret - b.ret)}">${pts(ret - b.ret)}</span>`,
+            delta: `ROI <span class="${cls(ret)}">${pct(ret)}</span> after fees · ${esc(state.benchName)} <span class="${cls(b.ret)}">${pct(b.ret)}</span>`,
+            title: `Portfolio return minus the ${state.benchName} return since ${fmtDate(b.since)}` }
+        : { label: "Return (ROI)", value: `<span class="${cls(ret)}">${pct(ret)}</span>`, delta: "after all fees" },
       { label: "Cash", value: usd(p.cash ?? start), delta: `${(((p.cash ?? start) / total) * 100).toFixed(0)}% of portfolio` },
-      { label: "Realized P/L", value: `<span class="${cls(p.realized_pl || 0)}">${usd(p.realized_pl || 0)}</span>`, delta: `unrealized <span class="${cls(unreal)}">${usd(unreal)}</span>` },
+      state.vsBench && !state.vsBench.missing
+        ? { label: `Realized P/L over ${esc(state.benchName)}`, value: `<span class="${cls(state.vsBench.excess)}">${usd(state.vsBench.excess)}</span>`,
+            delta: `realized <span class="${cls(p.realized_pl || 0)}">${usd(p.realized_pl || 0)}</span> · ${esc(state.benchName)} would have made <span class="${cls(state.vsBench.benchPl)}">${usd(state.vsBench.benchPl)}</span>`,
+            title: `Realized P/L on every sale minus what the same money would have made in the ${state.benchName} over the same holding periods` }
+        : { label: "Realized P/L", value: `<span class="${cls(p.realized_pl || 0)}">${usd(p.realized_pl || 0)}</span>`, delta: `unrealized <span class="${cls(unreal)}">${usd(unreal)}</span>` },
       { label: "Fees paid", value: usd(p.fees_paid || 0), delta: `${p.trade_count || 0} trades` },
     ];
     $("#kpis").innerHTML = tiles.map((t) =>
-      `<div class="kpi"><div class="label">${t.label}</div><div class="value num${t.hero ? " hero" : ""}">${t.value}</div><div class="delta muted">${t.delta}</div></div>`
+      `<div class="kpi"${t.title ? ` title="${esc(t.title)}"` : ""}><div class="label">${t.label}</div><div class="value num${t.hero ? " hero" : ""}">${t.value}</div><div class="delta muted">${t.delta}</div></div>`
     ).join("");
   }
 
@@ -276,6 +316,7 @@
             <div><span>Cash ${buy ? "spent" : "received"}</span>${usd(Math.abs(t.cash_delta))}</div>
             <div><span>Cash after</span>${usd(t.cash_after)}</div>
             ${!buy ? `<div><span>Realized P/L</span><b class="${cls(t.realized_pl)}">${usd(t.realized_pl ?? 0)}</b></div>` : ""}
+            ${!buy && state.vsBench.perTx[t.id] ? `<div><span>Over ${esc(state.benchName)}</span><b class="${cls(state.vsBench.perTx[t.id].excess)}">${usd(state.vsBench.perTx[t.id].excess)}</b></div>` : ""}
           </div>
           <div><h3>Price source</h3><p>${link(t.price_source)} at ${esc(t.price_timestamp)}${journal}</p></div>
           <div><h3>Fact check</h3><p>${fcBody}</p></div>
