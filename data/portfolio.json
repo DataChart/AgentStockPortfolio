@@ -1,23 +1,33 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "starting_cash": 10000.0,
-  "cash": 7868.25,
-  "holdings_value": 1590.1,
-  "total_value": 9458.35,
+  "cash": 5976.19,
+  "holdings_value": 3481.49,
+  "total_value": 9457.68,
   "return_pct": -5.42,
   "realized_pl": -668.8,
-  "fees_paid": 56.31,
-  "trade_count": 21,
+  "fees_paid": 59.2,
+  "trade_count": 22,
   "positions": [
     {
       "ticker": "LLY",
       "shares": 1.142,
       "cost_basis": 1462.95,
       "avg_cost": 1281.042,
-      "last_price": 1392.38,
-      "market_value": 1590.1,
-      "unrealized_pl": 127.15,
-      "unrealized_pl_pct": 8.69
+      "last_price": 1394.32,
+      "market_value": 1592.31,
+      "unrealized_pl": 129.36,
+      "unrealized_pl_pct": 8.84
+    },
+    {
+      "ticker": "SPY",
+      "shares": 2.5776,
+      "cost_basis": 1892.06,
+      "avg_cost": 734.0394,
+      "last_price": 732.92,
+      "market_value": 1889.17,
+      "unrealized_pl": -2.89,
+      "unrealized_pl_pct": -0.15
     }
   ]
 }

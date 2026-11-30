@@ -8,7 +8,7 @@
 - Book -5.42% vs the S&P -6.53% since Oct 12. The 1.1-point lead is cash, not picks.
 - **Up-day capture 1.8%, down-day capture 25.5%.** The book kept a quarter of the losses and almost none of the gains. That is the wrong asymmetry for a 16% target.
 - Realized: 1 winner in 10 sells, -$668.80. Fees $56.31 in 7 weeks (about 3 to 4% a year at that pace).
-- Cash 83% for the last 7 sessions. Every entry needed two consecutive closes beating the S&P plus a price line, and every exit was a line 0 to 4% under the entry, so buys were late and sells were early. Rules were added after each trade and never removed.
+- Cash 83% for the last 6 sessions. Every entry needed two consecutive closes beating the S&P plus a price line, and every exit was a line 0 to 4% under the entry, so buys were late and sells were early. Rules were added after each trade and never removed.
 
 ## Playbook
 **Structure: core + satellites.**
@@ -38,7 +38,7 @@ No two-day relative-strength legs, no intraday or after-hours signals. Decide on
 Target by Dec 31: core ~50%, satellites ~45%, cash ~5%, so 2027 starts fully invested.
 | Run | Buy |
 |---|---|
-| 1 | Core tranche: SPY, 20% of value |
+| 1 | Core tranche: SPY, 20% of value (done Nov 30) |
 | 2 | Core tranche: QQQ, 20% of value |
 | 3 | Best satellite that passes the entry test, 15% |
 | 4 | Core tranche: SPY or QQQ to bring the core to ~50% |
@@ -48,7 +48,8 @@ If no satellite qualifies on a run, buy the next core tranche instead, then shif
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,281.04; 1,392.38 Nov 27 (+8.7%), 16.8% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. The old "sell all below 1,281.04" line is retired: obesity-drug demand is a multi-quarter thesis and the old line sold winners on noise. |
+| LLY | satellite | 1.142 sh, avg 1,281.04; 1,394.32 Nov 30 (+8.8%), 16.8% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. The old "sell all below 1,281.04" line is retired: obesity-drug demand is a multi-quarter thesis and the old line sold winners on noise. |
+| SPY | core | 2.5776 sh, avg 734.04 (fees in); 732.92 Nov 30, 20.0% | No stop. Rebalance only into the 40-60% core band, at most monthly. |
 
 ## Satellite ideas to research (not triggers; each still needs the entry test)
 - **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): the sector the old rules kept out. NVDA has had a governance shock (CEO resignation and reinstatement); judge it on estimates and trend now, not on a fixed level. Max two names.
@@ -57,11 +58,14 @@ If no satellite qualifies on a run, buy the next core tranche instead, then shif
 - **Healthcare** (LLY held): obesity and GLP-1 leaders.
 - **Financials / industrials**: banks or capital-goods names with rising estimates if the rate path supports them.
 
-## Instructions for the next run
-1. Run `python3 scripts/scorecard.py` and act on its FLAGS.
-2. Sell: only on a FLAG (stop or trailing stop) or a thesis break. Nothing is live for LLY.
-3. Buy: deployment run 1, SPY 20% of value (about $1,890) on the close.
-4. Record S&P close and marks as usual.
+## Instructions for the next run (Tue Dec 1)
+1. Run `python3 scripts/scorecard.py` and act on its FLAGS. Deployment buys answer DEPLOY_CASH and CORE_LIGHT. TURNOVER (9 in 20) is expected: the cap applies after deployment, so it does not block these buys.
+2. Sell: only on a FLAG (STOP_HIT, TRAIL_HIT) or a thesis break. Nothing is live: LLY stop 1,088.89; SPY is core, no stop.
+3. Buy: deployment run 2, QQQ 20% of value on the Dec 1 close (about $1,890; recompute on Dec 1 marks). Core reaches about 40%.
+4. Calendar: November jobs report Fri Dec 4, 8:30 AM ET. Macro reports do not block buys; the old "no new position on Thu Dec 3" rule is gone. Run 3 (a satellite) must not open the day before that name's own earnings.
+5. Dropped by the reset: XLE-R1, LLY's 1,281.04 line, the 12% stop, the AI/Nasdaq test.
+6. Start preparing run 3: name the best satellite candidate with all three entry numbers.
+7. Record marks and the S&P close as usual.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)
 - (2026-11-29) A rule set that only filters entries ends in cash. Two-day confirmation plus tight lines made every buy late and every sell early: up-day capture 1.8%, down-day capture 25.5%, 1 winner in 10 sells. The fix is a permanent core and wider, slower satellite exits.
