@@ -779,6 +779,41 @@
         ],
         "notes": "Yahoo Finance UK (not StockTitan): SPY 732.92 +4.60 (+0.63%), 'At close: 16:00:00 GMT-5', previous close 728.32. 728.32 is the Nov 27 close (Massive, dated Nov 30 7:25 AM, and Investing.com ID dated 30/11/2026 both give previous close 728.32), so the change ties. Diff 0.00%. Also Investing.com ID 732,92 +4,60, 'Tutup' 03:59:59 (WIB = 3:59:59 PM ET, not used as primary); Robinhood 733.00 'as of 2026-11-30', range 728.83-735.74 (same range as Investing). Outlier: Seeking Alpha 731.66 '4:00 PM 11/30/26' (0.22% off, within tolerance; not used). Rejected: Yahoo US (Nov 20), Massive (7:25 AM), Finimize (8:30 PM after-hours), Stocktwits (inconsistent), Google/CoinDesk/EarningsWhispers (stale), Cestrian (3:22 PM intraday). Rule on main: deployment run 1 'Core tranche: SPY, 20% of value'. SPY is in core_tickers; 19.97% of value < 35% cap; 2 positions (max 7); only buy today (limit 1), Monday; TURNOVER cap applies after deployment. Fill 2.5776 x 733.6529 (+0.10%), commission 1.00; cash 7,868.25 - 1,892.06 = 5,976.19 replays."
       }
+    },
+    {
+      "id": "T0023",
+      "date": "2026-12-01",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 2.8176,
+      "quote_price": 670.01,
+      "price_source": "https://stocktitan.net/overview/QQQ/",
+      "price_timestamp": "2026-12-01T21:06:00Z",
+      "exec_price": 670.68,
+      "gross": 1889.71,
+      "commission": 1.0,
+      "slippage_cost": 1.89,
+      "cash_delta": -1890.71,
+      "cash_after": 4085.48,
+      "rationale": "Core tranche 2 of the playbook: QQQ tracks the Nasdaq-100, the large-cap growth and AI leaders that drive most of the market's earnings growth, and pairs with SPY as the book's permanent core. This buys 20% of value on the Dec 1 close and lifts the core to about 40%, the bottom of its 40-60% band, so the book keeps up with up days instead of sitting 63% in cash. The core has no stop and is not traded on news; it is only rebalanced back into its band, at most monthly.",
+      "prev_hash": "42960ce8ed210f60ee9f0f119e25b8d95f2291cf73d16aa83943cb6e13b36879",
+      "hash": "abb8471ac7f1985907fb9c03f6495b751617ff5a3cbe7c07db2680fae8886302",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-01T22:36:21+00:00",
+        "verified_price": 670.01,
+        "verified_source": "https://markets.financialcontent.com/stocks/quote?Symbol=NQ%3AQQQ",
+        "price_diff_pct": 0.0,
+        "checks": [
+          "hash chain",
+          "fee math",
+          "cash balance",
+          "daily limits",
+          "holdings",
+          "independent price"
+        ],
+        "notes": "FinancialContent (not StockTitan): QQQ 670.01 +11.86 (+1.80%), 'Official Closing Price Updated: 4:15 PM EST, Dec 1, 2026', previous close 658.15, open 661.38, range 659.50-671.01. 658.15 is the Nov 30 close (also StatMuse's November monthly close), so the change ties. Diff 0.00%. Also Unusual Whales (Dec 1 4:22 PM EST): 'QQQ closed at $670.01, up 1.8%'. Rejected: FinancialContent WSS page (12:43 PM intraday). Rule on main: deployment run 2 'Core tranche: QQQ, 20% of value'. QQQ is in core_tickers; 19.98% of value < 35% cap; core 40.1% (in 40-60% band); 3 positions (max 7); only trade today (buy limit 1), Tuesday; TURNOVER 8-in-20 cap applies after deployment per the playbook. Size: pre-trade value 9,453.63 x 20% = 1,890.73; cash_delta -1,890.71 (2.8176 x 670.68 + 1.00). Cash 5,976.19 - 1,890.71 = 4,085.48 replays."
+      }
     }
   ]
 }

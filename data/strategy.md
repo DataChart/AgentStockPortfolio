@@ -39,7 +39,7 @@ Target by Dec 31: core ~50%, satellites ~45%, cash ~5%, so 2027 starts fully inv
 | Run | Buy |
 |---|---|
 | 1 | Core tranche: SPY, 20% of value (done Nov 30) |
-| 2 | Core tranche: QQQ, 20% of value |
+| 2 | Core tranche: QQQ, 20% of value (done Dec 1) |
 | 3 | Best satellite that passes the entry test, 15% |
 | 4 | Core tranche: SPY or QQQ to bring the core to ~50% |
 | 5 to 8 | One satellite per run until 3 to 5 are held and cash is under 10% |
@@ -48,24 +48,24 @@ If no satellite qualifies on a run, buy the next core tranche instead, then shif
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,281.04; 1,394.32 Nov 30 (+8.8%), 16.8% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. The old "sell all below 1,281.04" line is retired: obesity-drug demand is a multi-quarter thesis and the old line sold winners on noise. |
-| SPY | core | 2.5776 sh, avg 734.04 (fees in); 732.92 Nov 30, 20.0% | No stop. Rebalance only into the 40-60% core band, at most monthly. |
+| LLY | satellite | 1.142 sh, avg 1,281.04; 1,376.94 Dec 1 (+7.5%), 16.6% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. |
+| SPY | core | 2.5776 sh, avg 734.04 (fees in); 739.05 Dec 1, 20.2% | No stop. Rebalance only into the 40-60% band, at most monthly. |
+| QQQ | core | 2.8176 sh, avg 671.04 (fees in); 670.01 Dec 1, 20.0% | No stop. Same rule. |
 
 ## Satellite ideas to research (not triggers; each still needs the entry test)
-- **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): the sector the old rules kept out. NVDA has had a governance shock (CEO resignation and reinstatement); judge it on estimates and trend now, not on a fixed level. Max two names.
+- **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): max two names. On Dec 1 NVDA, MU and AVGO all failed the 15%-of-high test after November's drawdown; AVGO reports Dec 9.
 - **Hyperscalers** (MSFT, AMZN, GOOGL, META): judge on cloud growth and how capex is funded (Oct 28 lesson).
 - **Energy** (XLE): only with a supply thesis that survives a headline reversal; it was sold twice on premium leaks.
 - **Healthcare** (LLY held): obesity and GLP-1 leaders.
 - **Financials / industrials**: banks or capital-goods names with rising estimates if the rate path supports them.
 
-## Instructions for the next run (Tue Dec 1)
-1. Run `python3 scripts/scorecard.py` and act on its FLAGS. Deployment buys answer DEPLOY_CASH and CORE_LIGHT. TURNOVER (9 in 20) is expected: the cap applies after deployment, so it does not block these buys.
-2. Sell: only on a FLAG (STOP_HIT, TRAIL_HIT) or a thesis break. Nothing is live: LLY stop 1,088.89; SPY is core, no stop.
-3. Buy: deployment run 2, QQQ 20% of value on the Dec 1 close (about $1,890; recompute on Dec 1 marks). Core reaches about 40%.
-4. Calendar: November jobs report Fri Dec 4, 8:30 AM ET. Macro reports do not block buys; the old "no new position on Thu Dec 3" rule is gone. Run 3 (a satellite) must not open the day before that name's own earnings.
-5. Dropped by the reset: XLE-R1, LLY's 1,281.04 line, the 12% stop, the AI/Nasdaq test.
-6. Start preparing run 3: name the best satellite candidate with all three entry numbers.
-7. Record marks and the S&P close as usual.
+## Instructions for the next run (Wed Dec 2)
+1. Run `python3 scripts/scorecard.py` and act on its FLAGS. DEPLOY_CASH (cash 43.2%) is answered by today's buy. TURNOVER (10 in 20) is expected during deployment and does not block it.
+2. Sell: only on STOP_HIT, TRAIL_HIT or a thesis break. Nothing is live: LLY stop 1,088.89; SPY and QQQ are core, no stop.
+3. Buy, run 3: the best satellite that passes all three entry tests, 15% of value (about $1,420). Dec 1 checks: NVDA, MU, AVGO and GOOGL fail the trend test (each 28% to 42% under its 52-week high; MU and GOOGL also under their 50-day). Look outside the AI names first: healthcare, financials, industrials, energy with a supply thesis. Do not open a name the day before its own earnings (AVGO Dec 9, MU Dec 17).
+4. If no satellite passes, buy run 4 instead: a core tranche of SPY (the core is SPY 20.2% / QQQ 20.0%), about $930 to bring the core to ~50%. The satellite moves to the next run.
+5. Calendar: November jobs report Fri Dec 4, 8:30 AM ET (BLS). Macro reports do not block buys.
+6. Record marks and the S&P close as usual.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)
 - (2026-11-29) A rule set that only filters entries ends in cash. Two-day confirmation plus tight lines made every buy late and every sell early: up-day capture 1.8%, down-day capture 25.5%, 1 winner in 10 sells. The fix is a permanent core and wider, slower satellite exits.

@@ -1791,6 +1791,55 @@
         },
         "notes": "LLY: Yahoo Finance (not StockTitan) 1,394.32 +1.94 (+0.14%), 'At close: 4:04:05 PM EST', previous close 1,392.38 = cleared Nov 27 close, so the change ties; after hours 1,396.27 at 5:23 PM shown separately. Also Investing.com ID 1.394,32 +1,94 dated 30/11/2026. SPY: Yahoo Finance UK 732.92 +4.60, 'At close: 16:00:00 GMT-5', previous close 728.32 (ties to the Nov 27 close per Massive/Investing dated Nov 30). Diffs 0.00%. Valuation replays: 5,976.19 + 1.142 x 1,394.32 + 2.5776 x 732.92 = 9,457.68. No sell rule fired: LLY 1,394.32 > 1,088.89 hard stop; trailing stop not armed (highest close ~1,443.5 < 1,537.25); no thesis break found; SPY core has no stop."
       }
+    },
+    {
+      "date": "2026-12-01",
+      "cash": 4085.48,
+      "holdings_value": 5365.26,
+      "total_value": 9450.74,
+      "return_pct": -5.49,
+      "prices": {
+        "LLY": {
+          "price": 1376.94,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-01T21:25:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 739.05,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-01T21:39:00Z",
+          "shares": 2.5776
+        },
+        "QQQ": {
+          "price": 670.01,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-01T21:06:00Z",
+          "shares": 2.8176
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-01T22:36:21+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1376.94,
+            "source": "https://markets.financialcontent.com/stocks/quote?Symbol=NY%3ALLY",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 739.05,
+            "source": "https://markets.financialcontent.com/stocks/quote?Symbol=NY%3ASPY",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 670.01,
+            "source": "https://markets.financialcontent.com/stocks/quote?Symbol=NQ%3AQQQ",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from FinancialContent (not StockTitan), each labelled 'Official Closing Price ... Dec 1, 2026' with the previous close tying to the cleared Nov 30 close. LLY 1,376.94 -17.38 (-1.25%), 'Official Closing Price Updated: 4:04 PM EST', prev 1,394.32, range 1,372.74-1,420.17; second non-StockTitan source Fox Business 1,378.10 -16.13 'Last Updated: Dec 1, 2026, 4:00 PM' (0.08% off; its prev close 1,394.23 and 'EDT' label do not tie exactly, so supporting only). SPY 739.05 +6.13 (+0.84%), 'Official Closing Price Updated: 4:10 PM EST', prev 732.92, range 733.44-740.24 (a 2:36 PM delayed page on the BPAS skin read 738.71, rejected as intraday). QQQ 670.01 +11.86, 'Official Closing Price Updated: 4:15 PM EST', prev 658.15. Diffs 0.00%. Valuation replays: 4,085.48 + 1.142 x 1,376.94 + 2.5776 x 739.05 + 2.8176 x 670.01 = 9,450.74. No sell rule fired: LLY 1,376.94 > 1,088.89 hard stop; trailing stop not armed (highest close 1,443.50 on Nov 13 < 1,537.25); no thesis break (Biolojic antibody collaboration is a small BD deal); SPY/QQQ core have no stop."
+      }
     }
   ]
 }

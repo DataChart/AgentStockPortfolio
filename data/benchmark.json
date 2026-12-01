@@ -490,6 +490,20 @@
         "diff_pct": 0.0,
         "notes": "Fox Business (a different site from the recorded AP/WRAL), published Nov 30 4:20 PM EST: S&P 500 7,344.73, up 47.24 (+0.65%); Dow 50,823.73 (+48.79); Nasdaq 24,479.21 (+349.71). 7,297.49 (cleared Nov 27) + 47.24 = 7,344.73 ties. Diff 0.00%. Also Longbridge (Nov 30 21:29 UTC): 'the S&P 500 Index closed at 7,344.73, up 47.24 points or 0.65%'. Not used: Cestrian 7,349.15 (2:54 PM intraday)."
       }
+    },
+    {
+      "date": "2026-12-01",
+      "close": 7404.2,
+      "source": "https://tvnewscheck.com/business/article/dow-adds-112-nasdaq-rallies-321-sp-500-rises-59/",
+      "timestamp": "2026-12-01T21:27:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-01T22:36:27+00:00",
+        "verified_close": 7404.2,
+        "verified_source": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street",
+        "diff_pct": 0.0,
+        "notes": "AP (Stan Choe) on BNN Bloomberg, a different site from the recorded TVNewsCheck, updated Dec 1 4:24 PM EST: S&P 500 up 59.47 to 7,404.20 (+0.8%); Dow +111.60 to 50,935.33; Nasdaq +320.84 to 24,800.05. 7,344.73 (cleared Nov 30) + 59.47 = 7,404.20 ties. Diff 0.00%. Also Yahoo Finance US live blog ticker 'U.S. markets closed' 7,404.20 +59.47 +0.81%, and Longbridge (Dec 1 21:45 UTC) 'closed up 59.47 points, or 0.81%, at 7,404.20'. Not used: Reuters on MarketScreener 7,400.21 (2:01 PM intraday); urgent.news rewrite 7,405.51 (unlabelled, not an established outlet)."
+      }
     }
   ]
 }
