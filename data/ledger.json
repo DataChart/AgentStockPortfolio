@@ -814,6 +814,41 @@
         ],
         "notes": "FinancialContent (not StockTitan): QQQ 670.01 +11.86 (+1.80%), 'Official Closing Price Updated: 4:15 PM EST, Dec 1, 2026', previous close 658.15, open 661.38, range 659.50-671.01. 658.15 is the Nov 30 close (also StatMuse's November monthly close), so the change ties. Diff 0.00%. Also Unusual Whales (Dec 1 4:22 PM EST): 'QQQ closed at $670.01, up 1.8%'. Rejected: FinancialContent WSS page (12:43 PM intraday). Rule on main: deployment run 2 'Core tranche: QQQ, 20% of value'. QQQ is in core_tickers; 19.98% of value < 35% cap; core 40.1% (in 40-60% band); 3 positions (max 7); only trade today (buy limit 1), Tuesday; TURNOVER 8-in-20 cap applies after deployment per the playbook. Size: pre-trade value 9,453.63 x 20% = 1,890.73; cash_delta -1,890.71 (2.8176 x 670.68 + 1.00). Cash 5,976.19 - 1,890.71 = 4,085.48 replays."
       }
+    },
+    {
+      "id": "T0024",
+      "date": "2026-12-02",
+      "action": "BUY",
+      "ticker": "SPY",
+      "shares": 1.2929,
+      "quote_price": 738.86,
+      "price_source": "https://markets.financialcontent.com/stocks/quote?Symbol=SPY",
+      "price_timestamp": "2026-12-02T21:10:00Z",
+      "exec_price": 739.5989,
+      "gross": 956.23,
+      "commission": 1.0,
+      "slippage_cost": 0.96,
+      "cash_delta": -957.23,
+      "cash_after": 3128.25,
+      "rationale": "Core tranche (deployment run 4, moved up as run 3's written fallback): SPY tracks the S&P 500 and is the book's way of keeping pace with the market. No satellite passed all three entry tests on Dec 2 (REGN, AMGN, ARGX, MRNA and GE failed the 15% upside test against consensus targets; BAC, C, JPM and WFC failed the trend test), so the plan's fallback applies. This brings the core to about 50% of value and cash to about 33%; the core has no stop and is only rebalanced into its 40-60% band.",
+      "prev_hash": "abb8471ac7f1985907fb9c03f6495b751617ff5a3cbe7c07db2680fae8886302",
+      "hash": "94ba735957719bd45ee22b0edf0e6c1f76d35a77c441953609ce7a4f92982cb7",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-02T22:33:44+00:00",
+        "verified_price": 738.86,
+        "verified_source": "https://stocktitan.net/overview/SPY/",
+        "price_diff_pct": 0.0,
+        "checks": [
+          "hash chain",
+          "fee math",
+          "cash balance",
+          "daily limits",
+          "holdings",
+          "independent price"
+        ],
+        "notes": "StockTitan (not FinancialContent): 'State Street SPDR S&P 500 ETF Trust (SPY) closed at $738.86 on December 2, 2026', last updated Dec 2 16:24 EST (its $738.00 box is after-hours, not used). Supporting: Investing.com CA 738.86 -0.19 (-0.03%), prev close 739.05 = cleared Dec 1 close, range 736.75-741.32 (15:59:59 label, supporting only). Diff 0.00%. Rule on main: instruction 4 fallback (no satellite passed run 3) 'core tranche of SPY ... about $930 to bring the core to ~50%'. Spot-checked REGN (consensus $991 vs 1,007.41, StockAnalysis) and AMGN (consensus $436.87 vs 481.78; Wells Fargo $550 = +14.2%, MarketBeat) upside fails. Size $957.23 = 50% of pre-trade value 9,478.07 less core 3,781.74; core 50.0%, SPY 30.2% < 35% cap, 3 positions, only buy today (Wed), SPY in core_tickers. Cash 4,085.48 - 957.23 = 3,128.25 replays."
+      }
     }
   ]
 }

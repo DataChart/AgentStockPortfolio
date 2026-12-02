@@ -504,6 +504,20 @@
         "diff_pct": 0.0,
         "notes": "AP (Stan Choe) on BNN Bloomberg, a different site from the recorded TVNewsCheck, updated Dec 1 4:24 PM EST: S&P 500 up 59.47 to 7,404.20 (+0.8%); Dow +111.60 to 50,935.33; Nasdaq +320.84 to 24,800.05. 7,344.73 (cleared Nov 30) + 59.47 = 7,404.20 ties. Diff 0.00%. Also Yahoo Finance US live blog ticker 'U.S. markets closed' 7,404.20 +59.47 +0.81%, and Longbridge (Dec 1 21:45 UTC) 'closed up 59.47 points, or 0.81%, at 7,404.20'. Not used: Reuters on MarketScreener 7,400.21 (2:01 PM intraday); urgent.news rewrite 7,405.51 (unlabelled, not an established outlet)."
       }
+    },
+    {
+      "date": "2026-12-02",
+      "close": 7401.26,
+      "source": "https://thelibraryestate.com/united-states-markets-closing-report-dow-rises-a-seventh-day-as-nvidia-drag-pulls-nasdaq-lower-dec-2-2026/",
+      "timestamp": "2026-12-02T22:18:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-02T22:33:44+00:00",
+        "verified_close": 7401.26,
+        "verified_source": "https://bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress",
+        "diff_pct": 0.0,
+        "notes": "AP (Stan Choe) on BNN Bloomberg, updated Dec 2 4:34 PM EST: 'the S&P 500 edged down 2.94 points to 7,401.26'; Dow +321.99 to 51,257.32; Nasdaq -111.03 to 24,689.01. 7,404.20 (cleared Dec 1) - 2.94 = 7,401.26 ties. Diff 0.00%. Also Finwire (Dec 2 9:27 PM) 'the S&P 500 slipped 0.04% to 7,401.26'."
+      }
     }
   ]
 }

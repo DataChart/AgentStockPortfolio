@@ -40,31 +40,31 @@ Target by Dec 31: core ~50%, satellites ~45%, cash ~5%, so 2027 starts fully inv
 |---|---|
 | 1 | Core tranche: SPY, 20% of value (done Nov 30) |
 | 2 | Core tranche: QQQ, 20% of value (done Dec 1) |
-| 3 | Best satellite that passes the entry test, 15% |
-| 4 | Core tranche: SPY or QQQ to bring the core to ~50% |
+| 3 | No satellite passed on Dec 2; run 4 bought instead |
+| 4 | Core tranche: SPY to bring the core to ~50% (done Dec 2) |
 | 5 to 8 | One satellite per run until 3 to 5 are held and cash is under 10% |
 If no satellite qualifies on a run, buy the next core tranche instead, then shift the satellite to the following run. Satellites can replace part of the core later; selling core to fund a satellite counts as that day's sell.
 
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,281.04; 1,376.94 Dec 1 (+7.5%), 16.6% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. |
-| SPY | core | 2.5776 sh, avg 734.04 (fees in); 739.05 Dec 1, 20.2% | No stop. Rebalance only into the 40-60% band, at most monthly. |
-| QQQ | core | 2.8176 sh, avg 671.04 (fees in); 670.01 Dec 1, 20.0% | No stop. Same rule. |
+| LLY | satellite | 1.142 sh, avg 1,281.04; 1,410.55 Dec 2 (+10.1%), 17.0% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. |
+| SPY | core | 3.8705 sh, avg 736.16 (fees in); 738.86 Dec 2, 30.2% | No stop. Rebalance only into the 40-60% band, at most monthly. |
+| QQQ | core | 2.8176 sh, avg 671.04 (fees in); 666.26 Dec 2, 19.8% | No stop. Same rule. |
 
 ## Satellite ideas to research (not triggers; each still needs the entry test)
 - **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): max two names. On Dec 1 NVDA, MU and AVGO all failed the 15%-of-high test after November's drawdown; AVGO reports Dec 9.
 - **Hyperscalers** (MSFT, AMZN, GOOGL, META): judge on cloud growth and how capex is funded (Oct 28 lesson).
 - **Energy** (XLE): only with a supply thesis that survives a headline reversal; it was sold twice on premium leaks.
-- **Healthcare** (LLY held): obesity and GLP-1 leaders.
+- **Healthcare** (LLY held): obesity and GLP-1 leaders. Dec 2: REGN, AMGN, ARGX, MRNA pass trend but trade at or near consensus.
 - **Financials / industrials**: banks or capital-goods names with rising estimates if the rate path supports them.
 
-## Instructions for the next run (Wed Dec 2)
-1. Run `python3 scripts/scorecard.py` and act on its FLAGS. DEPLOY_CASH (cash 43.2%) is answered by today's buy. TURNOVER (10 in 20) is expected during deployment and does not block it.
+## Instructions for the next run (Thu Dec 3)
+1. Run `python3 scripts/scorecard.py` and act on its FLAGS. DEPLOY_CASH (cash 33.0%) is answered by today's buy. TURNOVER (11 in 20) is expected during deployment and does not block it.
 2. Sell: only on STOP_HIT, TRAIL_HIT or a thesis break. Nothing is live: LLY stop 1,088.89; SPY and QQQ are core, no stop.
-3. Buy, run 3: the best satellite that passes all three entry tests, 15% of value (about $1,420). Dec 1 checks: NVDA, MU, AVGO and GOOGL fail the trend test (each 28% to 42% under its 52-week high; MU and GOOGL also under their 50-day). Look outside the AI names first: healthcare, financials, industrials, energy with a supply thesis. Do not open a name the day before its own earnings (AVGO Dec 9, MU Dec 17).
-4. If no satellite passes, buy run 4 instead: a core tranche of SPY (the core is SPY 20.2% / QQQ 20.0%), about $930 to bring the core to ~50%. The satellite moves to the next run.
-5. Calendar: November jobs report Fri Dec 4, 8:30 AM ET (BLS). Macro reports do not block buys.
+3. Buy, run 5: the best satellite that passes all three entry tests, 15% of value (about $1,420). Dec 2: banks (BAC, C, JPM, WFC) fail trend; REGN, AMGN, ARGX, MRNA, GE fail upside. Try industrials, energy, other financials. Not the day before its own earnings (AVGO Dec 9, MU Dec 17).
+4. If no satellite passes: a QQQ core tranche of about 10% of value (~$945), taking the core to ~60%, the top of its band (SPY 30.2% / QQQ 19.8% now). After that the core is full and remaining cash waits for satellites.
+5. Calendar: November jobs report Fri Dec 4, 8:30 AM ET (BLS); Fed meets Dec 9. Macro reports do not block buys.
 6. Record marks and the S&P close as usual.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)
