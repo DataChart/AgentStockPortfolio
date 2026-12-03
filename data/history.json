@@ -1889,6 +1889,66 @@
         },
         "notes": "SPY 738.86 and QQQ 666.26 from StockTitan ('closed at $738.86 / $666.26 on December 2, 2026', updated 16:24 / 16:28 EST), a different site from the recorded FinancialContent; SPY also Investing.com CA 738.86 prev 739.05 (ties to Dec 1). LLY 1,410.55 from FinancialContent AP skin, 'Official Closing Price', 'Updated: 4:10 PM EST, Dec 2, 2026', +33.61 (+2.44%), prev close 1,376.94 (= cleared Dec 1 close), range 1,390.55-1,423.50; recorded source was StockTitan. Also Investing.com CA LLY 1,410.55 +33.61, prev 1,376.94 (supporting). Diffs 0.00%. Valuation: 3,128.25 + 1.142 x 1,410.55 + 3.8705 x 738.86 + 2.8176 x 666.26 = 9,476.11. No sell rule fired: LLY 1,410.55 > 1,088.89 hard stop; trailing not armed (highest close 1,443.50 Nov 13 < 1,537.25); Dec 2 Jaypirca ASH data (investor.lilly.com) is not a thesis break; SPY/QQQ core, no stop."
       }
+    },
+    {
+      "date": "2026-12-03",
+      "cash": 1707.52,
+      "holdings_value": 7761.65,
+      "total_value": 9469.17,
+      "return_pct": -5.31,
+      "prices": {
+        "LLY": {
+          "price": 1390.95,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-03T21:37:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 739.18,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-03T21:01:00Z",
+          "shares": 3.8705
+        },
+        "QQQ": {
+          "price": 672.16,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-03T22:00:00Z",
+          "shares": 2.8176
+        },
+        "XYZ": {
+          "price": 78.12,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-03T21:07:00Z",
+          "shares": 18.1556
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-03T22:43:00+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1390.95,
+            "source": "https://id.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 739.18,
+            "source": "https://adalytica.com/news/spy-qqq-tech-leadership-returns-09f0dd3a",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 672.16,
+            "source": "https://adalytica.com/news/spy-qqq-tech-leadership-returns-09f0dd3a",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 78.12,
+            "source": "https://stocktwits.com/symbol/XYZ",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from sites other than StockTitan. SPY 739.18 and QQQ 672.16: Adalytica, Dec 3 9:48 PM GMT, 'SPY closed at 739.18 on Thursday' and 'QQQ finished at 672.16'; ties to cleared Dec 2 closes (+0.32 from 738.86, +5.90 from 666.26 per Investing.com ID). LLY 1,390.95: Investing.com ID historical-data daily row 03/12/2026 (open 1,413.00, high 1,415.36, low 1,374.66, -1.39%), prior rows 1,410.55 (Dec 2) and 1,376.94 (Dec 1) match cleared closes; TradingView also shows 1,390.95 (supporting). XYZ 78.12: Stocktwits 'Closed $78.12', 4:44 PM EST; ties to the 79.81 Dec 2 close (Tickeron). Diffs 0.00%. Valuation 1,707.52 + 1.142 x 1,390.95 + 3.8705 x 739.18 + 2.8176 x 672.16 + 18.1556 x 78.12 = 9,469.17. Day -6.94 (-0.07%) reconciles: LLY -22.38, SPY +1.24, QQQ +16.62, buy costs -2.41. No sell rule fired: LLY 1,390.95 > 1,088.89 stop; trailing not armed (highest close 1,443.50 < 1,537.25); Novo 25 mg Ozempic pill approval is competition, not a thesis break; XYZ 78.12 > 66.515 stop."
+      }
     }
   ]
 }

@@ -518,6 +518,20 @@
         "diff_pct": 0.0,
         "notes": "AP (Stan Choe) on BNN Bloomberg, updated Dec 2 4:34 PM EST: 'the S&P 500 edged down 2.94 points to 7,401.26'; Dow +321.99 to 51,257.32; Nasdaq -111.03 to 24,689.01. 7,404.20 (cleared Dec 1) - 2.94 = 7,401.26 ties. Diff 0.00%. Also Finwire (Dec 2 9:27 PM) 'the S&P 500 slipped 0.04% to 7,401.26'."
       }
+    },
+    {
+      "date": "2026-12-03",
+      "close": 7405.98,
+      "source": "https://krmg.com/2026/12/03/how-major-us-stock-indexes-fared-thursday-12-3-2026/",
+      "timestamp": "2026-12-03T21:20:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-03T22:43:00+00:00",
+        "verified_close": 7405.98,
+        "verified_source": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+        "diff_pct": 0.0,
+        "notes": "Yahoo Finance live blog (not KRMG/AP): S&P 500 7,405.98, +4.72 (+0.06%); Dow 51,156.87 -100.45; Nasdaq 24,773.02 +84.01, all matching the AP table. Ties: 7,401.26 (cleared Dec 2) + 4.72 = 7,405.98. Supporting: Motley Fool Dec 3 4:45 PM EST 'S&P 500 7,406, +0.07%'. Diff 0.00%."
+      }
     }
   ]
 }

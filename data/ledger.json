@@ -849,6 +849,41 @@
         ],
         "notes": "StockTitan (not FinancialContent): 'State Street SPDR S&P 500 ETF Trust (SPY) closed at $738.86 on December 2, 2026', last updated Dec 2 16:24 EST (its $738.00 box is after-hours, not used). Supporting: Investing.com CA 738.86 -0.19 (-0.03%), prev close 739.05 = cleared Dec 1 close, range 736.75-741.32 (15:59:59 label, supporting only). Diff 0.00%. Rule on main: instruction 4 fallback (no satellite passed run 3) 'core tranche of SPY ... about $930 to bring the core to ~50%'. Spot-checked REGN (consensus $991 vs 1,007.41, StockAnalysis) and AMGN (consensus $436.87 vs 481.78; Wells Fargo $550 = +14.2%, MarketBeat) upside fails. Size $957.23 = 50% of pre-trade value 9,478.07 less core 3,781.74; core 50.0%, SPY 30.2% < 35% cap, 3 positions, only buy today (Wed), SPY in core_tickers. Cash 4,085.48 - 957.23 = 3,128.25 replays."
       }
+    },
+    {
+      "id": "T0025",
+      "date": "2026-12-03",
+      "action": "BUY",
+      "ticker": "XYZ",
+      "shares": 18.1556,
+      "quote_price": 78.12,
+      "price_source": "https://stocktitan.net/overview/XYZ/",
+      "price_timestamp": "2026-12-03T21:07:00Z",
+      "exec_price": 78.1981,
+      "gross": 1419.73,
+      "commission": 1.0,
+      "slippage_cost": 1.42,
+      "cash_delta": -1420.73,
+      "cash_after": 1707.52,
+      "rationale": "Satellite (deployment run 5). Block runs Square (merchant payments) and Cash App; Q3 gross profit rose 22% to $3.24B, adjusted EPS of $1.13 beat $1.03, and it raised full-year guidance for the third straight quarter, with a preliminary 2027 outlook of at least 15% gross-profit growth and 30% adjusted operating-income growth. Trend: the $78.12 close is above the 50-day average ($77.20, Investing.com) and 12.6% below the 52-week high ($89.40); the consensus target of about $101 implies +29%. Risks are its bitcoin exposure (bitcoin hit a two-year low today) and $2.87B of new debt; sell on a close below about $66.47 (15% stop) or if guidance is cut or the 2027 outlook is withdrawn.",
+      "prev_hash": "94ba735957719bd45ee22b0edf0e6c1f76d35a77c441953609ce7a4f92982cb7",
+      "hash": "40a68a77683ae8127bb040ef8069b6215bf26ccb15c1f42fd0f223fb2ef37c24",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-03T22:42:59+00:00",
+        "verified_price": 78.12,
+        "verified_source": "https://stocktwits.com/symbol/XYZ",
+        "price_diff_pct": 0.0,
+        "checks": [
+          "hash chain",
+          "fee math",
+          "cash balance",
+          "daily limits",
+          "holdings",
+          "independent price"
+        ],
+        "notes": "Stocktwits (not StockTitan): 'Closed $78.12' under Today, updated 4:44 PM EST, after-hours +0.33 on top. Ties: -1.69 (-2.12%) from the Dec 2 close 79.81 (Tickeron Dec 3: 'prior official close of $79.81'). Supporting: Investing.com ID historical data row 03/12/2026 close 78,12 (open 77,50, high 78,33, low 74,92, -2.12%). Diff 0.00%. Entry tests checked independently: Q3 GP +22% to $3.24B, adj EPS 1.13 vs 1.03, third guidance raise, 2027 GP >=15% / adj op income +30% (SiliconANGLE Nov 3); 50-day 77.92 computed from Yahoo daily closes (Sep 10 to Dec 1) plus Dec 2 79.81 and Dec 3 78.12, vs research's 77.20, so the close passes by only +0.26%; 52-week high 89.40 (Investing ID, Fool, Robinhood) = -12.6%; consensus mean $101.52 from 48 analysts (MarketScreener) = +30.0%, TIKR $101 = +29.3%. Next report Feb 24-25, 2027 (MarketScreener / Investing ID, TradingView), not Dec 4. Rules on main: run 5 satellite at 15% ($1,420.74 of 9,471.59), 4 positions <= 7, XYZ 15.0% < 35%, core 50.2% in 40-60%, only buy on Thu; cash 3,128.25 - 1,420.73 = 1,707.52 replays."
+      }
     }
   ]
 }
