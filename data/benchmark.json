@@ -532,6 +532,20 @@
         "diff_pct": 0.0,
         "notes": "Yahoo Finance live blog (not KRMG/AP): S&P 500 7,405.98, +4.72 (+0.06%); Dow 51,156.87 -100.45; Nasdaq 24,773.02 +84.01, all matching the AP table. Ties: 7,401.26 (cleared Dec 2) + 4.72 = 7,405.98. Supporting: Motley Fool Dec 3 4:45 PM EST 'S&P 500 7,406, +0.07%'. Diff 0.00%."
       }
+    },
+    {
+      "date": "2026-12-04",
+      "close": 7297.07,
+      "source": "https://www.947qdr.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+      "timestamp": "2026-12-04T22:11:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-04T22:35:47+00:00",
+        "verified_close": 7297.07,
+        "verified_source": "https://thecircuitry.to/article/sp-500-falls-147-to-729707-as-nasdaq-drops-237-on-ai-selloff-mx9i33ec",
+        "diff_pct": 0.0,
+        "notes": "The Circuitry (Kiplinger-sourced, not 947qdr/AP), Dec 4 21:33 UTC: 'The S&P 500 fell 1.47% to 7,297.07'; Nasdaq 24,186.78 and Dow 50,760.79 match the AP figures. Ties: 7,405.98 (cleared Dec 3) - 108.91 = 7,297.07 (-1.47%). Supporting: Ad-hoc News '7,297.07 ... 4:00 p.m. EST', prior 7,405.98. Diff 0.00%."
+      }
     }
   ]
 }

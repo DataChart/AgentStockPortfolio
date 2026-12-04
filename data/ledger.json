@@ -884,6 +884,41 @@
         ],
         "notes": "Stocktwits (not StockTitan): 'Closed $78.12' under Today, updated 4:44 PM EST, after-hours +0.33 on top. Ties: -1.69 (-2.12%) from the Dec 2 close 79.81 (Tickeron Dec 3: 'prior official close of $79.81'). Supporting: Investing.com ID historical data row 03/12/2026 close 78,12 (open 77,50, high 78,33, low 74,92, -2.12%). Diff 0.00%. Entry tests checked independently: Q3 GP +22% to $3.24B, adj EPS 1.13 vs 1.03, third guidance raise, 2027 GP >=15% / adj op income +30% (SiliconANGLE Nov 3); 50-day 77.92 computed from Yahoo daily closes (Sep 10 to Dec 1) plus Dec 2 79.81 and Dec 3 78.12, vs research's 77.20, so the close passes by only +0.26%; 52-week high 89.40 (Investing ID, Fool, Robinhood) = -12.6%; consensus mean $101.52 from 48 analysts (MarketScreener) = +30.0%, TIKR $101 = +29.3%. Next report Feb 24-25, 2027 (MarketScreener / Investing ID, TradingView), not Dec 4. Rules on main: run 5 satellite at 15% ($1,420.74 of 9,471.59), 4 positions <= 7, XYZ 15.0% < 35%, core 50.2% in 40-60%, only buy on Thu; cash 3,128.25 - 1,420.73 = 1,707.52 replays."
       }
+    },
+    {
+      "id": "T0026",
+      "date": "2026-12-04",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 1.1455,
+      "quote_price": 654.41,
+      "price_source": "https://stocktitan.net/overview/QQQ/",
+      "price_timestamp": "2026-12-04T21:00:00Z",
+      "exec_price": 655.0644,
+      "gross": 750.38,
+      "commission": 1.0,
+      "slippage_cost": 0.75,
+      "cash_delta": -751.38,
+      "cash_after": 956.14,
+      "rationale": "Core tranche (deployment run 6 fallback): QQQ, the Nasdaq-100 ETF, about 8% of value. No satellite passed all three entry tests on Dec 4 closes (META and AMZN closed under their 50-day averages; CRWD, PANW, FTNT, BIIB and ABBV trade at or above their consensus targets, so upside is under 15%), so the written fallback applies. This takes cash from 18% to about 10% and the core to about 58%, inside the 40-60% band; the core has no stop and is only rebalanced into its band, at most monthly.",
+      "prev_hash": "40a68a77683ae8127bb040ef8069b6215bf26ccb15c1f42fd0f223fb2ef37c24",
+      "hash": "f71edc313b7aa7d0889bc2140bb24b37dabf1076295f9cf5c9c9c4fc459d540c",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-04T22:35:47+00:00",
+        "verified_price": 654.41,
+        "verified_source": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04",
+        "price_diff_pct": 0.0,
+        "checks": [
+          "hash chain",
+          "fee math",
+          "cash balance",
+          "daily limits",
+          "holdings",
+          "independent price"
+        ],
+        "notes": "Unusual Whales market-close story (not StockTitan), Dec 4 4:23 PM EST: 'QQQ closed at $654.41, down 2.6%'. Ties: 672.16 (cleared Dec 3) - 17.75 = 654.41 (-2.64%). Supporting: MarketAlleys Closing Tape 2026-12-04 (data as of 21:01 UTC) QQQ $654.41 -2.64%. Diff 0.00%. Rules on main (Dec 3 strategy, run 6 step 4): no satellite passed all three tests (spot-checked: CRWD 265.25 and PANW 464.74 above StockAnalysis consensus means 249.42 / 409.72; META 625.70 under its 668.84 50-day and 19.5% off its 777.59 high; AMZN 254.52 under a 50-day of 255.80 computed from 50 read daily closes), so the QQQ fallback of ~8% applied: 8% of 9,392.60 = 751.41, spent 751.38. After: QQQ 27.6% (<35%), core 57.6% (40-60%), cash 956.14 (10.2%, >$250 floor), 4 positions (<=7), one buy today. Fill 654.41 x 1.001 = 655.0644; gross 750.38 + 1.00 commission replays."
+      }
     }
   ]
 }

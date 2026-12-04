@@ -1949,6 +1949,66 @@
         },
         "notes": "All from sites other than StockTitan. SPY 739.18 and QQQ 672.16: Adalytica, Dec 3 9:48 PM GMT, 'SPY closed at 739.18 on Thursday' and 'QQQ finished at 672.16'; ties to cleared Dec 2 closes (+0.32 from 738.86, +5.90 from 666.26 per Investing.com ID). LLY 1,390.95: Investing.com ID historical-data daily row 03/12/2026 (open 1,413.00, high 1,415.36, low 1,374.66, -1.39%), prior rows 1,410.55 (Dec 2) and 1,376.94 (Dec 1) match cleared closes; TradingView also shows 1,390.95 (supporting). XYZ 78.12: Stocktwits 'Closed $78.12', 4:44 PM EST; ties to the 79.81 Dec 2 close (Tickeron). Diffs 0.00%. Valuation 1,707.52 + 1.142 x 1,390.95 + 3.8705 x 739.18 + 2.8176 x 672.16 + 18.1556 x 78.12 = 9,469.17. Day -6.94 (-0.07%) reconciles: LLY -22.38, SPY +1.24, QQQ +16.62, buy costs -2.41. No sell rule fired: LLY 1,390.95 > 1,088.89 stop; trailing not armed (highest close 1,443.50 < 1,537.25); Novo 25 mg Ozempic pill approval is competition, not a thesis break; XYZ 78.12 > 66.515 stop."
       }
+    },
+    {
+      "date": "2026-12-04",
+      "cash": 956.14,
+      "holdings_value": 8434.71,
+      "total_value": 9390.85,
+      "return_pct": -6.09,
+      "prices": {
+        "LLY": {
+          "price": 1424.07,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-04T21:11:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 728.08,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-04T21:00:00Z",
+          "shares": 3.8705
+        },
+        "QQQ": {
+          "price": 654.41,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-04T21:00:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 76.94,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-04T21:01:00Z",
+          "shares": 18.1556
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-04T22:35:47+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1424.07,
+            "source": "https://www.coinglass.com/stocks/LLY",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 728.08,
+            "source": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 654.41,
+            "source": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 76.94,
+            "source": "https://seekingalpha.com/symbol/XYZ",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from sites other than StockTitan. QQQ 654.41 and SPY 728.08: Unusual Whales close story, Dec 4 4:23 PM EST ('QQQ closed at $654.41', 'SPY lost 1.5% to $728.08'); MarketAlleys Closing Tape (21:01 UTC) supports both. Ties to cleared Dec 3 closes 672.16 (-17.75) and 739.18 (-11.10). LLY 1,424.07: CoinGlass 'Closed: 12-04 21:00 (UTC+0)', +33.12 (+2.38%), prev close 1,390.95 = cleared Dec 3 close. XYZ 76.94: Seeking Alpha '$76.94 -1.18 (-1.51%) 4:00 PM 12/04/26', prev close 78.12 = cleared Dec 3; Upstox 76.94 supporting only (3:59 PM ET stamp). Diffs 0.00%. Valuation 956.14 + 1.142 x 1,424.07 + 3.8705 x 728.08 + 3.9631 x 654.41 + 18.1556 x 76.94 = 9,390.85; day -78.32 (-0.83%) vs S&P -1.47% reconciles. No sell rule fired: LLY 1,424.07 > 1,088.89 stop, trailing not armed (high close 1,443.50 < 1,537.25); XYZ 76.94 > 66.515 stop, in min hold; Dec 4 8-K is the known debt package with no guidance content."
+      }
     }
   ]
 }
