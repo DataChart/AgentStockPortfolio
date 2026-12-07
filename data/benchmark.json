@@ -546,6 +546,20 @@
         "diff_pct": 0.0,
         "notes": "The Circuitry (Kiplinger-sourced, not 947qdr/AP), Dec 4 21:33 UTC: 'The S&P 500 fell 1.47% to 7,297.07'; Nasdaq 24,186.78 and Dow 50,760.79 match the AP figures. Ties: 7,405.98 (cleared Dec 3) - 108.91 = 7,297.07 (-1.47%). Supporting: Ad-hoc News '7,297.07 ... 4:00 p.m. EST', prior 7,405.98. Diff 0.00%."
       }
+    },
+    {
+      "date": "2026-12-07",
+      "close": 7222.54,
+      "source": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026",
+      "timestamp": "2026-12-07T21:39:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-07T22:32:02+00:00",
+        "verified_close": 7222.54,
+        "verified_source": "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html",
+        "diff_pct": 0.0,
+        "notes": "AP closing story (Damian J. Troise, AP Business Writer) on LancasterOnline, Dec 7: 'All told, the S&P 500 fell 74.53 points to 7,222.54'; Dow -340.18 to 50,420.61, Nasdaq -360.74 to 23,826.04 (the Nasdaq figure matches the recorded Company Chronicle story). Ties: 7,297.07 (cleared Dec 4) - 74.53 = 7,222.54 (-1.02%). The AP wire (CMG/local10 copies, 4:18 PM) says 'fell 1%'. The 24/7 Wall St 7,218.43 (-1.08%) is not supported by AP; Reuters' 7,209.11 on Euronext was posted 19:40 UTC (intraday). Investrade 7,222 (-74.50, -1.02%) supporting. Diff 0.00%."
+      }
     }
   ]
 }

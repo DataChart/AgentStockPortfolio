@@ -2009,6 +2009,66 @@
         },
         "notes": "All from sites other than StockTitan. QQQ 654.41 and SPY 728.08: Unusual Whales close story, Dec 4 4:23 PM EST ('QQQ closed at $654.41', 'SPY lost 1.5% to $728.08'); MarketAlleys Closing Tape (21:01 UTC) supports both. Ties to cleared Dec 3 closes 672.16 (-17.75) and 739.18 (-11.10). LLY 1,424.07: CoinGlass 'Closed: 12-04 21:00 (UTC+0)', +33.12 (+2.38%), prev close 1,390.95 = cleared Dec 3 close. XYZ 76.94: Seeking Alpha '$76.94 -1.18 (-1.51%) 4:00 PM 12/04/26', prev close 78.12 = cleared Dec 3; Upstox 76.94 supporting only (3:59 PM ET stamp). Diffs 0.00%. Valuation 956.14 + 1.142 x 1,424.07 + 3.8705 x 728.08 + 3.9631 x 654.41 + 18.1556 x 76.94 = 9,390.85; day -78.32 (-0.83%) vs S&P -1.47% reconciles. No sell rule fired: LLY 1,424.07 > 1,088.89 stop, trailing not armed (high close 1,443.50 < 1,537.25); XYZ 76.94 > 66.515 stop, in min hold; Dec 4 8-K is the known debt package with no guidance content."
       }
+    },
+    {
+      "date": "2026-12-07",
+      "cash": 956.14,
+      "holdings_value": 8389.21,
+      "total_value": 9345.35,
+      "return_pct": -6.55,
+      "prices": {
+        "LLY": {
+          "price": 1428.54,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-07T21:45:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 721.14,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-07T21:29:00Z",
+          "shares": 3.8705
+        },
+        "QQQ": {
+          "price": 644.16,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-07T21:26:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 77.87,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-07T21:29:00Z",
+          "shares": 18.1556
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-07T22:31:56+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1428.54,
+            "source": "https://www.coinglass.com/stocks/LLY",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 721.14,
+            "source": "https://unusualwhales.com/news/stock-market-close-tesla-spacex-talks-end-nvidia-2026-12-07",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 644.16,
+            "source": "https://unusualwhales.com/news/stock-market-close-tesla-spacex-talks-end-nvidia-2026-12-07",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 77.87,
+            "source": "https://id.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from sites other than StockTitan. SPY 721.14 and QQQ 644.16: Unusual Whales close story, Dec 7 4:23 PM EST ('SPY closed at $721.14, down 1.0%, while QQQ slid 1.6% to $644.16'); SPY also Investing.com ID historical-data row 07/12/2026 721,14 (-0.95%), MarketChameleon 'Last close $644.16 (December 7, 2026)' supports QQQ. Ties to cleared Dec 4 closes 728.08 (-6.94) and 654.41 (-10.25). LLY 1,428.54: CoinGlass 'Closed: 12-07 21:00 (UTC+0)', +4.47 (+0.31%), prev close 1,424.07 = cleared Dec 4 close. XYZ 77.87: Investing.com ID historical-data daily row 07/12/2026 (open 76.64, high 79.41, low 76.52, +1.21%), prior rows 76.94 (Dec 4) and 78.12 (Dec 3) match cleared closes. Diffs 0.00%. Valuation 956.14 + 1.142 x 1,428.54 + 3.8705 x 721.14 + 3.9631 x 644.16 + 18.1556 x 77.87 = 9,345.35; day -45.50 (-0.48%) vs S&P -1.02% reconciles. No sell rule fired: LLY 1,428.54 > 1,088.89 stop, trailing not armed (high close 1,443.50 < 1,537.25); XYZ 77.87 > 66.515 stop, in min hold to Dec 17. LLY Dec 7 8-K (SEC, Item 8.01): Q1 2027 dividend $1.99 (+15% from $1.73) and a new $30B buyback; no guidance content, not a thesis break."
+      }
     }
   ]
 }
