@@ -41,32 +41,31 @@ Target by Dec 31: core ~50%, satellites ~45%, cash ~5%, so 2027 starts fully inv
 | 4 | Core tranche: SPY to bring the core to ~50% (done Dec 2) |
 | 5 | Satellite: XYZ, 15% of value (done Dec 3) |
 | 6 | No satellite passed on Dec 4; QQQ fallback tranche, ~8% (done Dec 4) |
-| 7 | No satellite passed on Dec 7; no trade (cash at the 10% line) |
+| 7 | No satellite passed on Dec 7 or Dec 8; no trade (cash at the 10% line) |
 | 7 to 8 | One satellite per run, funded by a SPY trim (that day's sell), until 3 to 5 are held |
 If no satellite qualifies on a run, buy the next core tranche instead, then shift the satellite to the following run. Satellites can replace part of the core later; selling core to fund a satellite counts as that day's sell.
 
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,281.04; 1,428.54 Dec 7 (+11.5%), 17.5% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. |
-| XYZ | satellite | 18.1556 sh, avg 78.25 (fees in); 77.87 Dec 7, 15.1% | Hard stop 66.52 (scorecard). Min hold to Dec 17. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or a withdrawn 2027 outlook. Reports Feb 25, 2027. |
-| SPY | core | 3.8705 sh, avg 736.16 (fees in); 721.14 Dec 7, 29.9% | No stop. Rebalance only into the 40-60% band, at most monthly. |
-| QQQ | core | 3.9631 sh, avg 666.67 (fees in); 644.16 Dec 7, 27.3% | No stop. Same rule. |
+| LLY | satellite | 1.142 sh, avg 1,281.04; 1,424.10 Dec 8 (+11.2%), 17.4% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. |
+| XYZ | satellite | 18.1556 sh, avg 78.25 (fees in); 77.84 Dec 8, 15.1% | Hard stop 66.52 (scorecard). Min hold to Dec 17. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or a withdrawn 2027 outlook. Reports Feb 25, 2027. |
+| SPY | core | 3.8705 sh, avg 736.16 (fees in); 724.36 Dec 8, 29.9% | No stop. Rebalance only into the 40-60% band, at most monthly. |
+| QQQ | core | 3.9631 sh, avg 666.67 (fees in); 649.73 Dec 8, 27.5% | No stop. Same rule. |
 
 ## Satellite ideas to research (not triggers; each still needs the entry test)
-- **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): max two. NVDA, MU, AVGO failed trend Dec 1; AVGO reports Dec 9, MU Dec 17.
-- **Hyperscalers**: judge on cloud growth and capex funding (Oct 28 lesson). AMZN: funding skip (Dec 3); under its 50-day Dec 4 and Dec 7 (-0.25%). META 16% off its high Dec 7. MSFT under its 50-day; GOOGL 26% off its high.
+- **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): max two. NVDA (43% off its high Dec 4), MU, AVGO fail trend; AVGO reports Dec 9, MU Dec 17.
+- **Hyperscalers**: judge on cloud growth and capex funding (Oct 28 lesson). AMZN passed the three numbers Dec 8 but stays on the Dec 3 funding skip until the Dec 11 review. META 15.3% off its high Dec 8. MSFT under its 50-day; GOOGL 26% off its high.
 - **Financials / fintech** (XYZ held): V, MA fail upside. Max one more.
 - **Healthcare** (LLY held): REGN, AMGN, ARGX, MRNA, BIIB, ABBV at or near consensus (fail upside); INSM 17% off its high.
-- **Cybersecurity**: CRWD, PANW, FTNT above their 50-days but above consensus targets (fail upside).
-- **Industrials / energy**: GE failed upside; GEV, CAT, PWR under their 50-days in late November; GEV far off its high. DIS, UPS, MSI, TGT, APP fail upside.
+- **Other screened**: CRWD, PANW, FTNT, GE, DIS, UPS, MSI, TGT, APP fail upside; GEV, CAT, PWR, UBER (30% off its high Dec 4) fail trend; GS 21% off (Nov 13 reading).
 
-## Instructions for the next run (Tue Dec 8)
+## Instructions for the next run (Wed Dec 9)
 1. Run `python3 scripts/scorecard.py` and act on its FLAGS. Expect only TURNOVER (deployment is exempt).
 2. Sell: only on STOP_HIT, TRAIL_HIT or a thesis break. Lines: LLY 1,088.89; XYZ 66.52 (min hold to Dec 17). SPY and QQQ have no stop.
-3. Buy, run 7 again: the best satellite that passes all three entry tests on confirmed closes, at about 15% of value. Fund it with a SPY trim first (that day's sell; about $700 on Dec 7 marks) so cash stays at least $250 and the core near 50%. Not a stock that reports Wed Dec 9; not AVGO (reports Dec 9). Compute any thin 50-day margin from daily closes (AMZN is within 0.3%).
-4. If no satellite passes: no trade. Do not add core; cash is at the 10% line.
-5. Calendar: the Fed meets Dec 8-9 and decides Wed Dec 9; a 25 bp hike is widely expected (Reuters, LSEG data, Dec 7). Macro events do not block buys.
+3. Buy, run 7 again: the best satellite that passes all three entry tests on confirmed closes, at about 15% of value. Fund it with a SPY trim first (that day's sell; about $700 on Dec 8 marks) so cash stays at least $250 and the core near 50%. Not a stock that reports Thu Dec 10; not AVGO (reports Dec 9 after the close). Compute any thin trend margin from daily closes. AMZN: funding skip stands until the Dec 11 review.
+4. No satellite passes: no trade, no core add (cash at the 10% line).
+5. The Fed decides Wed Dec 9, 2:00 pm ET; a hike is expected (AP, Dec 8). Macro does not block buys; decide on the 4:00 pm close.
 6. Record marks for all four holdings and the S&P close.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)

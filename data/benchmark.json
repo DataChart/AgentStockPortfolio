@@ -560,6 +560,20 @@
         "diff_pct": 0.0,
         "notes": "AP closing story (Damian J. Troise, AP Business Writer) on LancasterOnline, Dec 7: 'All told, the S&P 500 fell 74.53 points to 7,222.54'; Dow -340.18 to 50,420.61, Nasdaq -360.74 to 23,826.04 (the Nasdaq figure matches the recorded Company Chronicle story). Ties: 7,297.07 (cleared Dec 4) - 74.53 = 7,222.54 (-1.02%). The AP wire (CMG/local10 copies, 4:18 PM) says 'fell 1%'. The 24/7 Wall St 7,218.43 (-1.08%) is not supported by AP; Reuters' 7,209.11 on Euronext was posted 19:40 UTC (intraday). Investrade 7,222 (-74.50, -1.02%) supporting. Diff 0.00%."
       }
+    },
+    {
+      "date": "2026-12-08",
+      "close": 7257.08,
+      "source": "https://www.union-bulletin.com/news/world/technology-stocks-rebound-pushing-the-s-p-500-dow-and-nasdaq-higher/article_9c39f36e-509d-5796-b78d-23d82471e753.html",
+      "timestamp": "2026-12-08T21:59:45Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-08T22:31:10+00:00",
+        "verified_close": 7257.08,
+        "verified_source": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
+        "diff_pct": 0.0,
+        "notes": "Vistap Global daily market summary for Dec 8 (published 21:44 UTC): 'S&P 500 (SPX) | 7,257.08 | +34.54 | +0.48%'; Dow 50,738.80 (+318.19), Nasdaq 24,026.11 (+200.07), matching the recorded AP figures (AP Nasdaq 24,026.10). Ties: 7,222.54 (cleared Dec 7) + 34.54 = 7,257.08. Supporting: AP wire copy on CMG (Damian J. Troise, 4:18 PM) 'The S&P 500 index rose 0.5% Tuesday'. Diff 0.00%."
+      }
     }
   ]
 }
