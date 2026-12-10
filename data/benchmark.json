@@ -588,6 +588,20 @@
         "diff_pct": 0.0,
         "notes": "AP 'How major US stock indexes fared Wednesday 12/9/2026' (Beloud copy, 23:15): 'The S&P 500 rose 0.99 points, or less than 0.1%, to 7,258.07'; Dow -3.63 to 50,735.17; Nasdaq +37.28 to 24,063.38, matching the recorded Yahoo copy. Supporting: Swingfolio US close (21:34 UTC) 'S&P 500 close: 7,258.07 (+0.01%)'. Ties: 7,257.08 (cleared Dec 8) + 0.99 = 7,258.07. Diff 0.00%."
       }
+    },
+    {
+      "date": "2026-12-10",
+      "close": 7046.57,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+      "timestamp": "2026-12-10T21:46:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-10T22:31:53+00:00",
+        "verified_close": 7046.57,
+        "verified_source": "https://investinglive.com/stocks/broad-selloff-in-stocks-and-other-asset-classes-as-market-digest-higher-rates/",
+        "diff_pct": 0.0,
+        "notes": "investingLive close wrap (10/12/2026, 9:40 PM): 'S&P 500: -211.50 points (-2.91%) to 7,046.57'; Nasdaq -729.04 to 23,334.34, matching the recorded AP Yahoo copy (its Dow, 49,153.92 -1,586.16, differs slightly from AP's 49,148.59 -1,586.58). Ties: 7,258.07 (cleared Dec 9) - 211.50 = 7,046.57. Diff 0.00%."
+      }
     }
   ]
 }

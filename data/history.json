@@ -2189,6 +2189,66 @@
         },
         "notes": "All from sites other than StockTitan, each a 4:00 pm close tied to the cleared Dec 8 close. SPY 724.75 and QQQ 653.69: Unusual Whales close story (4:24 PM EST) 'SPY ended at $724.75, up 0.1%' / 'QQQ closed at $653.69, up 0.6%'. SPY also Investing.com ID daily-history row 09/12/2026 724,75 (prior row 724,36 = cleared Dec 8). CoinGlass SPY 724.54 ('Closed: 12-09 21:00') is the last trade before the closing auction, not the official close; 724.75 is the official close (two independent sites), diff 0.03% either way. LLY 1,407.69: CoinGlass 'Closed: 12-09 21:00 (UTC+0)', -16.41 (-1.15%), prev close 1,424.10. XYZ 77.52: Investing.com ID historical-data row 09/12/2026 (open 78.00, high 79.53, low 76.28, -0.41%), prior row 77.84 = cleared Dec 8 close (CoinGlass XYZ and MarketScreener served intraday copies only, not used). Diffs 0.00%. Valuation 956.14 + 1.142 x 1,407.69 + 3.8705 x 724.75 + 3.9631 x 653.69 + 18.1556 x 77.52 = 9,366.93; day -7.34 (-0.08%) vs S&P +0.01% reconciles (LLY -18.74, XYZ -5.81, SPY +1.51, QQQ +15.69). No sell rule fired: LLY > 1,088.89 stop, trailing not armed (high close 1,443.50 < 1,537.25); XYZ > 66.515 stop, min hold to Dec 17."
       }
+    },
+    {
+      "date": "2026-12-10",
+      "cash": 956.14,
+      "holdings_value": 8132.54,
+      "total_value": 9088.68,
+      "return_pct": -9.11,
+      "prices": {
+        "LLY": {
+          "price": 1369.98,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-10T21:40:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 703.5,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-10T21:00:00Z",
+          "shares": 3.8705
+        },
+        "QQQ": {
+          "price": 632.6,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-10T21:00:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 73.7,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-10T21:00:00Z",
+          "shares": 18.1556
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-10T22:31:53+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1369.98,
+            "source": "https://id.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 703.5,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 632.42,
+            "source": "https://unusualwhales.com/news/cpi-report-live-updates-november-2026",
+            "diff_pct": 0.028
+          },
+          "XYZ": {
+            "price": 73.7,
+            "source": "https://id.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from sites other than StockTitan, each a 4:00 pm close tied to the cleared Dec 9 close. SPY 703.50: Investing.com ID daily-history row 10/12/2026 703,50 (open 717,96, high 725,48, low 702,78, -2.93%), prior row 724,75 = cleared Dec 9; also Unusual Whales close story (4:10 pm ET) 'SPY closed at $703.43, down 2.94% from its Wednesday close of $724.75' (0.01%). QQQ 632.42: Unusual Whales close story (4:10 pm ET) 'QQQ closed at $632.42, down 3.25% from $653.69' (diff 0.03% vs recorded 632.60; Investing.com ID QQQ history served only an October copy). LLY 1,369.98: Investing.com ID daily-history row 10/12/2026 1.369,98 (open 1.396,50, high 1.413,18, low 1.364,02, -2.68%), prior row 1.407,69 = cleared Dec 9 (replaces research's MarketBeat last-trade figure; CoinGlass LLY served only a 15:10 UTC intraday copy, not used). XYZ 73.70: Investing.com ID daily-history row 10/12/2026 73,70 (open 76,36, high 77,36, low 73,28, -4.93%), prior row 77,52 = cleared Dec 9. Valuation 956.14 + 1.142 x 1,369.98 + 3.8705 x 703.50 + 3.9631 x 632.60 + 18.1556 x 73.70 = 9,088.68; day -278.25 (-2.97%) vs S&P -2.91% reconciles (LLY -43.06, SPY -82.25, QQQ -83.58, XYZ -69.35). No sell rule fired: LLY > 1,088.89 stop, trailing not armed (high close 1,443.50 < 1,537.25); XYZ > 66.515 stop, min hold to Dec 17."
+      }
     }
   ]
 }
