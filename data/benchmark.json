@@ -574,6 +574,20 @@
         "diff_pct": 0.0,
         "notes": "Vistap Global daily market summary for Dec 8 (published 21:44 UTC): 'S&P 500 (SPX) | 7,257.08 | +34.54 | +0.48%'; Dow 50,738.80 (+318.19), Nasdaq 24,026.11 (+200.07), matching the recorded AP figures (AP Nasdaq 24,026.10). Ties: 7,222.54 (cleared Dec 7) + 34.54 = 7,257.08. Supporting: AP wire copy on CMG (Damian J. Troise, 4:18 PM) 'The S&P 500 index rose 0.5% Tuesday'. Diff 0.00%."
       }
+    },
+    {
+      "date": "2026-12-09",
+      "close": 7258.07,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
+      "timestamp": "2026-12-09T21:19:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-09T22:32:59+00:00",
+        "verified_close": 7258.07,
+        "verified_source": "https://www.beloud.com/news/151637740",
+        "diff_pct": 0.0,
+        "notes": "AP 'How major US stock indexes fared Wednesday 12/9/2026' (Beloud copy, 23:15): 'The S&P 500 rose 0.99 points, or less than 0.1%, to 7,258.07'; Dow -3.63 to 50,735.17; Nasdaq +37.28 to 24,063.38, matching the recorded Yahoo copy. Supporting: Swingfolio US close (21:34 UTC) 'S&P 500 close: 7,258.07 (+0.01%)'. Ties: 7,257.08 (cleared Dec 8) + 0.99 = 7,258.07. Diff 0.00%."
+      }
     }
   ]
 }

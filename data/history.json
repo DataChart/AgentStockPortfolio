@@ -2129,6 +2129,66 @@
         },
         "notes": "All from sites other than StockTitan, each a 4:00 pm close tied to the cleared Dec 7 close. SPY 724.36: CoinGlass 'Closed: 12-08 21:00 (UTC+0)', +3.22 (+0.45%), prev close 721.14; MarketAlleys Closing Tape Dec 8 (21:00 UTC data) also 724.36. QQQ 649.73: Investing.com ID quote 'Tutup 03:59:59', +5.57 (+0.86%), prev close 644.16, FAQ 'Pada 08/12/2026'; supporting MarketAlleys 649.69 (+0.86%; its ticker bar 649.73) and Unusual Whales close story (4:23 PM EST) 'QQQ rose 0.9%'. LLY 1,424.10: CoinGlass 'Closed: 12-08 21:00 (UTC+0)', -4.44 (-0.31%), prev close 1,428.54. XYZ 77.84: Investing.com ID historical-data row 08/12/2026 (open 78.40, high 79.18, low 76.31, -0.04%), prior row 77.87 = cleared Dec 7 close (CoinGlass XYZ page was a stale 16:48 UTC intraday copy, not used). Diffs 0.00%. Valuation 956.14 + 1.142 x 1,424.10 + 3.8705 x 724.36 + 3.9631 x 649.73 + 18.1556 x 77.84 = 9,374.27; day +28.92 (+0.31%) vs S&P +0.48% reconciles. No sell rule fired: LLY > 1,088.89 stop, trailing not armed (high close 1,443.50 Nov 13 < 1,537.25); XYZ > 66.515 stop, min hold to Dec 17."
       }
+    },
+    {
+      "date": "2026-12-09",
+      "cash": 956.14,
+      "holdings_value": 8410.79,
+      "total_value": 9366.93,
+      "return_pct": -6.33,
+      "prices": {
+        "LLY": {
+          "price": 1407.69,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-09T21:14:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 724.75,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-09T21:00:00Z",
+          "shares": 3.8705
+        },
+        "QQQ": {
+          "price": 653.69,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-09T21:07:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 77.52,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-09T21:19:00Z",
+          "shares": 18.1556
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-09T22:32:59+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1407.69,
+            "source": "https://www.coinglass.com/stocks/LLY",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 724.75,
+            "source": "https://unusualwhales.com/news/stock-market-close-fed-hike-broadcom-earnings-2026-12-09",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 653.69,
+            "source": "https://unusualwhales.com/news/stock-market-close-fed-hike-broadcom-earnings-2026-12-09",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 77.52,
+            "source": "https://id.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from sites other than StockTitan, each a 4:00 pm close tied to the cleared Dec 8 close. SPY 724.75 and QQQ 653.69: Unusual Whales close story (4:24 PM EST) 'SPY ended at $724.75, up 0.1%' / 'QQQ closed at $653.69, up 0.6%'. SPY also Investing.com ID daily-history row 09/12/2026 724,75 (prior row 724,36 = cleared Dec 8). CoinGlass SPY 724.54 ('Closed: 12-09 21:00') is the last trade before the closing auction, not the official close; 724.75 is the official close (two independent sites), diff 0.03% either way. LLY 1,407.69: CoinGlass 'Closed: 12-09 21:00 (UTC+0)', -16.41 (-1.15%), prev close 1,424.10. XYZ 77.52: Investing.com ID historical-data row 09/12/2026 (open 78.00, high 79.53, low 76.28, -0.41%), prior row 77.84 = cleared Dec 8 close (CoinGlass XYZ and MarketScreener served intraday copies only, not used). Diffs 0.00%. Valuation 956.14 + 1.142 x 1,407.69 + 3.8705 x 724.75 + 3.9631 x 653.69 + 18.1556 x 77.52 = 9,366.93; day -7.34 (-0.08%) vs S&P +0.01% reconciles (LLY -18.74, XYZ -5.81, SPY +1.51, QQQ +15.69). No sell rule fired: LLY > 1,088.89 stop, trailing not armed (high close 1,443.50 < 1,537.25); XYZ > 66.515 stop, min hold to Dec 17."
+      }
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "starting_cash": 10000.0,
   "cash": 956.14,
-  "holdings_value": 8418.13,
-  "total_value": 9374.27,
-  "return_pct": -6.26,
+  "holdings_value": 8410.79,
+  "total_value": 9366.93,
+  "return_pct": -6.33,
   "realized_pl": -668.8,
   "fees_paid": 68.22,
   "trade_count": 26,
@@ -14,40 +14,40 @@
       "shares": 1.142,
       "cost_basis": 1462.95,
       "avg_cost": 1281.042,
-      "last_price": 1424.1,
-      "market_value": 1626.32,
-      "unrealized_pl": 163.37,
-      "unrealized_pl_pct": 11.17
+      "last_price": 1407.69,
+      "market_value": 1607.58,
+      "unrealized_pl": 144.63,
+      "unrealized_pl_pct": 9.89
     },
     {
       "ticker": "QQQ",
       "shares": 3.9631,
       "cost_basis": 2642.09,
       "avg_cost": 666.6726,
-      "last_price": 649.73,
-      "market_value": 2574.94,
-      "unrealized_pl": -67.15,
-      "unrealized_pl_pct": -2.54
+      "last_price": 653.69,
+      "market_value": 2590.64,
+      "unrealized_pl": -51.45,
+      "unrealized_pl_pct": -1.95
     },
     {
       "ticker": "SPY",
       "shares": 3.8705,
       "cost_basis": 2849.29,
       "avg_cost": 736.1555,
-      "last_price": 724.36,
-      "market_value": 2803.64,
-      "unrealized_pl": -45.65,
-      "unrealized_pl_pct": -1.6
+      "last_price": 724.75,
+      "market_value": 2805.14,
+      "unrealized_pl": -44.15,
+      "unrealized_pl_pct": -1.55
     },
     {
       "ticker": "XYZ",
       "shares": 18.1556,
       "cost_basis": 1420.73,
       "avg_cost": 78.253,
-      "last_price": 77.84,
-      "market_value": 1413.23,
-      "unrealized_pl": -7.5,
-      "unrealized_pl_pct": -0.53
+      "last_price": 77.52,
+      "market_value": 1407.42,
+      "unrealized_pl": -13.31,
+      "unrealized_pl_pct": -0.94
     }
   ]
 }
