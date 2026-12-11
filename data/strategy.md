@@ -18,6 +18,7 @@
 2. *Trend:* the close is above the 50-day moving average and within 15% of the 52-week high. No buying a falling chart because it looks cheap.
 3. *Expected upside of at least 15%* over the holding horizon. **"Analyst targets" means the consensus (mean) target from a cited, dated aggregator**, not one analyst's or the Street-high target. A peer multiple or a dated catalyst may be used instead only with the arithmetic written out. (Settled Dec 3; not applied to past screens.)
 No two-day relative-strength legs, no intraday or after-hours signals. Decide on confirmed closes.
+**Hyperscaler funding (AMZN, MSFT, GOOGL, META, ORCL): not an entry condition** (dropped at the Dec 11 review). A hyperscaler that passes the three tests is screened and ranked like any other name. Funding news (a debt or share issue, capex outrunning cash flow) counts only through the tests (it shows up in trend and the consensus mean) or as a thesis break when the rationale names it.
 
 **Exits (satellites).**
 - Hard stop: a close 15% below average cost.
@@ -31,46 +32,40 @@ No two-day relative-strength legs, no intraday or after-hours signals. Decide on
 
 **Turnover.** At most 8 trades in any 20 sessions after the deployment period. Doing nothing is the default once the book is built.
 
-## Deployment plan (one buy per day; start with the next run)
-Target by Dec 31: core ~50%, satellites ~45%, cash ~5%, so 2027 starts fully invested.
+## Deployment plan (complete Dec 11)
+Target by Dec 31: core ~50%, satellites ~45%, cash ~5%. Reached Dec 11: core 49.9%, satellites 47.0% (LLY, META, XYZ), cash 3.1%.
 | Run | Buy |
 |---|---|
-| 1 | Core tranche: SPY, 20% of value (done Nov 30) |
-| 2 | Core tranche: QQQ, 20% of value (done Dec 1) |
-| 3 | No satellite passed on Dec 2; run 4 bought instead |
-| 4 | Core tranche: SPY to bring the core to ~50% (done Dec 2) |
-| 5 | Satellite: XYZ, 15% of value (done Dec 3) |
-| 6 | No satellite passed on Dec 4; QQQ fallback tranche, ~8% (done Dec 4) |
-| 7 | No satellite passed Dec 7, 8, 9 or 10 (AMZN skipped by written rule Dec 8 to 10); no trade |
-| 7 to 8 | One satellite per run, funded by a SPY trim (that day's sell), until 3 to 5 are held |
-Selling core to fund a satellite counts as that day's sell.
+| 1 to 4 | Core: SPY 20% (Nov 30), QQQ 20% (Dec 1), SPY to ~50% core (Dec 2) |
+| 5 | Satellite: XYZ, 15% (Dec 3) |
+| 6 | QQQ fallback tranche, ~8% (Dec 4) |
+| 7 | No pass Dec 7 to 10; META, 15%, funded by a 1-share SPY trim (Dec 11) |
+| 8 | Not run: another SPY-funded 15% satellite would put the core near 35%, under its band. A 4th or 5th satellite now comes only by replacement (playbook rule). |
+From Dec 14 the turnover cap applies: at most 8 trades in any 20 sessions (11 on Dec 11), so no discretionary trade until it is back under 8; stops and thesis breaks always run.
 
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,281.04; 1,369.98 Dec 10 (+6.9%), 17.2% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. |
-| XYZ | satellite | 18.1556 sh, avg 78.25 (fees in); 73.70 Dec 10 (-5.8%), 14.7% | Hard stop 66.515 (scorecard). Min hold to Dec 17. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or a withdrawn 2027 outlook. Reports Feb 25, 2027. |
-| SPY | core | 3.8705 sh, avg 736.16 (fees in); 703.50 Dec 10, 30.0% | No stop. Band 40-60%, rebalance at most monthly. |
-| QQQ | core | 3.9631 sh, avg 666.67 (fees in); 632.60 Dec 10, 27.6% | No stop. Same rule. |
+| LLY | satellite | 1.142 sh, avg 1,281.04; 1,374.86 Dec 11 (+7.3%), 17.2% | Hard stop 1,088.89. Trailing stop arms above 1,537.25. FDA approved Foundayo for type 2 diabetes Dec 11 (StockTitan headline). |
+| META | satellite | 1.9926 sh, avg 688.53 (fees in); 687.34 Dec 11, 15.0% | Hard stop 585.25 (scorecard). Trailing arms above 826.24. Min hold to Dec 28. Thesis: 2027 revenue +22%, EPS +21% (consensus); breaks on an ad-growth guidance cut. Reports late Jan. |
+| XYZ | satellite | 18.1556 sh, avg 78.25 (fees in); 74.63 Dec 11 (-4.6%), 14.8% | Hard stop 66.515. Min hold to Dec 17. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or a withdrawn 2027 outlook. Reports Feb 25, 2027. |
+| SPY | core | 2.8705 sh, avg 736.16 (fees in); 705.29 Dec 11, 22.1% | No stop. Band 40-60%, rebalance at most monthly. |
+| QQQ | core | 3.9631 sh, avg 666.67 (fees in); 640.57 Dec 11, 27.8% | No stop. Same rule. |
 
-## Satellite ideas to research (not triggers; each still needs the entry test)
-- **Semis and AI infrastructure** (NVDA, TSM, AVGO, MU): max two. All fail trend; AVGO 322.66 Dec 10 is 34.8% under its 495.00 high. MU reports Dec 17.
-- **Hyperscalers**: AMZN passed the three numbers Dec 8 and 9, then closed 249.89 Dec 10, under its ~256 50-day (fail). META 16.7% off its high Dec 10. MSFT, GOOGL fail trend. Funding rule: see instruction 3.
-- **Financials / fintech** (XYZ held): V, MA, ICE fail upside; JPM under its 50-day. Max one more.
+## Satellite ideas (not triggers; each needs the entry test, and now a replacement case)
+- **Semis/AI** (NVDA, TSM, AVGO, MU): fail trend; AVGO about 29% under its 495.00 high Dec 11. MU reports Dec 17.
+- **Hyperscalers** (META held): AMZN 252.39 Dec 11, under its ~256 50-day. MSFT, GOOGL, ORCL fail trend.
+- **Financials/fintech** (XYZ held): V, MA, ICE fail upside; JPM under its 50-day.
 - **Healthcare** (LLY held): REGN, AMGN, ARGX, MRNA, BIIB, ABBV, ROIV fail upside; INSM 17% off its high.
-- **Other**: CRWD, PANW, FTNT, GE, DIS, UPS, MSI, TGT, APP, LYV, COST, WAT, APD, WELL fail upside; GEV, CAT, PWR, UBER fail trend.
+- **Other**: names at 52-week highs (COST, WAT, APD, WELL, CRWD, PANW, GE, DIS, UPS and others) fail upside; GEV, CAT, PWR, UBER fail trend.
 
-## Instructions for the next run (Fri Dec 11, weekly review)
-1. Scorecard and FLAGS. Expect only TURNOVER (deployment is exempt).
-2. Sell: only on STOP_HIT, TRAIL_HIT or a thesis break. Lines: LLY 1,088.89; XYZ 66.515 (min hold to Dec 17). SPY and QQQ have no stop.
-3. **Weekly review (analyst, before research) must decide, in writing:**
-   a. **Hyperscaler funding (AMZN skip expires today).** Either (i) make it a fourth entry condition for every hyperscaler (AMZN, MSFT, GOOGL, META, ORCL) with a measurable test and source, or (ii) drop it. No third option: if (ii), AMZN is screened like any other name today. Write the outcome into the playbook and into instruction 5 before research starts.
-   b. Satellite table: return since entry vs the S&P, and the named driver.
-   c. Which entry test blocks most (upside or distance from the high) over the Dec 2 to 11 screens; change one only with named cases.
-4. Buy, run 7 again: the best satellite passing all entry tests on confirmed closes, about 15% of value, funded by a SPY trim first (that day's sell) so cash stays at least $250. Compute thin trend margins from daily closes.
-5. Exclusions, Dec 11 only: no stock that reports Fri Dec 11 after the close or Mon Dec 14 before the open. AMZN only per 3a. Nothing else is excluded.
-6. No satellite passes: no trade, no core add.
-7. Macro does not block buys. Mark all four holdings; record the S&P close.
+## Instructions for the next run (Mon Dec 14)
+1. Scorecard and FLAGS. TURNOVER (11 in 20) is now binding: deployment is over, so no buy and no discretionary sell until the count is 8 or fewer.
+2. Sell only on STOP_HIT, TRAIL_HIT or a thesis break (these override the turnover cap). Lines: LLY 1,088.89; META 585.25 (min hold to Dec 28); XYZ 66.515 (min hold to Dec 17). SPY and QQQ have no stop.
+3. Thesis checks: dated news only; a weak day is not a break. META's driver is ad-revenue growth and 2027 estimates; funding headlines alone are not a break (playbook).
+4. No buy. Cash $288 (3.1%) is inside the plan; the core is 49.9%, inside its band.
+5. Mark all five holdings; record the S&P close.
+6. Next weekly review Fri Dec 18: satellite table (LLY, META, XYZ vs the S&P since entry), XYZ's first graded week after its min hold, and the turnover count.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)
 - (2026-11-29) A rule set that only filters entries ends in cash (see "Why the reset"). The fix is a permanent core and wider, slower satellite exits.

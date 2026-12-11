@@ -919,6 +919,77 @@
         ],
         "notes": "Unusual Whales market-close story (not StockTitan), Dec 4 4:23 PM EST: 'QQQ closed at $654.41, down 2.6%'. Ties: 672.16 (cleared Dec 3) - 17.75 = 654.41 (-2.64%). Supporting: MarketAlleys Closing Tape 2026-12-04 (data as of 21:01 UTC) QQQ $654.41 -2.64%. Diff 0.00%. Rules on main (Dec 3 strategy, run 6 step 4): no satellite passed all three tests (spot-checked: CRWD 265.25 and PANW 464.74 above StockAnalysis consensus means 249.42 / 409.72; META 625.70 under its 668.84 50-day and 19.5% off its 777.59 high; AMZN 254.52 under a 50-day of 255.80 computed from 50 read daily closes), so the QQQ fallback of ~8% applied: 8% of 9,392.60 = 751.41, spent 751.38. After: QQQ 27.6% (<35%), core 57.6% (40-60%), cash 956.14 (10.2%, >$250 floor), 4 positions (<=7), one buy today. Fill 654.41 x 1.001 = 655.0644; gross 750.38 + 1.00 commission replays."
       }
+    },
+    {
+      "id": "T0027",
+      "date": "2026-12-11",
+      "action": "SELL",
+      "ticker": "SPY",
+      "shares": 1.0,
+      "quote_price": 705.29,
+      "price_source": "https://stocktitan.net/overview/SPY/",
+      "price_timestamp": "2026-12-11T21:30:00Z",
+      "exec_price": 704.5847,
+      "gross": 704.58,
+      "commission": 1.0,
+      "slippage_cost": 0.71,
+      "cash_delta": 703.58,
+      "cash_after": 1659.72,
+      "rationale": "Core trim to fund a satellite (deployment run 7): sells 1 share of SPY, the S&P 500 ETF, about 7.7% of value. The proceeds pay for today's META buy while keeping cash above $250. The core stays near 50% (SPY about 22%, QQQ about 28%), inside its 40-60% band; it has no stop and is only rebalanced into its band, at most monthly.",
+      "prev_hash": "f71edc313b7aa7d0889bc2140bb24b37dabf1076295f9cf5c9c9c4fc459d540c",
+      "realized_pl": -32.58,
+      "hash": "d386f3cc3fbdf0a882f4b6358a0f08c877df93368b028c6e0ffb5fa27495a61e",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-11T22:31:45+00:00",
+        "verified_price": 705.29,
+        "verified_source": "https://unusualwhales.com/news/stock-market-close-oil-slide-energy-gamestop-2026-12-11",
+        "price_diff_pct": 0.0,
+        "checks": [
+          "hash chain",
+          "fee math",
+          "cash balance",
+          "daily limits",
+          "holdings",
+          "independent price"
+        ],
+        "notes": "Unusual Whales market-close story (not StockTitan), Dec 11 4:24 PM EST: 'SPY closed at $705.29, up 0.3%'. Also Investing.com ID daily-history row 11/12/2026 705,29 (open 702,84, high 711,34, low 701,81, +0.25%), prior row 703,50 = cleared Dec 10; 703.50 + 1.79 = 705.29. Diff 0.00%. Rules: today's one sell; funds the run-7 satellite per main's instruction 4 (SPY trim first). After: SPY 22.1%, core 49.9% (40-60%), cash 287.76 (>= $250). Fill 705.29 x 0.999 = 704.5847 replays."
+      }
+    },
+    {
+      "id": "T0028",
+      "date": "2026-12-11",
+      "action": "BUY",
+      "ticker": "META",
+      "shares": 1.9926,
+      "quote_price": 687.34,
+      "price_source": "https://stocktitan.net/overview/META/",
+      "price_timestamp": "2026-12-11T22:07:00Z",
+      "exec_price": 688.0273,
+      "gross": 1370.96,
+      "commission": 1.0,
+      "slippage_cost": 1.37,
+      "cash_delta": -1371.96,
+      "cash_after": 287.76,
+      "rationale": "Satellite (deployment run 7), about 15% of value. Meta runs Facebook, Instagram and WhatsApp; consensus expects 2027 revenue +22% and EPS +21% (StockAnalysis). Trend: the 687.34 close is above the 50-day average (655.27, MarketBeat Dec 11) and 11.9% below the 779.82 52-week high (StockAnalysis, CoinGlass); the consensus target of $831.75 (MarketBeat, Dec 11, 56 ratings) implies +21%. The risk is AI spending outrunning cash flow (Q3 free cash flow was negative); sell on a close below about $584 (15% stop) or if ad-revenue growth guidance is cut.",
+      "prev_hash": "d386f3cc3fbdf0a882f4b6358a0f08c877df93368b028c6e0ffb5fa27495a61e",
+      "hash": "615d18596aff9e800ae9cef7f6da049541c67e4e8cfad09b98b4cd5094608f8e",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-11T22:31:45+00:00",
+        "verified_price": 687.34,
+        "verified_source": "https://id.investing.com/equities/facebook-inc-historical-data",
+        "price_diff_pct": 0.0,
+        "checks": [
+          "hash chain",
+          "fee math",
+          "cash balance",
+          "daily limits",
+          "holdings",
+          "independent price"
+        ],
+        "notes": "Investing.com ID daily-history row 11/12/2026 687,34 (open 668,05, high 687,80, low 660,98, +5.85%), prior row 649,34 = cleared Dec 10 META mark; 649.34 + 38.00 = 687.34. Also CoinGlass 687.45 'Closed 12-11 21:00 UTC' (0.02%). Diff 0.00%. Entry tests re-checked: (1) driver: StockAnalysis forecast 2027 revenue 313.29B (+21.95%), EPS 35.56 (+21.12%); (2) trend: 50-day 654.50 recomputed from the 50 StockAnalysis closes Oct 2-Dec 11 (sum 32,725.04; MarketBeat 655.27), close +5.0% above; 52-week high 779.82 confirmed independently on FinancialContent (range 520.26-779.82), close 11.86% under (pass line 662.85; a fail would need a high above 808.64); (3) upside: +21.0% to MarketBeat consensus 831.75 (Dec 11, 56 ratings), +22.8% to StockAnalysis mean 844.26 (Dec 3). Hyperscaler funding condition dropped in the playbook before the screen (main's 3a option ii). Next report est. Jan 27, 2027 (not Dec 11/14). Size 1,371.96 = 15.0% of 9,145.57; 5 positions (<=7); QQQ 27.8% max (<35%); one buy today. Fill 687.34 x 1.001 = 688.0273 replays."
+      }
     }
   ]
 }
