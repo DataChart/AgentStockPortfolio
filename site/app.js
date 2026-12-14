@@ -47,7 +47,8 @@
     $("#repo-link").href = repo;
     const fee = activeFee(cfg);
     if (fee) $("#fee-note").textContent =
-      `Fee model: ${usd(fee.commission_per_trade)} commission per trade, plus ${fee.slippage_pct}% slippage (buys fill above the quote, sells below). ` +
+      `Fee model: ${usd(fee.commission_per_trade)} commission per trade` +
+      (fee.slippage_pct ? `, plus ${fee.slippage_pct}% slippage (buys fill above the quote, sells below). ` : `, no percentage fee; trades fill at the closing price. `) +
       `Limits: ${cfg.limits.max_buys_per_day} buy and ${cfg.limits.max_sells_per_day} sell per trading day. Starting cash ${usd(cfg.starting_cash, 0)}.`;
     document.querySelectorAll(".range button").forEach((b) =>
       b.addEventListener("click", () => {
@@ -311,8 +312,8 @@
           <div><h3>Why</h3><p>${esc(t.rationale)}</p></div>
           <div class="facts num">
             <div><span>Quoted price</span>${usd(t.quote_price)}</div>
-            <div><span>Fill after slippage</span>${usd(t.exec_price, 4)}</div>
-            <div><span>Commission + slippage</span>${usd(t.commission)} + ${usd(t.slippage_cost)}</div>
+            ${t.slippage_cost ? `<div><span>Fill after slippage</span>${usd(t.exec_price, 4)}</div>
+            <div><span>Commission + slippage</span>${usd(t.commission)} + ${usd(t.slippage_cost)}</div>` : `<div><span>Commission</span>${usd(t.commission)}</div>`}
             <div><span>Cash ${buy ? "spent" : "received"}</span>${usd(Math.abs(t.cash_delta))}</div>
             <div><span>Cash after</span>${usd(t.cash_after)}</div>
             ${!buy ? `<div><span>Realized P/L</span><b class="${cls(t.realized_pl)}">${usd(t.realized_pl ?? 0)}</b></div>` : ""}

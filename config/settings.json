@@ -21,11 +21,20 @@
     "schedule": [
       {
         "effective_from": "2026-01-01",
-        "commission_per_trade": 1.0,
-        "slippage_pct": 0.1
+        "commission_per_trade": 0.1,
+        "slippage_pct": 0.0
       }
     ],
-    "notes": "Every trade pays a flat commission. Slippage is modelled as a price penalty: buys fill slippage_pct above the quoted price, sells fill slippage_pct below it. To change fees, append a new schedule entry with a future effective_from date; never edit an entry that trades already used, or the fact checker will fail the replay."
+    "superseded": [
+      {
+        "effective_from": "2026-01-01",
+        "commission_per_trade": 1.0,
+        "slippage_pct": 0.1,
+        "replaced_on": "2026-12-14",
+        "note": "Applied to every trade until the owner asked on 2026-12-14 for cheaper fees. All 28 trades were re-priced under the new schedule by scripts/migrate_fees.py; see fee_migrations in data/ledger.json."
+      }
+    ],
+    "notes": "Every trade pays a flat commission of $0.10, with no percentage fee and no slippage, so trades fill at the quoted closing price. On 2026-12-14 the owner replaced the original $1.00 + 0.10% model retroactively: every existing trade was kept (same date, ticker and shares) and re-priced under this schedule. For any later change, append a new schedule entry with a future effective_from date; editing an entry that trades already used makes the fact checker fail the replay."
   },
   "shares": {
     "allow_fractional": true,

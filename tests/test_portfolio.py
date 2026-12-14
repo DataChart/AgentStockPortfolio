@@ -44,21 +44,29 @@ class Base(unittest.TestCase):
 
 
 class TradingTests(Base):
-    def test_buy_applies_commission_and_slippage(self):
+    def test_buy_pays_flat_commission_at_quote(self):
+        tx = self.buy(price=100.0, shares=10)
+        self.assertEqual(tx["exec_price"], 100.0)
+        self.assertEqual(tx["gross"], 1000.0)
+        self.assertEqual(tx["commission"], 0.1)
+        self.assertEqual(tx["slippage_cost"], 0.0)
+        self.assertEqual(tx["cash_after"], 10000 - 1000.1)
+
+    def test_slippage_still_supported_by_schedule(self):
+        self.cfg["fees"]["schedule"] = [
+            {"effective_from": "2026-01-01", "commission_per_trade": 1.0, "slippage_pct": 0.1}]
         tx = self.buy(price=100.0, shares=10)
         self.assertEqual(tx["exec_price"], 100.1)
-        self.assertEqual(tx["gross"], 1001.0)
-        self.assertEqual(tx["commission"], 1.0)
         self.assertEqual(tx["slippage_cost"], 1.0)
         self.assertEqual(tx["cash_after"], 10000 - 1002.0)
 
     def test_round_trip_realized_pl(self):
         self.buy(price=100.0, shares=10)
         tx = self.sell(price=110.0, shares=10)
-        # 10 * 109.89 - 1 = 1097.90 received, 1002.00 paid
-        self.assertEqual(tx["realized_pl"], 95.9)
+        # 10 * 110 - 0.10 = 1099.90 received, 1000.10 paid
+        self.assertEqual(tx["realized_pl"], 99.8)
         p = pf.rebuild(self.cfg)
-        self.assertEqual(p["cash"], 10095.9)
+        self.assertEqual(p["cash"], 10099.8)
         self.assertEqual(p["positions"], [])
         self.assertEqual(self.audit()[0], [])
 
@@ -115,8 +123,8 @@ class TradingTests(Base):
     def test_mark_values_portfolio(self):
         self.buy(price=100.0, shares=10)
         snap = pf.mark({"nvda": {"price": 120.0, "source": SRC, "timestamp": TS}}, "2026-10-13", self.cfg)
-        self.assertEqual(snap["total_value"], 8998.0 + 1200.0)
-        self.assertEqual(snap["return_pct"], 1.98)
+        self.assertEqual(snap["total_value"], 8999.9 + 1200.0)
+        self.assertEqual(snap["return_pct"], 2.0)
         self.assertEqual(self.audit()[0], [])
 
     def test_mark_requires_every_holding(self):
@@ -261,6 +269,35 @@ class RandomizedReplayTests(Base):
         errors, _ = self.audit()
         self.assertEqual(errors, [])
         self.assertGreater(len(pf.load_ledger()["transactions"]), 20)
+
+
+class FeeMigrationTests(Base):
+    OLD = [{"effective_from": "2026-01-01", "commission_per_trade": 1.0, "slippage_pct": 0.1}]
+
+    def test_migration_keeps_trades_and_reprices(self):
+        import migrate_fees as mf
+        new_sched = self.cfg["fees"]["schedule"]
+        self.cfg["fees"]["schedule"] = self.OLD
+        self.buy(price=100.0, shares=10)
+        self.sell(price=110.0, shares=4)
+        pf.mark({"NVDA": {"price": 120.0, "source": SRC, "timestamp": TS}}, "2026-10-14", self.cfg)
+        before = copy.deepcopy(pf.load_ledger()["transactions"])
+        self.cfg["fees"]["schedule"] = new_sched
+        self.assertNotEqual(self.audit()[0], [])  # old entries fail under the new fees
+        ledger, history = pf.load_ledger(), pf.load_history()
+        mf.migrate(self.cfg, ledger, history)
+        pf.save_json(pf.LEDGER_PATH, ledger)
+        pf.save_json(pf.HISTORY_PATH, history)
+        pf.rebuild(self.cfg)
+        self.assertEqual(self.audit()[0], [])
+        after = pf.load_ledger()["transactions"]
+        for a, b in zip(before, after):
+            for k in ("id", "date", "action", "ticker", "shares", "quote_price", "rationale"):
+                self.assertEqual(a[k], b[k])
+        self.assertEqual(after[0]["cash_after"], 10000 - 1000.1)
+        self.assertEqual(pf.load_history()["snapshots"][-1]["total_value"], 10000 - 1000.1 + 439.9 + 720.0)
+        with self.assertRaises(pf.TradeError):
+            mf.migrate(self.cfg, pf.load_ledger(), pf.load_history())
 
 
 class RepoDataTests(unittest.TestCase):

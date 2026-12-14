@@ -45,5 +45,5 @@ return over calendar 2027**, measured from the Dec 31, 2026 close, on an aggress
 6. Write `## Analyst review` in `data/journal/TODAY.md` with the scorecard, your scoring
    and the reasoning for any strategy changes.
 
-Costs: every trade pays a $1 commission plus 0.1% slippage each way, and only one buy and
-one sell are allowed per day.
+Costs: every trade pays a flat $0.10 commission (no percentage fee or slippage), and only one
+buy and one sell are allowed per day.

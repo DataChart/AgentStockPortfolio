@@ -2,10 +2,10 @@
   "snapshots": [
     {
       "date": "2026-10-12",
-      "cash": 200.11,
+      "cash": 214.37,
       "holdings_value": 9785.11,
-      "total_value": 9985.22,
-      "return_pct": -0.15,
+      "total_value": 9999.48,
+      "return_pct": -0.01,
       "prices": {
         "META": {
           "price": 742.96,
@@ -73,10 +73,10 @@
     },
     {
       "date": "2026-10-13",
-      "cash": 200.11,
+      "cash": 214.37,
       "holdings_value": 10024.21,
-      "total_value": 10224.32,
-      "return_pct": 2.24,
+      "total_value": 10238.58,
+      "return_pct": 2.39,
       "prices": {
         "META": {
           "price": 762.5,
@@ -144,10 +144,10 @@
     },
     {
       "date": "2026-10-14",
-      "cash": 200.11,
+      "cash": 214.37,
       "holdings_value": 9903.14,
-      "total_value": 10103.25,
-      "return_pct": 1.03,
+      "total_value": 10117.51,
+      "return_pct": 1.18,
       "prices": {
         "META": {
           "price": 737.54,
@@ -215,10 +215,10 @@
     },
     {
       "date": "2026-10-15",
-      "cash": 200.11,
+      "cash": 214.37,
       "holdings_value": 9887.77,
-      "total_value": 10087.88,
-      "return_pct": 0.88,
+      "total_value": 10102.14,
+      "return_pct": 1.02,
       "prices": {
         "META": {
           "price": 736.72,
@@ -286,10 +286,10 @@
     },
     {
       "date": "2026-10-16",
-      "cash": 6.38,
+      "cash": 25.47,
       "holdings_value": 9929.35,
-      "total_value": 9935.73,
-      "return_pct": -0.64,
+      "total_value": 9954.82,
+      "return_pct": -0.45,
       "prices": {
         "META": {
           "price": 709.33,
@@ -368,10 +368,10 @@
     },
     {
       "date": "2026-10-19",
-      "cash": 6.38,
+      "cash": 25.47,
       "holdings_value": 9859.86,
-      "total_value": 9866.24,
-      "return_pct": -1.34,
+      "total_value": 9885.33,
+      "return_pct": -1.15,
       "prices": {
         "META": {
           "price": 705.44,
@@ -450,10 +450,10 @@
     },
     {
       "date": "2026-10-20",
-      "cash": 6.38,
+      "cash": 25.47,
       "holdings_value": 9890.8,
-      "total_value": 9897.18,
-      "return_pct": -1.03,
+      "total_value": 9916.27,
+      "return_pct": -0.84,
       "prices": {
         "META": {
           "price": 694.25,
@@ -532,10 +532,10 @@
     },
     {
       "date": "2026-10-21",
-      "cash": 6.38,
+      "cash": 25.47,
       "holdings_value": 9900.88,
-      "total_value": 9907.26,
-      "return_pct": -0.93,
+      "total_value": 9926.35,
+      "return_pct": -0.74,
       "prices": {
         "META": {
           "price": 697.52,
@@ -614,10 +614,10 @@
     },
     {
       "date": "2026-10-22",
-      "cash": 6.92,
+      "cash": 30.44,
       "holdings_value": 9793.45,
-      "total_value": 9800.37,
-      "return_pct": -2.0,
+      "total_value": 9823.89,
+      "return_pct": -1.76,
       "prices": {
         "VLO": {
           "price": 426.28,
@@ -685,10 +685,10 @@
     },
     {
       "date": "2026-10-23",
-      "cash": 616.35,
+      "cash": 645.28,
       "holdings_value": 9104.75,
-      "total_value": 9721.1,
-      "return_pct": -2.79,
+      "total_value": 9750.03,
+      "return_pct": -2.5,
       "prices": {
         "MSFT": {
           "price": 524.51,
@@ -745,10 +745,10 @@
     },
     {
       "date": "2026-10-26",
-      "cash": 1498.85,
+      "cash": 1529.56,
       "holdings_value": 8264.32,
-      "total_value": 9763.17,
-      "return_pct": -2.37,
+      "total_value": 9793.88,
+      "return_pct": -2.06,
       "prices": {
         "MSFT": {
           "price": 532.6,
@@ -805,10 +805,10 @@
     },
     {
       "date": "2026-10-27",
-      "cash": 1498.85,
+      "cash": 1529.56,
       "holdings_value": 8166.52,
-      "total_value": 9665.37,
-      "return_pct": -3.35,
+      "total_value": 9696.08,
+      "return_pct": -3.04,
       "prices": {
         "MSFT": {
           "price": 531.33,
@@ -865,10 +865,10 @@
     },
     {
       "date": "2026-10-28",
-      "cash": 1498.85,
+      "cash": 1529.56,
       "holdings_value": 8198.29,
-      "total_value": 9697.14,
-      "return_pct": -3.03,
+      "total_value": 9727.85,
+      "return_pct": -2.72,
       "prices": {
         "MSFT": {
           "price": 531.01,
@@ -925,10 +925,10 @@
     },
     {
       "date": "2026-10-29",
-      "cash": 1498.85,
+      "cash": 1529.56,
       "holdings_value": 8330.87,
-      "total_value": 9829.72,
-      "return_pct": -1.7,
+      "total_value": 9860.43,
+      "return_pct": -1.4,
       "prices": {
         "MSFT": {
           "price": 530.14,
@@ -985,10 +985,10 @@
     },
     {
       "date": "2026-10-30",
-      "cash": 2963.46,
+      "cash": 2996.54,
       "holdings_value": 6993.23,
-      "total_value": 9956.69,
-      "return_pct": -0.43,
+      "total_value": 9989.77,
+      "return_pct": -0.1,
       "prices": {
         "MSFT": {
           "price": 521.91,
@@ -1034,10 +1034,10 @@
     },
     {
       "date": "2026-11-02",
-      "cash": 2963.46,
+      "cash": 2996.54,
       "holdings_value": 6839.42,
-      "total_value": 9802.88,
-      "return_pct": -1.97,
+      "total_value": 9835.96,
+      "return_pct": -1.64,
       "prices": {
         "MSFT": {
           "price": 507.12,
@@ -1083,10 +1083,10 @@
     },
     {
       "date": "2026-11-03",
-      "cash": 2963.46,
+      "cash": 2996.54,
       "holdings_value": 6835.26,
-      "total_value": 9798.72,
-      "return_pct": -2.01,
+      "total_value": 9831.8,
+      "return_pct": -1.68,
       "prices": {
         "MSFT": {
           "price": 520.99,
@@ -1132,10 +1132,10 @@
     },
     {
       "date": "2026-11-04",
-      "cash": 4700.6,
+      "cash": 4738.98,
       "holdings_value": 5039.7,
-      "total_value": 9740.3,
-      "return_pct": -2.6,
+      "total_value": 9778.68,
+      "return_pct": -2.21,
       "prices": {
         "MSFT": {
           "price": 555.8,
@@ -1170,10 +1170,10 @@
     },
     {
       "date": "2026-11-05",
-      "cash": 3518.23,
+      "cash": 3558.69,
       "holdings_value": 6033.86,
-      "total_value": 9552.09,
-      "return_pct": -4.48,
+      "total_value": 9592.55,
+      "return_pct": -4.07,
       "prices": {
         "MSFT": {
           "price": 535.93,
@@ -1219,10 +1219,10 @@
     },
     {
       "date": "2026-11-06",
-      "cash": 3518.23,
+      "cash": 3558.69,
       "holdings_value": 5991.41,
-      "total_value": 9509.64,
-      "return_pct": -4.9,
+      "total_value": 9550.1,
+      "return_pct": -4.5,
       "prices": {
         "MSFT": {
           "price": 530.61,
@@ -1268,10 +1268,10 @@
     },
     {
       "date": "2026-11-09",
-      "cash": 3518.23,
+      "cash": 3558.69,
       "holdings_value": 6193.51,
-      "total_value": 9711.74,
-      "return_pct": -2.88,
+      "total_value": 9752.2,
+      "return_pct": -2.48,
       "prices": {
         "MSFT": {
           "price": 545.18,
@@ -1317,10 +1317,10 @@
     },
     {
       "date": "2026-11-10",
-      "cash": 3518.23,
+      "cash": 3558.69,
       "holdings_value": 6204.53,
-      "total_value": 9722.76,
-      "return_pct": -2.77,
+      "total_value": 9763.22,
+      "return_pct": -2.37,
       "prices": {
         "MSFT": {
           "price": 533.16,
@@ -1366,10 +1366,10 @@
     },
     {
       "date": "2026-11-11",
-      "cash": 5204.21,
+      "cash": 5247.26,
       "holdings_value": 4488.74,
-      "total_value": 9692.95,
-      "return_pct": -3.07,
+      "total_value": 9736.0,
+      "return_pct": -2.64,
       "prices": {
         "LLY": {
           "price": 1437.29,
@@ -1404,10 +1404,10 @@
     },
     {
       "date": "2026-11-12",
-      "cash": 5204.21,
+      "cash": 5247.26,
       "holdings_value": 4458.73,
-      "total_value": 9662.94,
-      "return_pct": -3.37,
+      "total_value": 9705.99,
+      "return_pct": -2.94,
       "prices": {
         "LLY": {
           "price": 1427.28,
@@ -1442,10 +1442,10 @@
     },
     {
       "date": "2026-11-13",
-      "cash": 2777.62,
+      "cash": 2823.99,
       "holdings_value": 6925.46,
-      "total_value": 9703.08,
-      "return_pct": -2.97,
+      "total_value": 9749.45,
+      "return_pct": -2.51,
       "prices": {
         "LLY": {
           "price": 1443.5,
@@ -1491,10 +1491,10 @@
     },
     {
       "date": "2026-11-16",
-      "cash": 5173.65,
+      "cash": 5223.32,
       "holdings_value": 4469.08,
-      "total_value": 9642.73,
-      "return_pct": -3.57,
+      "total_value": 9692.4,
+      "return_pct": -3.08,
       "prices": {
         "LLY": {
           "price": 1431.67,
@@ -1529,10 +1529,10 @@
     },
     {
       "date": "2026-11-17",
-      "cash": 5173.65,
+      "cash": 5223.32,
       "holdings_value": 4415.41,
-      "total_value": 9589.06,
-      "return_pct": -4.11,
+      "total_value": 9638.73,
+      "return_pct": -3.61,
       "prices": {
         "LLY": {
           "price": 1415.55,
@@ -1567,10 +1567,10 @@
     },
     {
       "date": "2026-11-18",
-      "cash": 6327.81,
+      "cash": 6379.54,
       "holdings_value": 3158.2,
-      "total_value": 9486.01,
-      "return_pct": -5.14,
+      "total_value": 9537.74,
+      "return_pct": -4.62,
       "prices": {
         "LLY": {
           "price": 1382.75,
@@ -1594,10 +1594,10 @@
     },
     {
       "date": "2026-11-19",
-      "cash": 7868.25,
+      "cash": 7922.42,
       "holdings_value": 1542.98,
-      "total_value": 9411.23,
-      "return_pct": -5.89,
+      "total_value": 9465.4,
+      "return_pct": -5.35,
       "prices": {
         "LLY": {
           "price": 1351.12,
@@ -1621,10 +1621,10 @@
     },
     {
       "date": "2026-11-20",
-      "cash": 7868.25,
+      "cash": 7922.42,
       "holdings_value": 1538.4,
-      "total_value": 9406.65,
-      "return_pct": -5.93,
+      "total_value": 9460.82,
+      "return_pct": -5.39,
       "prices": {
         "LLY": {
           "price": 1347.11,
@@ -1648,10 +1648,10 @@
     },
     {
       "date": "2026-11-23",
-      "cash": 7868.25,
+      "cash": 7922.42,
       "holdings_value": 1558.37,
-      "total_value": 9426.62,
-      "return_pct": -5.73,
+      "total_value": 9480.79,
+      "return_pct": -5.19,
       "prices": {
         "LLY": {
           "price": 1364.6,
@@ -1675,10 +1675,10 @@
     },
     {
       "date": "2026-11-24",
-      "cash": 7868.25,
+      "cash": 7922.42,
       "holdings_value": 1607.47,
-      "total_value": 9475.72,
-      "return_pct": -5.24,
+      "total_value": 9529.89,
+      "return_pct": -4.7,
       "prices": {
         "LLY": {
           "price": 1407.59,
@@ -1702,10 +1702,10 @@
     },
     {
       "date": "2026-11-25",
-      "cash": 7868.25,
+      "cash": 7922.42,
       "holdings_value": 1589.92,
-      "total_value": 9458.17,
-      "return_pct": -5.42,
+      "total_value": 9512.34,
+      "return_pct": -4.88,
       "prices": {
         "LLY": {
           "price": 1392.22,
@@ -1729,10 +1729,10 @@
     },
     {
       "date": "2026-11-27",
-      "cash": 7868.25,
+      "cash": 7922.42,
       "holdings_value": 1590.1,
-      "total_value": 9458.35,
-      "return_pct": -5.42,
+      "total_value": 9512.52,
+      "return_pct": -4.87,
       "prices": {
         "LLY": {
           "price": 1392.38,
@@ -1756,10 +1756,10 @@
     },
     {
       "date": "2026-11-30",
-      "cash": 5976.19,
+      "cash": 6033.15,
       "holdings_value": 3481.49,
-      "total_value": 9457.68,
-      "return_pct": -5.42,
+      "total_value": 9514.64,
+      "return_pct": -4.85,
       "prices": {
         "LLY": {
           "price": 1394.32,
@@ -1794,10 +1794,10 @@
     },
     {
       "date": "2026-12-01",
-      "cash": 4085.48,
+      "cash": 4145.23,
       "holdings_value": 5365.26,
-      "total_value": 9450.74,
-      "return_pct": -5.49,
+      "total_value": 9510.49,
+      "return_pct": -4.9,
       "prices": {
         "LLY": {
           "price": 1376.94,
@@ -1843,10 +1843,10 @@
     },
     {
       "date": "2026-12-02",
-      "cash": 3128.25,
+      "cash": 3189.86,
       "holdings_value": 6347.86,
-      "total_value": 9476.11,
-      "return_pct": -5.24,
+      "total_value": 9537.72,
+      "return_pct": -4.62,
       "prices": {
         "LLY": {
           "price": 1410.55,
@@ -1892,10 +1892,10 @@
     },
     {
       "date": "2026-12-03",
-      "cash": 1707.52,
+      "cash": 1771.44,
       "holdings_value": 7761.65,
-      "total_value": 9469.17,
-      "return_pct": -5.31,
+      "total_value": 9533.09,
+      "return_pct": -4.67,
       "prices": {
         "LLY": {
           "price": 1390.95,
@@ -1952,10 +1952,10 @@
     },
     {
       "date": "2026-12-04",
-      "cash": 956.14,
+      "cash": 1021.71,
       "holdings_value": 8434.71,
-      "total_value": 9390.85,
-      "return_pct": -6.09,
+      "total_value": 9456.42,
+      "return_pct": -5.44,
       "prices": {
         "LLY": {
           "price": 1424.07,
@@ -2012,10 +2012,10 @@
     },
     {
       "date": "2026-12-07",
-      "cash": 956.14,
+      "cash": 1021.71,
       "holdings_value": 8389.21,
-      "total_value": 9345.35,
-      "return_pct": -6.55,
+      "total_value": 9410.92,
+      "return_pct": -5.89,
       "prices": {
         "LLY": {
           "price": 1428.54,
@@ -2072,10 +2072,10 @@
     },
     {
       "date": "2026-12-08",
-      "cash": 956.14,
+      "cash": 1021.71,
       "holdings_value": 8418.13,
-      "total_value": 9374.27,
-      "return_pct": -6.26,
+      "total_value": 9439.84,
+      "return_pct": -5.6,
       "prices": {
         "LLY": {
           "price": 1424.1,
@@ -2132,10 +2132,10 @@
     },
     {
       "date": "2026-12-09",
-      "cash": 956.14,
+      "cash": 1021.71,
       "holdings_value": 8410.79,
-      "total_value": 9366.93,
-      "return_pct": -6.33,
+      "total_value": 9432.5,
+      "return_pct": -5.67,
       "prices": {
         "LLY": {
           "price": 1407.69,
@@ -2192,10 +2192,10 @@
     },
     {
       "date": "2026-12-10",
-      "cash": 956.14,
+      "cash": 1021.71,
       "holdings_value": 8132.54,
-      "total_value": 9088.68,
-      "return_pct": -9.11,
+      "total_value": 9154.25,
+      "return_pct": -8.46,
       "prices": {
         "LLY": {
           "price": 1369.98,
@@ -2252,10 +2252,10 @@
     },
     {
       "date": "2026-12-11",
-      "cash": 287.76,
+      "cash": 357.21,
       "holdings_value": 8857.81,
-      "total_value": 9145.57,
-      "return_pct": -8.54,
+      "total_value": 9215.02,
+      "return_pct": -7.85,
       "prices": {
         "LLY": {
           "price": 1374.86,

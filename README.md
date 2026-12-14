@@ -24,7 +24,8 @@ where the book stands against both.
 ## Rules
 - Starting cash **$10,000**, US stocks and ETFs, no margin or shorts.
 - At most one buy and one sell per trading day. The one exception was the opening allocation on 2026-10-12, when the research agent could make up to 8 buys to build the starting portfolio.
-- Fills at the day's closing price with simulated costs: **$1.00 commission per trade plus 0.10% slippage** (buys fill above the quote, sells below). Change them in [`config/settings.json`](config/settings.json) by adding a new fee schedule entry with a future `effective_from` date.
+- Fills at the day's closing price with a simulated cost of **$0.10 commission per trade**, with no percentage fee or slippage. Change it in [`config/settings.json`](config/settings.json) by adding a new fee schedule entry with a future `effective_from` date.
+- Fee history: until 2026-12-14 the model was $1.00 per trade plus 0.10% slippage. At the owner's request the new fee was applied retroactively: every trade was kept (same dates, tickers and share counts) and re-priced by [`scripts/migrate_fees.py`](scripts/migrate_fees.py), which rebuilt the hash chain once and logged the old and new chain heads under `fee_migrations` in `data/ledger.json`. The pre-change ledger is in git history.
 
 ## Data
 | File | What it is |
