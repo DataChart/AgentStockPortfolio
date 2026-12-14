@@ -2320,6 +2320,77 @@
         },
         "notes": "All from sites other than StockTitan, each a 4:00 pm close tied to the cleared Dec 10 close. SPY 705.29: Investing.com ID daily-history row 11/12/2026 705,29 (+0.25%; prior 703,50); also Unusual Whales close story 4:24 PM EST 'SPY closed at $705.29'. QQQ 640.57: Unusual Whales close story (Dec 11, 4:24 PM EST) 'QQQ rose 1.3% to $640.57' (632.60 + 7.97; the Investing.com ID QQQ history served only an October copy, and its quote page's 03:59:59 stamp was not used). LLY 1,374.86: Investing.com ID row 11/12/2026 1.374,86 (+0.36%; prior 1.369,98). XYZ 74.63: Investing.com ID row 11/12/2026 74,63 (+1.26%; prior 73,70). META 687.34: Investing.com ID row 11/12/2026 687,34 (+5.85%; prior 649,34). Valuation 287.76 + 1.142 x 1,374.86 + 2.8705 x 705.29 + 3.9631 x 640.57 + 18.1556 x 74.63 + 1.9926 x 687.34 = 9,145.57; day +56.89 reconciles (LLY +5.57, XYZ +16.88, QQQ +31.59, SPY 3.8705 x 1.79 = +6.93, trade costs -4.08). No sell rule fired: LLY > 1,088.89, trail not armed (< 1,537.25); XYZ > 66.515, min hold to Dec 17."
       }
+    },
+    {
+      "date": "2026-12-14",
+      "cash": 357.21,
+      "holdings_value": 8708.47,
+      "total_value": 9065.68,
+      "return_pct": -9.34,
+      "prices": {
+        "LLY": {
+          "price": 1363.35,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-14T21:51:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 697.43,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-14T21:53:00Z",
+          "shares": 2.8705
+        },
+        "QQQ": {
+          "price": 631.8,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-14T21:49:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 73.38,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-14T21:10:00Z",
+          "shares": 18.1556
+        },
+        "META": {
+          "price": 659.14,
+          "source": "https://stocktitan.net/overview/META/",
+          "timestamp": "2026-12-14T21:11:00Z",
+          "shares": 1.9926
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-14T22:28:23+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1363.35,
+            "source": "https://id.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 697.43,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 631.8,
+            "source": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 73.38,
+            "source": "https://id.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          },
+          "META": {
+            "price": 659.14,
+            "source": "https://id.investing.com/equities/facebook-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from sites other than StockTitan, each a 4:00 pm close tied to the cleared Dec 11 close. SPY 697.43: Investing.com ID daily-history row 14/12/2026 697,43 (-1.11%; prior 705,29); also Unusual Whales close story (Dec 14, 4:24 PM EST) 'SPY closed at $697.43, down 1.1%'. QQQ 631.80: Unusual Whales close story (Dec 14, 4:24 PM EST) 'QQQ dropped 1.4% to $631.80' (640.57 - 8.77; Investing.com ID QQQ history still serves an October copy and its 03:59:59 quote page was not used). LLY 1,363.35: Investing.com ID row 14/12/2026 1.363,35 (-0.84%; prior 1.374,86). META 659.14: Investing.com ID row 14/12/2026 659,14 (-4.10%; prior 687,34). XYZ 73.38: Investing.com ID row 14/12/2026 73,38 (-1.67%; prior 74,63). Valuation 357.21 + 1.142 x 1,363.35 + 2.8705 x 697.43 + 3.9631 x 631.80 + 18.1556 x 73.38 + 1.9926 x 659.14 = 9,065.68; day -149.34 reconciles to the per-holding moves (no trades). No sell rule fired: LLY > 1,087.13 (trail not armed, < 1,534.77); META > 584.28; XYZ > 66.41."
+      }
     }
   ]
 }
