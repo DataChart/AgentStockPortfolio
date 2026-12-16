@@ -644,6 +644,20 @@
         "diff_pct": 0.0,
         "notes": "AP 'How major US stock indexes fared Tuesday 12/15/2026' on Yahoo Finance (Dec 15, 1:16 PM PST): S&P 500 6,893.46, down 91.12 (1.3%); Dow 47,713.51 (-786.04); Nasdaq 23,106.43 (-202.32). Ties: 6,984.58 (cleared Dec 14) - 91.12 = 6,893.46. Diff 0.00%."
       }
+    },
+    {
+      "date": "2026-12-16",
+      "close": 6974.08,
+      "source": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
+      "timestamp": "2026-12-16T21:48:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-16T22:28:51+00:00",
+        "verified_close": 6974.08,
+        "verified_source": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/",
+        "diff_pct": 0.0,
+        "notes": "Motley Fool 'Stock Market Today, Dec. 16' (Dec 16, 2026, 4:56 PM EST): body 'rose 1.17% to 6,974', ticker S&P 500 6,974.08 (+80.62); Nasdaq 23,448.50. Ties: 6,893.46 (cleared Dec 15) + 80.62 = 6,974.08. Diff 0.00%. AP copy (La Nacion) could not be fetched."
+      }
     }
   ]
 }

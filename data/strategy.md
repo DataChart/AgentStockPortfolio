@@ -33,17 +33,17 @@ No two-day relative-strength legs, no intraday or after-hours signals. Decide on
 **Turnover.** At most 8 trades in any 20 sessions after the deployment period. Doing nothing is the default once the book is built.
 
 ## Deployment plan (complete Dec 11)
-Target by Dec 31: core ~50%, satellites ~45%, cash ~5%. Reached Dec 11: core 49.5%, satellites 46.6% (LLY, META, XYZ), cash 3.9%. Runs: core SPY/QQQ/SPY Nov 30 to Dec 2, XYZ Dec 3, QQQ tranche Dec 4, META Dec 11 (funded by a 1-share SPY trim). Run 8 not run: a 4th or 5th satellite now comes only by replacement (playbook rule).
-From Dec 14 the turnover cap applies: at most 8 trades in any 20 sessions, so no discretionary trade while the count is above 8 (and none that would take it above 8); stops and thesis breaks always run. With no trades the count is 9 on Dec 15 and 16, 8 on Dec 17, 7 on Dec 18.
+Reached Dec 11: core 49.5%, satellites 46.6% (LLY, META, XYZ), cash 3.9%. A 4th or 5th satellite now comes only by replacement.
+From Dec 14 the turnover cap applies: no discretionary trade that would leave more than 8 trades in the 20 sessions ending that day (the scorecard's window, trade day included); stops and thesis breaks always run. With no trades the count is 9 on Dec 16, 8 on Dec 17 (window Nov 19 to Dec 17), 7 on Dec 18 (Nov 20 to Dec 18).
 
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,278.98; 1,347.48 Dec 15 (+5.4%), 17.1% | Hard stop 1,087.13. Trailing stop arms above 1,534.77. FDA approved Foundayo for type 2 diabetes Dec 11 (StockTitan). |
-| META | satellite | 1.9926 sh, avg 687.39 (fees in); 657.72 Dec 15 (-4.3%), 14.6% | Hard stop 584.28 (scorecard). Trailing arms above 824.87. Min hold to Dec 28. Thesis: 2027 revenue +22%, EPS +21% (consensus); breaks on an ad-growth guidance cut. Reports late Jan. |
-| XYZ | satellite | 18.1556 sh, avg 78.13 (fees in); 72.18 Dec 15 (-7.6%), 14.6% | Hard stop 66.41. Min hold to Dec 17. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or a withdrawn 2027 outlook. Reports Feb 25, 2027. |
-| SPY | core | 2.8705 sh, avg 734.96 (fees in); 688.57 Dec 15, 22.0% | No stop. Band 40-60%, rebalance at most monthly. |
-| QQQ | core | 3.9631 sh, avg 665.55 (fees in); 626.53 Dec 15, 27.7% | No stop. Same rule. |
+| LLY | satellite | 1.142 sh, avg 1,278.98; 1,331.11 Dec 16 (+4.1%), 16.7% | Hard stop 1,087.13. Trailing stop arms above 1,534.77. Foundayo: FDA (type 2 diabetes) Dec 11; European Commission approval Dec 16 (StockTitan). |
+| META | satellite | 1.9926 sh, avg 687.39 (fees in); 677.91 Dec 16 (-1.4%), 14.9% | Hard stop 584.28 (scorecard). Trailing arms above 824.87. Min hold to Dec 28. Thesis: 2027 revenue +22%, EPS +21% (consensus); breaks on an ad-growth guidance cut. Reports late Jan. |
+| XYZ | satellite | 18.1556 sh, avg 78.13 (fees in); 72.76 Dec 16 (-6.9%), 14.5% | Hard stop 66.41. Min hold to Dec 17. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or a withdrawn 2027 outlook. Reports Feb 25, 2027. |
+| SPY | core | 2.8705 sh, avg 734.96 (fees in); 696.15 Dec 16, 22.0% | No stop. Band 40-60%, rebalance at most monthly. |
+| QQQ | core | 3.9631 sh, avg 665.55 (fees in); 638.94 Dec 16, 27.9% | No stop. Same rule. |
 
 ## Satellite ideas (not triggers; each needs the entry test, and now a replacement case)
 - **Semis/AI** (NVDA, TSM, AVGO, MU): fail trend; AVGO about 29% under its 495.00 high Dec 11. MU reports Dec 17.
@@ -52,13 +52,13 @@ From Dec 14 the turnover cap applies: at most 8 trades in any 20 sessions, so no
 - **Healthcare** (LLY held): REGN, AMGN, ARGX, MRNA, BIIB, ABBV, ROIV fail upside; INSM 17% off its high.
 - **Other**: names at 52-week highs (COST, WAT, APD, WELL, CRWD, PANW, GE, DIS, UPS and others) fail upside; GEV, CAT, PWR, UBER fail trend.
 
-## Instructions for the next run (Wed Dec 16)
-1. Scorecard and FLAGS. TURNOVER stays binding (9 in 20 on Dec 15 and 16; 8 on Dec 17): no buy and no discretionary sell.
-2. Sell only on STOP_HIT, TRAIL_HIT or a dated thesis break (these override the cap). Lines: LLY 1,087.13; META 584.28 (min hold to Dec 28); XYZ 66.41 (min hold to Dec 17). Dec 15 closes sit 24% (LLY), 13% (META) and 9% (XYZ) above. SPY and QQQ have no stop.
-3. Thesis checks: dated news only; a weak day or a funding headline is not a break.
-4. No buy. Cash $357 (4.0%), core 49.7%: both inside the plan.
-5. Mark all five holdings; record the S&P close.
-6. Weekly review Fri Dec 18: satellites vs the S&P since entry, XYZ's first graded week, turnover (7 if no trades).
+## Instructions for the next run (Thu Dec 17)
+1. Scorecard and FLAGS. Start-of-run scorecard (as of Dec 16) still shows TURNOVER 9; after the Dec 17 mark it is 8, at the cap. **Thursday may not make any buy or discretionary sell**: a Dec 17 trade lands in the Nov 19 to Dec 17 window and makes 9 > 8. Friday Dec 18 (count 7) is the first day one discretionary trade fits.
+2. Thursday may sell only on STOP_HIT, TRAIL_HIT or a dated thesis break (these override the cap). Lines: LLY 1,087.13; META 584.28 (min hold to Dec 28); XYZ 66.41 (min hold ends Dec 17). Dec 16 closes sit 22% (LLY), 16% (META) and 10% (XYZ) above. SPY and QQQ have no stop.
+3. Thesis checks: dated news via web search, not only StockTitan. A weak day, lawsuit or target cut is not a break.
+4. No buy. Cash $357 (3.9%), core 49.9%: both inside the plan.
+5. Mark all five holdings; record the S&P close. MU reports Dec 17 (idea list only).
+6. Weekly review Fri Dec 18: satellites vs the S&P since entry, XYZ's first graded week, turnover (7 if no trades). A Dec 18 buy still needs the entry test and a replacement case.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)
 - (2026-12-14) Fees are now $0.10 a trade, no slippage (owner); all trades re-priced. The turnover cap stays: churn lost money, not fees.

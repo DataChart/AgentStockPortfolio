@@ -2462,6 +2462,77 @@
         },
         "notes": "All from sites other than StockTitan, each a 4:00 pm close tied to the cleared Dec 14 close. SPY 688.57 and QQQ 626.53: Unusual Whales close story (Dec 15, 4:23 PM EST) 'SPY closed at $688.57, down 1.3%', 'QQQ closed at $626.53, down 0.8%' (697.43 - 8.86; 631.80 - 5.27). LLY 1,347.48: Investing.com ID daily-history row 15/12/2026 1.347,48 (-1.16%; prior 1.363,35); low 1,341.49 matches MarketBeat's mid-day item. META 657.72: Investing.com ID row 15/12/2026 657,72 (-0.22%; prior 659,14). XYZ 72.18: Investing.com ID row 15/12/2026 72,18 (-1.64%; prior 73,38). Valuation 357.21 + 1.142 x 1,347.48 + 2.8705 x 688.57 + 3.9631 x 626.53 + 18.1556 x 72.18 + 1.9926 x 657.72 = 8,976.62; day -89.06 reconciles to the per-holding moves (no trades). No sell rule fired: LLY > 1,087.13 (trail not armed, < 1,534.77); META > 584.28; XYZ > 66.41."
       }
+    },
+    {
+      "date": "2026-12-16",
+      "cash": 357.21,
+      "holdings_value": 8722.41,
+      "total_value": 9079.62,
+      "return_pct": -9.2,
+      "prices": {
+        "LLY": {
+          "price": 1331.11,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-16T22:01:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 696.15,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-16T21:49:00Z",
+          "shares": 2.8705
+        },
+        "QQQ": {
+          "price": 638.94,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-16T21:27:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 72.76,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-16T21:08:00Z",
+          "shares": 18.1556
+        },
+        "META": {
+          "price": 677.91,
+          "source": "https://stocktitan.net/overview/META/",
+          "timestamp": "2026-12-16T21:18:00Z",
+          "shares": 1.9926
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-16T22:28:51+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1331.11,
+            "source": "https://id.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 696.15,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 638.94,
+            "source": "https://in.investing.com/etfs/powershares-qqqq-historical-data",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 72.76,
+            "source": "https://id.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          },
+          "META": {
+            "price": 677.91,
+            "source": "https://id.investing.com/equities/facebook-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 15 close. SPY 696.15: Investing.com ID history row 16/12/2026 696,15 (+1.10%; open 691,90, high 698,58, low 687,84); 15/12 row 688,57. QQQ 638.94: Investing.com India history row 16-12-2026 638.94 (+1.98%; open 635.36, high 641.86, low 627.93); 15-12 row 626.53. LLY 1,331.11: Investing.com ID row 16/12/2026 1.331,11 (-1.21%); 15/12 1.347,48. META 677.91: Investing.com ID row 16/12/2026 677,91 (+3.07%); 15/12 657,72. XYZ 72.76: Investing.com ID row 16/12/2026 72,76 (+0.80%); 15/12 72,18. All exact matches (diff 0.00%). Valuation 357.21 + 1.142 x 1,331.11 + 2.8705 x 696.15 + 3.9631 x 638.94 + 18.1556 x 72.76 + 1.9926 x 677.91 = 9,079.62. No stop fired: LLY > 1,087.13 (trail not armed, < 1,534.77); META > 584.28; XYZ > 66.41."
+      }
     }
   ]
 }
