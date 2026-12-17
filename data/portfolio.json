@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "starting_cash": 10000.0,
   "cash": 357.21,
-  "holdings_value": 8722.41,
-  "total_value": 9079.62,
-  "return_pct": -9.2,
+  "holdings_value": 8959.93,
+  "total_value": 9317.14,
+  "return_pct": -6.83,
   "realized_pl": -646.75,
   "fees_paid": 2.8,
   "trade_count": 28,
@@ -14,50 +14,50 @@
       "shares": 1.142,
       "cost_basis": 1460.59,
       "avg_cost": 1278.9755,
-      "last_price": 1331.11,
-      "market_value": 1520.13,
-      "unrealized_pl": 59.54,
-      "unrealized_pl_pct": 4.08
+      "last_price": 1325.0,
+      "market_value": 1513.15,
+      "unrealized_pl": 52.56,
+      "unrealized_pl_pct": 3.6
     },
     {
       "ticker": "META",
       "shares": 1.9926,
       "cost_basis": 1369.69,
       "avg_cost": 687.3883,
-      "last_price": 677.91,
-      "market_value": 1350.8,
-      "unrealized_pl": -18.89,
-      "unrealized_pl_pct": -1.38
+      "last_price": 703.8,
+      "market_value": 1402.39,
+      "unrealized_pl": 32.7,
+      "unrealized_pl_pct": 2.39
     },
     {
       "ticker": "QQQ",
       "shares": 3.9631,
       "cost_basis": 2637.65,
       "avg_cost": 665.5522,
-      "last_price": 638.94,
-      "market_value": 2532.18,
-      "unrealized_pl": -105.47,
-      "unrealized_pl_pct": -4.0
+      "last_price": 667.39,
+      "market_value": 2644.93,
+      "unrealized_pl": 7.28,
+      "unrealized_pl_pct": 0.28
     },
     {
       "ticker": "SPY",
       "shares": 2.8705,
       "cost_basis": 2109.69,
       "avg_cost": 734.9556,
-      "last_price": 696.15,
-      "market_value": 1998.3,
-      "unrealized_pl": -111.39,
-      "unrealized_pl_pct": -5.28
+      "last_price": 719.14,
+      "market_value": 2064.29,
+      "unrealized_pl": -45.4,
+      "unrealized_pl_pct": -2.15
     },
     {
       "ticker": "XYZ",
       "shares": 18.1556,
       "cost_basis": 1418.42,
       "avg_cost": 78.1258,
-      "last_price": 72.76,
-      "market_value": 1321.0,
-      "unrealized_pl": -97.42,
-      "unrealized_pl_pct": -6.87
+      "last_price": 73.54,
+      "market_value": 1335.16,
+      "unrealized_pl": -83.26,
+      "unrealized_pl_pct": -5.87
     }
   ]
 }
