@@ -2604,6 +2604,77 @@
         },
         "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 16 close. SPY 719.14: Investing.com ID row 17/12/2026 719,14 (+3.30%); 16/12 696,15; also Unusual Whales close story (Dec 17, 4:23 PM EST) 'SPY finished at $719.14'. QQQ 667.39: Investing.com India row 17-12-2026 667.39 (+4.45%; O 650.66 H 667.41 L 650.33); 16-12 638.94; also Unusual Whales 'QQQ closed at $667.39'. LLY 1,325.00: Investing.com ID row 17/12/2026 1.325,00 (-0.46%; O 1.320,00 H 1.331,43 L 1.315,36); 16/12 1.331,11. META 703.80: Investing.com ID row 17/12/2026 703,80 (+3.82%; O 692,03 H 712,02 L 687,99); 16/12 677,91; Motley Fool header ticker $703.80 (+$25.89). XYZ 73.54: Investing.com Nigeria history row Dec 17, 2026 73.54 (+1.07%; O 73.33 H 74.80 L 72.87); Dec 16 72.76 (ID history page rate-limited twice). All exact (diff 0.00%). Valuation 357.21 + 1.142 x 1,325.00 + 2.8705 x 719.14 + 3.9631 x 667.39 + 18.1556 x 73.54 + 1.9926 x 703.80 = 9,317.14. No stop: LLY > 1,087.13 (trail not armed, < 1,534.77); META > 584.28; XYZ > 66.41."
       }
+    },
+    {
+      "date": "2026-12-18",
+      "cash": 357.21,
+      "holdings_value": 9036.73,
+      "total_value": 9393.94,
+      "return_pct": -6.06,
+      "prices": {
+        "LLY": {
+          "price": 1315.0,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-18T22:03:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 727.39,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-18T21:03:00Z",
+          "shares": 2.8705
+        },
+        "QQQ": {
+          "price": 677.9,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-18T21:37:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 73.85,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-18T21:05:00Z",
+          "shares": 18.1556
+        },
+        "META": {
+          "price": 712.46,
+          "source": "https://stocktitan.net/overview/META/",
+          "timestamp": "2026-12-18T21:47:00Z",
+          "shares": 1.9926
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-18T22:28:49+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1315.0,
+            "source": "https://id.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 727.39,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 677.9,
+            "source": "https://in.investing.com/etfs/powershares-qqqq-historical-data",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 73.85,
+            "source": "https://uk.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          },
+          "META": {
+            "price": 712.46,
+            "source": "https://id.investing.com/equities/facebook-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 17 close. SPY 727.39: Investing.com ID row 18/12/2026 727,39 (+1.15%; O 716,97 H 728,44 L 714,72); 17/12 719,14. QQQ 677.90: Investing.com India row 18-12-2026 677.90 (+1.57%; O 664.88 H 677.90 L 663.39); 17-12 667.39. LLY 1,315.00: Investing.com ID row 18/12/2026 1.315,00 (-0.75%; O 1.322,00 H 1.322,77 L 1.285,56); 17/12 1.325,00. META 712.46: Investing.com ID row 18/12/2026 712,46 (+1.23%; O 710,76 H 716,26 L 707,01); 17/12 703,80. XYZ 73.85: Investing.com UK history row 18 Dec 2026 73.85 (+0.42%; O 73.50 H 74.06 L 72.57); 17 Dec 73.54 (a history row, replacing research's quote-page corroboration). All exact (diff 0.00%). Valuation 357.21 + 1.142 x 1,315.00 + 2.8705 x 727.39 + 3.9631 x 677.90 + 18.1556 x 73.85 + 1.9926 x 712.46 = 9,393.94. No stop: LLY > 1,087.13 (trail not armed, < 1,534.77); META > 584.28; XYZ > 66.41."
+      }
     }
   ]
 }

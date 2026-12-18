@@ -672,6 +672,20 @@
         "diff_pct": 0.0,
         "notes": "Motley Fool 'Stock Market Today, Dec. 17' (Dec 17, 2026, 5:10 PM EST): body 'closed at 7,197, up 3.19%', header ticker S&P 500 7,196.60 (+222.52); Nasdaq 24,420.18 (+971.68). Second Fool story (4:46 PM EST) body 7,197, +3.19%. Ties: 6,974.08 (cleared Dec 16) + 222.52 = 7,196.60. Diff 0.00%. AP copies (KRMG, La Nacion) could not be fetched."
       }
+    },
+    {
+      "date": "2026-12-18",
+      "close": 7301.33,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html",
+      "timestamp": "2026-12-18T21:20:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-18T22:28:49+00:00",
+        "verified_close": 7301.33,
+        "verified_source": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+        "diff_pct": 0.0,
+        "notes": "The Company Chronicle 'Stocks close' (December 18, 2026, 4:50 PM ET): S&P 500 closed at 7,301.33, up 1.46%. Ties: 7,196.60 (cleared Dec 17) + 104.73 = 7,301.33 (+1.455%). Diff 0.00%."
+      }
     }
   ]
 }
