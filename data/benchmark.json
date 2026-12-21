@@ -686,6 +686,20 @@
         "diff_pct": 0.0,
         "notes": "The Company Chronicle 'Stocks close' (December 18, 2026, 4:50 PM ET): S&P 500 closed at 7,301.33, up 1.46%. Ties: 7,196.60 (cleared Dec 17) + 104.73 = 7,301.33 (+1.455%). Diff 0.00%."
       }
+    },
+    {
+      "date": "2026-12-21",
+      "close": 7349.16,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+      "timestamp": "2026-12-21T21:18:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-21T22:28:27+00:00",
+        "verified_close": 7349.16,
+        "verified_source": "https://www.newser.com/story/402059/sp-500-is-on-longest-winning-streak-since-october.html",
+        "diff_pct": 0.0,
+        "notes": "Newser (AP) 'S&P 500 Is on Longest Winning Streak Since October' (Dec 21, 2026, 3:52 PM CST): 'The S&P 500 rose 47.83 points, or 0.7%, to 7,349.16 for its fourth straight gain'; Dow 49,799.83 (+225.20); Nasdaq 25,017.28 (+129.10). Ties: 7,301.33 (cleared Dec 18) + 47.83 = 7,349.16 (+0.655%). Diff 0.00%. Hearst/Seattle Times AP copies could not be fetched."
+      }
     }
   ]
 }
