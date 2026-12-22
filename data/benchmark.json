@@ -700,6 +700,20 @@
         "diff_pct": 0.0,
         "notes": "Newser (AP) 'S&P 500 Is on Longest Winning Streak Since October' (Dec 21, 2026, 3:52 PM CST): 'The S&P 500 rose 47.83 points, or 0.7%, to 7,349.16 for its fourth straight gain'; Dow 49,799.83 (+225.20); Nasdaq 25,017.28 (+129.10). Ties: 7,301.33 (cleared Dec 18) + 47.83 = 7,349.16 (+0.655%). Diff 0.00%. Hearst/Seattle Times AP copies could not be fetched."
       }
+    },
+    {
+      "date": "2026-12-22",
+      "close": 7318.07,
+      "source": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+      "timestamp": "2026-12-22T21:48:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-22T22:27:04+00:00",
+        "verified_close": 7318.07,
+        "verified_source": "https://uk.investing.com/indices/us-spx-500-historical-data",
+        "diff_pct": 0.0,
+        "notes": "Investing.com UK S&P 500 daily-history row 22/12/2026 7,318.07 (-0.42%; O 7,313.68 H 7,321.60 L 7,277.48); 21/12 7,349.16 (cleared). Ties: 7,349.16 - 31.09 = 7,318.07. Diff 0.00%. Also Invezz (Dec 22, 16:27) 'S&P 500 declined 0.45% to 7,318.12' (diff 0.0007%; its 0.45% is inconsistent with its level, which implies -0.42%)."
+      }
     }
   ]
 }

@@ -2746,6 +2746,77 @@
         },
         "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 18 close. SPY 731.48: Investing.com ID row 21/12/2026 731,48 (+0.56%; O 731,34 H 733,37 L 728,37); 18/12 727,39. Also Unusual Whales close story (Dec 21, 4:23 PM EST): 'SPY closed at $731.48, up 0.6%'. QQQ 677.99: Investing.com India row 21-12-2026 677.99 (+0.01%; O 679.91 H 681.60 L 672.97); 18-12 677.90; Unusual Whales 'QQQ finished at $677.99, flat'. LLY 1,314.47: Investing.com ID row 21/12/2026 1.314,47 (-0.04%; O 1.316,99 H 1.319,44 L 1.294,15); 18/12 1.315,00. META 722.49: Investing.com ID row 21/12/2026 722,49 (+1.41%; O 725,08 H 735,68 L 721,45); 18/12 712,46. XYZ 73.52: Investing.com UK row 21/12/2026 73.52 (-0.45%; O 74.77 H 75.49 L 73.44); 18/12 73.85. All exact (diff 0.00%). Valuation 357.21 + holdings 9,062.21 = 9,419.42 (-5.81%); day +25.48 (+0.27%) vs S&P +0.66%. No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41."
       }
+    },
+    {
+      "date": "2026-12-22",
+      "cash": 357.21,
+      "holdings_value": 9060.28,
+      "total_value": 9417.49,
+      "return_pct": -5.83,
+      "prices": {
+        "LLY": {
+          "price": 1321.72,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-22T21:41:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 728.7,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-22T21:48:00Z",
+          "shares": 2.8705
+        },
+        "QQQ": {
+          "price": 669.19,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-22T21:01:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 74.27,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-22T21:03:00Z",
+          "shares": 18.1556
+        },
+        "META": {
+          "price": 732.04,
+          "source": "https://stocktitan.net/overview/META/",
+          "timestamp": "2026-12-22T22:06:00Z",
+          "shares": 1.9926
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-22T22:27:04+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1321.72,
+            "source": "https://id.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 728.7,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 669.19,
+            "source": "https://in.investing.com/etfs/powershares-qqqq-historical-data",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 74.27,
+            "source": "https://uk.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          },
+          "META": {
+            "price": 732.04,
+            "source": "https://id.investing.com/equities/facebook-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 21 close. SPY 728.70: Investing.com ID row 22/12/2026 728,70 (-0.38%; O 728,90 H 729,05 L 724,58); 21/12 731,48. QQQ 669.19: Investing.com India row 22-12-2026 669.19 (-1.30%; O 670.20 H 669.92 L 663.39 as displayed, open above high is a page quirk); 21-12 677.99. LLY 1,321.72: Investing.com ID row 22/12/2026 1.321,72 (+0.55%; O 1.332,82 H 1.345,94 L 1.312,43); 21/12 1.314,47. META 732.04: Investing.com ID row 22/12/2026 732,04 (+1.32%; O 729,97 H 735,81 L 725,18); 21/12 722,49. XYZ 74.27: Investing.com UK (square-inc) row 22/12/2026 74.27 (+1.02%; O 73.87 H 74.30 L 72.53); 21/12 73.52. All exact (diff 0.00%). Valuation 357.21 + holdings 9,060.28 = 9,417.49 (-5.83%); day -1.93 (-0.02%) vs S&P -0.42%. No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41."
+      }
     }
   ]
 }
