@@ -39,11 +39,11 @@ Turnover cap: no discretionary trade that would leave more than 8 trades in the 
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,278.98; 1,321.72 Dec 22 (+3.3%), 16.0% | Hard stop 1,087.13. Trailing arms above 1,534.77. Foundayo: FDA (T2D) Dec 11, EU Dec 16. Upside to consensus mean $1,510 (StockAnalysis, upd. Dec 10) +14.2%. |
-| META | satellite | 1.9926 sh, avg 687.39; 732.04 Dec 22 (+6.5%), 15.5% | Hard stop 584.28. Trailing arms above 824.87. Min hold to Dec 28. Thesis: 2027 revenue +22%, EPS +21%; breaks on an ad-growth guidance cut. Reports late Jan. Mean $831.75 (MarketBeat Dec 11) +13.6%. |
-| XYZ | satellite | 18.1556 sh, avg 78.13; 74.27 Dec 22 (-4.9%), 14.3% | Hard stop 66.41. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or withdrawn 2027 outlook. DOJ AML deal (accrued) not a break. Reports Feb 25. Mean ~$101.52 +36.7%. |
-| SPY | core | 2.8705 sh, avg 734.96; 728.70 Dec 22, 22.2% | No stop. Band 40-60%, rebalance at most monthly. |
-| QQQ | core | 3.9631 sh, avg 665.55; 669.19 Dec 22, 28.2% | No stop. Same rule. |
+| LLY | satellite | 1.142 sh, avg 1,278.98; 1,329.23 Dec 23 (+3.9%), 16.0% | Hard stop 1,087.13. Trailing arms above 1,534.77. Foundayo: FDA (T2D) Dec 11, EU Dec 16. Upside to consensus mean $1,510 (StockAnalysis, upd. Dec 10) +13.6%. |
+| META | satellite | 1.9926 sh, avg 687.39; 730.22 Dec 23 (+6.2%), 15.4% | Hard stop 584.28. Trailing arms above 824.87. Min hold to Dec 28. Thesis: 2027 revenue +22%, EPS +21%; breaks on an ad-growth guidance cut. Reports late Jan. Mean $831.75 (MarketBeat Dec 11) +13.9%. |
+| XYZ | satellite | 18.1556 sh, avg 78.13; 73.88 Dec 23 (-5.4%), 14.2% | Hard stop 66.41. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or withdrawn 2027 outlook. DOJ AML deal (accrued) not a break. Reports Feb 25. Mean ~$101.52 +37.4%. |
+| SPY | core | 2.8705 sh, avg 734.96; 734.44 Dec 23, 22.3% | No stop. Band 40-60%, rebalance at most monthly. |
+| QQQ | core | 3.9631 sh, avg 665.55; 677.26 Dec 23, 28.4% | No stop. Same rule. |
 
 ## Satellite ideas (not triggers; entry test plus a replacement case)
 - **Hyperscalers** (META held): AMZN 264.38 Dec 18, 7.9% under its 287.20 high; mean $327.20 (StockAnalysis, upd. Dec 14) = +23.8%. 50-day not confirmed for Dec 18 (~256 early Dec). Only open replacement case (vs LLY). MSFT, GOOGL, ORCL fail trend.
@@ -52,11 +52,11 @@ Turnover cap: no discretionary trade that would leave more than 8 trades in the 
 - **Healthcare** (LLY held): REGN, AMGN, ARGX, MRNA, BIIB, ABBV, ROIV fail upside; INSM 17% off its high.
 - **Other**: COST, WAT, APD, WELL, CRWD, PANW, GE, DIS, UPS fail upside; GEV, CAT, PWR, UBER fail trend.
 
-## Instructions for the next run (Wed Dec 23)
-1. Scorecard and FLAGS. Window (Nov 25 to Dec 23) holds 7: one trade fits, a same-day swap does not until Dec 29. Sell only on STOP_HIT, TRAIL_HIT or a dated thesis break. Lines: LLY 1,087.13; META 584.28 (min hold to Dec 28); XYZ 66.41; Dec 22 closes 22%, 25%, 12% above.
+## Instructions for the next run (Thu Dec 24)
+1. Scorecard and FLAGS. Window (Nov 27 to Dec 24) holds 7: one trade fits, a same-day swap does not until Dec 29. Sell only on STOP_HIT, TRAIL_HIT or a dated thesis break. Lines: LLY 1,087.13; META 584.28 (min hold to Dec 28); XYZ 66.41; Dec 23 closes 22%, 25%, 11% above.
 2. No trade is the default through Dec 28. Cash $357 (3.8%); a new satellite needs a sell first, and a split swap (~18% cash) is not allowed without a thesis break.
-3. Replacement test, Dec 29 at the earliest: AMZN for LLY. Dec 18 gap 9 points (AMZN +23.8% vs LLY +14.8% to the consensus means), AMZN's 50-day unconfirmed. On Dec 29 re-fetch both means (dated) and AMZN's 50-day and 52-week high. Swap same day only if AMZN passes all three entry tests and still leads by at least 9 points; else hold. Not a plan to trade.
-4. Calendar: Dec 25 and Jan 1 closed (no run). Dec 24 closes early (1:00 pm ET, per several calendars Dec 22); confirm with NYSE, mark at that close. Dec 31's close is the 2027 baseline: no trade may leave cash above 10% at that close.
+3. Replacement test, Dec 29 at the earliest: AMZN for LLY (Dec 18 gap 9 points). On Dec 29 re-fetch both consensus means (dated) and AMZN's 50-day and 52-week high. Swap same day only if AMZN passes all three entry tests and still leads by at least 9 points; else hold. Not a plan to trade.
+4. Calendar (NYSE hours page, read Dec 23): Dec 24 closes early at 1:00 pm ET; mark at that close and use pages dated Dec 24. Dec 25 and Jan 1 closed (no run). Weekly review Dec 28. Dec 31's close is the 2027 baseline: no trade may leave cash above 10% at that close.
 5. Mark all five; record the S&P close.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)

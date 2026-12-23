@@ -714,6 +714,20 @@
         "diff_pct": 0.0,
         "notes": "Investing.com UK S&P 500 daily-history row 22/12/2026 7,318.07 (-0.42%; O 7,313.68 H 7,321.60 L 7,277.48); 21/12 7,349.16 (cleared). Ties: 7,349.16 - 31.09 = 7,318.07. Diff 0.00%. Also Invezz (Dec 22, 16:27) 'S&P 500 declined 0.45% to 7,318.12' (diff 0.0007%; its 0.45% is inconsistent with its level, which implies -0.42%)."
       }
+    },
+    {
+      "date": "2026-12-23",
+      "close": 7378.44,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+      "timestamp": "2026-12-23T21:31:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-23T22:26:21+00:00",
+        "verified_close": 7378.44,
+        "verified_source": "https://uk.investing.com/indices/us-spx-500-historical-data",
+        "diff_pct": 0.0,
+        "notes": "Investing.com UK S&P 500 daily-history row 23/12/2026 7,378.44 (+0.82%; O 7,316.93 H 7,379.17 L 7,300.60); 22/12 7,318.07 (cleared). Ties: 7,318.07 + 60.37 = 7,378.44. Diff 0.00%. Since inception vs 7,807.24: -5.49%."
+      }
     }
   ]
 }
