@@ -728,6 +728,20 @@
         "diff_pct": 0.0,
         "notes": "Investing.com UK S&P 500 daily-history row 23/12/2026 7,378.44 (+0.82%; O 7,316.93 H 7,379.17 L 7,300.60); 22/12 7,318.07 (cleared). Ties: 7,318.07 + 60.37 = 7,378.44. Diff 0.00%. Since inception vs 7,807.24: -5.49%."
       }
+    },
+    {
+      "date": "2026-12-24",
+      "close": 7430.93,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
+      "timestamp": "2026-12-24T18:26:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-24T22:26:36+00:00",
+        "verified_close": 7430.93,
+        "verified_source": "https://uk.investing.com/indices/us-spx-500-historical-data",
+        "diff_pct": 0.0,
+        "notes": "Investing.com UK S&P 500 daily-history row 24/12/2026 7,430.93 (+0.71%; O 7,395.55 H 7,436.49 L 7,393.87); 23/12 7,378.44 (cleared). Ties: 7,378.44 + 52.49 = 7,430.93. Diff 0.00%. Since inception vs 7,807.24: -4.82%."
+      }
     }
   ]
 }
