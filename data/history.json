@@ -2959,6 +2959,77 @@
         },
         "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 23 close. SPY 740.23: Investing.com ID row 24/12/2026 740,23 (+0.79%; O 736,62 H 740,46 L 736,35); 23/12 734,44. QQQ 680.84: Investing.com India row 24-12-2026 680.84 (+0.53%; O 679.05 H 683.46 L 679.00); 23-12 677.26. LLY 1,349.81: Investing.com India row 24-12-2026 1,349.81 (+1.55%; O 1,334.00 H 1,351.09 L 1,332.69); 23-12 1,329.23. META 736.89: Investing.com ID row 24/12/2026 736,89 (+0.91%; O 731,77 H 744,63 L 729,71); 23/12 730,22. XYZ 74.35: Investing.com UK (square-inc) row 24/12/2026 74.35 (+0.64%; O 74.37 H 74.99 L 73.80); 23/12 73.88. All exact (diff 0.00%). SPY +0.79% vs S&P +0.71% confirmed on a second source; within normal ETF/index close noise. Valuation 357.21 + holdings 9,182.75 = 9,539.96 (-4.60%); day +76.13 (+0.80%). No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41."
       }
+    },
+    {
+      "date": "2026-12-28",
+      "cash": 357.21,
+      "holdings_value": 9157.82,
+      "total_value": 9515.03,
+      "return_pct": -4.85,
+      "prices": {
+        "LLY": {
+          "price": 1346.24,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-28T22:01:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 738.58,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-28T21:58:00Z",
+          "shares": 2.8705
+        },
+        "QQQ": {
+          "price": 678.67,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-28T21:05:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 74.79,
+          "source": "https://stocktitan.net/overview/XYZ/",
+          "timestamp": "2026-12-28T21:56:00Z",
+          "shares": 18.1556
+        },
+        "META": {
+          "price": 729.11,
+          "source": "https://stocktitan.net/overview/META/",
+          "timestamp": "2026-12-28T21:51:00Z",
+          "shares": 1.9926
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-28T22:28:24+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1346.24,
+            "source": "https://uk.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 738.58,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 678.67,
+            "source": "https://in.investing.com/etfs/powershares-qqqq-historical-data",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 74.79,
+            "source": "https://uk.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          },
+          "META": {
+            "price": 729.11,
+            "source": "https://id.investing.com/equities/facebook-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 24 close. SPY 738.58: Investing.com ID row 28/12/2026 738,58 (-0.22%; O 736,55 H 739,11 L 734,79); 24/12 740,23. QQQ 678.67: Investing.com India row 28-12-2026 678.67 (-0.32%; O 676.19 H 679.36 L 672.22); 24-12 680.84. LLY 1,346.24: Investing.com UK row 28/12/2026 1,346.24 (-0.26%; O 1,347.48 H 1,353.23 L 1,340.20); 24/12 1,349.81 (in.investing.com was rate-limited by the fetch service). META 729.11: Investing.com ID row 28/12/2026 729,11 (-1.06%; O 726,40 H 733,00 L 722,12); 24/12 736,89. XYZ 74.79: Investing.com UK (square-inc) row 28/12/2026 74.79 (+0.59%; O 73.64 H 74.79 L 73.19); 24/12 74.35. All exact (diff 0.00%). Motley Fool Dec 28 page also shows META 729.11 and QQQ 678.67. Valuation 357.21 + holdings 9,157.82 = 9,515.03 (-4.85%); day -24.93 (-0.26%). No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41."
+      }
     }
   ]
 }
