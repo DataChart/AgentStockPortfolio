@@ -756,6 +756,20 @@
         "diff_pct": 0.0,
         "notes": "Motley Fool 'Stock Market Today, Dec. 28': S&P 500 7,419, -0.16% in the body; page ticker bar 7,418.97 (-0.2%). Nasdaq 25,091 (-0.38%), Dow 50,482 (-0.11%), matching AP. Ties: 7,430.93 (Dec 24, cleared) - 11.96 = 7,418.97. Diff 0.00%. Investing.com UK S&P history page was rate-limited by the fetch service. Since inception vs 7,807.24: -4.97%."
       }
+    },
+    {
+      "date": "2026-12-29",
+      "close": 7393.4,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+      "timestamp": "2026-12-29T21:33:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-29T22:27:27+00:00",
+        "verified_close": 7393.4,
+        "verified_source": "https://uk.investing.com/indices/us-spx-500-historical-data",
+        "diff_pct": 0.0,
+        "notes": "Investing.com UK S&P 500 history row 29/12/2026 7,393.40 (-0.34%; O 7,406.85 H 7,416.85 L 7,375.70); 28/12 7,418.97 (matches cleared Dec 28). Ties: 7,418.97 - 25.57 = 7,393.40. Diff 0.00%. Since inception vs 7,807.24: -5.30%."
+      }
     }
   ]
 }
