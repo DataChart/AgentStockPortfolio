@@ -31,29 +31,29 @@ No two-day relative-strength legs, no intraday or after-hours signals. Decide on
 
 ## Deployment plan (complete Dec 11)
 Reached Dec 11 (LLY, META, XYZ; cash under 4%). A 4th or 5th satellite comes only by replacement.
-Turnover cap: no discretionary trade that would leave more than 8 trades in the 20 sessions ending that day (scorecard window, trade day included); stops and thesis breaks always run. Old trades in the window: 5 Dec 30, 4 Dec 31, 3 Jan 4, 2 Jan 5.
+Turnover cap: no discretionary trade that would leave more than 8 trades in the 20 sessions ending that day (scorecard window, trade day included); stops and thesis breaks always run. Old trades in the window: 4 Dec 31, 3 Jan 4, 2 Jan 5.
 
 ## Holdings
 | Ticker | Role | Position | Lines |
 |---|---|---|---|
-| LLY | satellite | 1.142 sh, avg 1,278.98; 1,350.39 Dec 29 (+5.6%), 16.3% | Hard stop 1,087.13. Trailing arms above 1,534.77. Foundayo: FDA (T2D) Dec 11, EU Dec 16. Mean $1,485.92 (MarketBeat, refreshed Dec 29) +10.0%; StockAnalysis $1,510 (Dec 10) +11.8%. |
-| META | satellite | 1.9926 sh, avg 687.39; 722.07 Dec 29 (+5.0%), 15.2% | Hard stop 584.28. Trailing arms above 824.87. Min hold done. Thesis: 2027 revenue +22%, EPS +21%; breaks on an ad-growth guidance cut. Reports late Jan. Mean $830.65 (MarketBeat Dec 28) +15.0%. |
-| XYZ | satellite | 18.1556 sh, avg 78.13; 72.64 Dec 29 (-7.0%), 14.0% | Hard stop 66.41. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or withdrawn 2027 outlook. DOJ deal (accrued) and $150M insurer-paid derivative settlement (Dec 28) are not breaks. Reports Feb 25. Mean $101.50 (MarketBeat Dec 26) +39.7%. |
-| SPY | core | 2.8705 sh, avg 734.96; 736.27 Dec 29, 22.4% | No stop. Band 40-60%, rebalance at most monthly. |
-| QQQ | core | 3.9631 sh, avg 665.55; 674.72 Dec 29, 28.3% | No stop. Same rule. |
+| LLY | satellite | 1.142 sh, avg 1,278.98; 1,339.25 Dec 30 (+4.7%), 16.4% | Hard stop 1,087.13. Trailing arms above 1,534.77. Foundayo: FDA (T2D) Dec 11, EU Dec 16. Mean $1,485.92 (MarketBeat, refreshed Dec 30, no change) +11.0%; StockAnalysis $1,510 (Dec 10) +12.7%. |
+| META | satellite | 1.9926 sh, avg 687.39; 705.19 Dec 30 (+2.6%), 15.0% | Hard stop 584.28. Trailing arms above 824.87. Min hold done. Thesis: 2027 revenue +22%, EPS +21%; breaks on an ad-growth guidance cut. Reports late Jan. Mean $830.65 (MarketBeat Dec 28) +17.8%. |
+| XYZ | satellite | 18.1556 sh, avg 78.13; 72.49 Dec 30 (-7.2%), 14.1% | Hard stop 66.41. Thesis: 2026 guidance raised three times, 2027 outlook GP +15%, adj. op. income +30%; breaks on a guidance cut or withdrawn 2027 outlook. DOJ deal (accrued) and $150M insurer-paid derivative settlement (Dec 28) are not breaks. Reports Feb 25. Mean $101.50 (MarketBeat Dec 26) +40.0%. |
+| SPY | core | 2.8705 sh, avg 734.96; 729.61 Dec 30, 22.4% | No stop. Band 40-60%, rebalance at most monthly. |
+| QQQ | core | 3.9631 sh, avg 665.55; 669.63 Dec 30, 28.4% | No stop. Same rule. |
 
 ## Satellite ideas (not triggers; entry test plus a replacement case)
-- **Hyperscalers** (META held): AMZN 273.99 Dec 29, 4.6% under its 287.20 high, 6.6% over its ~257 50-day (Dec 23); mean $322.96 (MarketBeat, refreshed Dec 28) +17.9%, $327.20 (StockAnalysis Dec 21) +19.4%. Swap test vs LLY failed Dec 29 on (d) only: lead 7.8 pts (MarketBeat), 7.6 (StockAnalysis), under the 9-pt bar. MSFT, GOOGL, ORCL fail trend.
+- **Hyperscalers** (META held): AMZN 271.84 Dec 30, 5.3% under its 287.20 high, 5.8% over its ~257 50-day (Dec 23); mean $322.96 (MarketBeat) +18.8%, $327.20 (StockAnalysis Dec 21) +20.4%. Swap vs LLY failed Dec 29 on (d) only; Dec 30 lead 7.9 pts (MarketBeat), 7.6 (StockAnalysis), no mean change, under the 9-pt bar. MSFT, GOOGL, ORCL fail trend.
 - **Semis/AI** (NVDA, TSM, AVGO, MU): fail trend; MU -6.2% Dec 18 after its report.
 - **Financials/fintech** (XYZ held): V, MA, ICE fail upside; JPM under its 50-day.
 - **Healthcare** (LLY held): REGN, AMGN, ARGX, MRNA, BIIB, ABBV, ROIV fail upside; INSM 17% off its high.
 - **Other**: COST, WAT, APD, WELL, CRWD, PANW, GE, DIS, UPS fail upside; GEV, CAT, PWR, UBER fail trend.
 
-## Instructions for the next run (Wed Dec 30)
-1. Scorecard and FLAGS. Window holds 5 old trades; a same-day swap fits. Sells only on STOP_HIT, TRAIL_HIT or a dated thesis break. Lines: LLY 1,087.13; META 584.28; XYZ 66.41.
-2. **AMZN-for-LLY** failed Dec 29 on the 9-pt lead (7.8 MarketBeat). Re-run all four tests (50-day, 52-week high, 15% upside, 9-pt lead on one aggregator, dated means) only if MarketBeat or StockAnalysis shows a dated mean change for either name after Dec 29, or the closes move the gap above 9. Otherwise hold.
+## Instructions for the next run (Thu Dec 31)
+1. Scorecard and FLAGS. Window holds 4 old trades; a same-day swap fits. Sells only on STOP_HIT, TRAIL_HIT or a dated thesis break. Lines: LLY 1,087.13; META 584.28; XYZ 66.41.
+2. **AMZN-for-LLY**: lead 7.9 pts Dec 30 (MarketBeat). Re-run all four tests (50-day, 52-week high, 15% upside, 9-pt lead on one aggregator, dated means) only on a dated mean change for either name after Dec 30, or if the closes move the lead above 9. Otherwise hold.
 3. No other trade; cash $357 (3.8%).
-4. Calendar (NYSE): Jan 1 closed. Dec 31's close is the 2027 baseline: no trade may leave cash above 10% at that close.
+4. **Dec 31's close is the 2027 baseline**: no trade may leave cash above 10% at that close (a swap must reinvest the proceeds the same day). Jan 1 (NYSE) is closed; the next run after Dec 31 is Mon Jan 4.
 5. Mark all holdings; record the S&P close.
 
 ## Lessons so far (keep at most 10, newest first; a lesson must change the playbook or be dropped)

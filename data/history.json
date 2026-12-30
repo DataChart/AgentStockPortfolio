@@ -3101,6 +3101,77 @@
         },
         "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 28 close. SPY 736.27: Investing.com ID row 29/12/2026 736,27 (-0.31%; O 737,67 H 738,66 L 734,56); 28/12 738,58. QQQ 674.72: Investing.com India row 29-12-2026 674.72 (-0.58%; O 676.47 H 679.27 L 673.30); 28-12 678.67. LLY 1,350.39: Investing.com India row 29-12-2026 1,350.39 (+0.31%; O 1,342.00 H 1,354.00 L 1,338.61); 28-12 1,346.24. META 722.07: Investing.com ID row 29/12/2026 722,07 (-0.97%; O 726,44 H 728,45 L 720,56); 28/12 729,11. XYZ 72.64: Investing.com UK (square-inc) row 29/12/2026 72.64 (-2.87%; O 74.62 H 74.94 L 72.51); 28/12 74.79. All exact (diff 0.00%). Valuation 357.21 + holdings 9,087.21 = 9,444.42 (-5.56%); day -70.61 (-0.74%). No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41."
       }
+    },
+    {
+      "date": "2026-12-30",
+      "cash": 357.21,
+      "holdings_value": 8998.84,
+      "total_value": 9356.05,
+      "return_pct": -6.44,
+      "prices": {
+        "LLY": {
+          "price": 1339.25,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-30T22:00:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 729.61,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-30T21:01:00Z",
+          "shares": 2.8705
+        },
+        "QQQ": {
+          "price": 669.63,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-30T21:08:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 72.49,
+          "source": "https://stocktitan.net/overview/XYZ",
+          "timestamp": "2026-12-30T21:00:00Z",
+          "shares": 18.1556
+        },
+        "META": {
+          "price": 705.19,
+          "source": "https://stocktitan.net/overview/META/",
+          "timestamp": "2026-12-30T22:04:00Z",
+          "shares": 1.9926
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-30T22:27:31+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1339.25,
+            "source": "https://in.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 729.61,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 669.63,
+            "source": "https://in.investing.com/etfs/powershares-qqqq-historical-data",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 72.49,
+            "source": "https://uk.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          },
+          "META": {
+            "price": 705.19,
+            "source": "https://id.investing.com/equities/facebook-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 29 close. SPY 729.61: Investing.com ID row 30/12/2026 729,61 (-0.90%; O 736,42 H 736,97 L 726,97); 29/12 736,27. QQQ 669.63: Investing.com India row 30-12-2026 669.63 (-0.75%; O 676.37 H 677.92 L 665.45); 29-12 674.72. LLY 1,339.25: Investing.com India row 30-12-2026 1,339.25 (-0.82%; O 1,347.94 H 1,361.73 L 1,338.94); 29-12 1,350.39. META 705.19: Investing.com ID row 30/12/2026 705,19 (-2.34%); 29/12 722,07 (the row's O 721,28 above its H 720,99 as read, a page quirk; close and change tie). XYZ 72.49: Investing.com UK (square-inc, Block Inc XYZ) row 30/12/2026 72.49 (-0.21%; O 72.71 H 72.87 L 72.02); 29/12 72.64. All exact (diff 0.00%). Valuation 357.21 + holdings 8,998.84 = 9,356.05 (-6.44%); day -88.37 (-0.94%). No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41."
+      }
     }
   ]
 }
