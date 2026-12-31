@@ -784,6 +784,20 @@
         "diff_pct": 0.0,
         "notes": "Investing.com UK S&P 500 history row 30/12/2026 7,331.44 (-0.84%; O 7,397.32 H 7,401.10 L 7,298.67); 29/12 7,393.40 (matches cleared Dec 29). Ties: 7,393.40 - 61.96 = 7,331.44. Diff 0.00%. Since inception vs 7,807.24: -6.09%."
       }
+    },
+    {
+      "date": "2026-12-31",
+      "close": 7265.61,
+      "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+      "timestamp": "2026-12-31T22:06:00Z",
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-31T22:28:23+00:00",
+        "verified_close": 7265.61,
+        "verified_source": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+        "diff_pct": 0.0,
+        "notes": "Motley Fool Stock Market Today Dec 31 (byline 4:29 PM EST): index widget S&P 500 7,265.61 -65.83 (-0.9%), DJI 49,520.78 -441.73, Nasdaq 24,493.17 -236.65 (all match AP). Article body, written at 4:29 PM, rounds to 7,267 (-0.87%), a pre-final print 0.02% away. StockAnalysis year-end story: S&P -0.90% on the day, +6.1% for 2026. Ties: 7,331.44 - 65.83 = 7,265.61. Investing.com UK S&P history page was rate-limited by the fetch service (two tries). Diff 0.00%. Since inception vs 7,807.24: -6.94%. 2027 baseline."
+      }
     }
   ]
 }

@@ -3172,6 +3172,77 @@
         },
         "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 29 close. SPY 729.61: Investing.com ID row 30/12/2026 729,61 (-0.90%; O 736,42 H 736,97 L 726,97); 29/12 736,27. QQQ 669.63: Investing.com India row 30-12-2026 669.63 (-0.75%; O 676.37 H 677.92 L 665.45); 29-12 674.72. LLY 1,339.25: Investing.com India row 30-12-2026 1,339.25 (-0.82%; O 1,347.94 H 1,361.73 L 1,338.94); 29-12 1,350.39. META 705.19: Investing.com ID row 30/12/2026 705,19 (-2.34%); 29/12 722,07 (the row's O 721,28 above its H 720,99 as read, a page quirk; close and change tie). XYZ 72.49: Investing.com UK (square-inc, Block Inc XYZ) row 30/12/2026 72.49 (-0.21%; O 72.71 H 72.87 L 72.02); 29/12 72.64. All exact (diff 0.00%). Valuation 357.21 + holdings 8,998.84 = 9,356.05 (-6.44%); day -88.37 (-0.94%). No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41."
       }
+    },
+    {
+      "date": "2026-12-31",
+      "cash": 357.21,
+      "holdings_value": 8919.76,
+      "total_value": 9276.97,
+      "return_pct": -7.23,
+      "prices": {
+        "LLY": {
+          "price": 1326.73,
+          "source": "https://stocktitan.net/overview/LLY/",
+          "timestamp": "2026-12-31T21:39:00Z",
+          "shares": 1.142
+        },
+        "SPY": {
+          "price": 723.41,
+          "source": "https://stocktitan.net/overview/SPY/",
+          "timestamp": "2026-12-31T21:21:00Z",
+          "shares": 2.8705
+        },
+        "QQQ": {
+          "price": 662.52,
+          "source": "https://stocktitan.net/overview/QQQ/",
+          "timestamp": "2026-12-31T21:52:00Z",
+          "shares": 3.9631
+        },
+        "XYZ": {
+          "price": 71.68,
+          "source": "https://stocktitan.net/overview/XYZ",
+          "timestamp": "2026-12-31T21:02:00Z",
+          "shares": 18.1556
+        },
+        "META": {
+          "price": 703.13,
+          "source": "https://stocktitan.net/overview/META/",
+          "timestamp": "2026-12-31T21:47:00Z",
+          "shares": 1.9926
+        }
+      },
+      "fact_check": {
+        "status": "cleared",
+        "checked_at": "2026-12-31T22:28:23+00:00",
+        "verified_prices": {
+          "LLY": {
+            "price": 1326.73,
+            "source": "https://in.investing.com/equities/eli-lilly-and-co-historical-data",
+            "diff_pct": 0.0
+          },
+          "SPY": {
+            "price": 723.41,
+            "source": "https://id.investing.com/etfs/spdr-s-p-500-historical-data",
+            "diff_pct": 0.0
+          },
+          "QQQ": {
+            "price": 662.52,
+            "source": "https://in.investing.com/etfs/powershares-qqqq-historical-data",
+            "diff_pct": 0.0
+          },
+          "XYZ": {
+            "price": 71.68,
+            "source": "https://uk.investing.com/equities/square-inc-historical-data",
+            "diff_pct": 0.0
+          },
+          "META": {
+            "price": 703.13,
+            "source": "https://id.investing.com/equities/facebook-inc-historical-data",
+            "diff_pct": 0.0
+          }
+        },
+        "notes": "All from Investing.com daily-history rows (not StockTitan), each tied to the cleared Dec 30 close. SPY 723.41: Investing.com ID row 31/12/2026 723,41 (-0.85%; O 728,30 H 729,15 L 718,72); 30/12 729,61. QQQ 662.52: Investing.com India row 31-12-2026 662.52 (-1.06%; O 668.32 H 669.40 L 656.97); 30-12 669.63. LLY 1,326.73: Investing.com India row 31-12-2026 1,326.73 (-0.93%; O 1,336.93 H 1,345.20 L 1,322.50); 30-12 1,339.25. META 703.13: Investing.com ID row 31/12/2026 703,13 (-0.29%; O 704,09 H 704,87 L 693,25); 30/12 705,19. XYZ 71.68: Investing.com UK (square-inc, Block Inc XYZ) row 31/12/2026 71.68 (-1.12%; O 72.19 H 72.42 L 70.76); 30/12 72.49. Unusual Whales close story (4:22 PM EST) also gives SPY 723.41, QQQ 662.52. All exact (diff 0.00%). Valuation 357.21 + holdings 8,919.76 = 9,276.97 (-7.23%); day -79.08 (-0.85%). No stop: LLY > 1,087.13 (trail not armed), META > 584.28, XYZ > 66.41. 2027 baseline."
+      }
     }
   ]
 }
